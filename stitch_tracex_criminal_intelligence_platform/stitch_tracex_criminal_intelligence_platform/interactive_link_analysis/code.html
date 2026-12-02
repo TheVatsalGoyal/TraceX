@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;background-color:#0B0C0E;color:#F3F4F6;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-background": "#e3e2e5",
+          "on-surface-variant": "#c4c7c8",
+          "primary-fixed-dim": "#c6c6c7",
+          "on-secondary-fixed-variant": "#404752",
+          "secondary-fixed-dim": "#c0c7d3",
+          "text-primary": "#F3F4F6",
+          "primary": "#ffffff",
+          "on-primary-container": "#636565",
+          "on-secondary-fixed": "#151c25",
+          "status-success": "#10B981",
+          "secondary-fixed": "#dce3f0",
+          "surface-container-highest": "#343537",
+          "border-subtle": "#2A2E35",
+          "border-strong": "#3B424D",
+          "status-critical": "#EF4444",
+          "on-secondary-container": "#afb5c2",
+          "background": "#0B0C0E",
+          "outline-variant": "#2A2E35",
+          "surface-root": "#0B0C0E",
+          "surface-variant": "#22262B",
+          "on-tertiary-fixed": "#151c25",
+          "outline": "#6B7280",
+          "on-primary-fixed": "#1a1c1c",
+          "inverse-surface": "#e3e2e5",
+          "surface-container-high": "#1D2024",
+          "on-primary-fixed-variant": "#454747",
+          "on-tertiary-fixed-variant": "#404752",
+          "error-container": "#3F1517",
+          "on-error-container": "#ffdad6",
+          "tertiary-fixed": "#dce3f0",
+          "on-tertiary": "#2a313b",
+          "surface-bright": "#2A2E35",
+          "text-secondary": "#9CA3AF",
+          "surface-container-lowest": "#070809",
+          "surface-elevated": "#1D2024",
+          "primary-container": "#2A2E35",
+          "surface-container": "#141619",
+          "tertiary-container": "#332616",
+          "on-tertiary-container": "#f59e0b",
+          "secondary-container": "#1E2228",
+          "error": "#EF4444",
+          "surface-dim": "#0B0C0E",
+          "text-muted": "#6B7280",
+          "tertiary": "#F59E0B",
+          "on-surface": "#F3F4F6",
+          "on-primary": "#0B0C0E",
+          "surface": "#0B0C0E",
+          "primary-fixed": "#e2e2e2",
+          "surface-tint": "#c6c6c7",
+          "surface-container-low": "#0F1113",
+          "inverse-on-surface": "#303033",
+          "tertiary-fixed-dim": "#c0c7d3",
+          "secondary": "#c0c7d3",
+          "status-warning": "#F59E0B",
+          "on-error": "#ffffff",
+          "inverse-primary": "#5d5f5f",
+          "surface-card": "#141619",
+          "on-secondary": "#2a313b"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "space-xl": "1.25rem",
+          "space-xs": "0.25rem",
+          "margin-desktop": "1.5rem",
+          "space-sm": "0.5rem",
+          "space-md": "0.75rem",
+          "gutter": "1rem",
+          "gutter-desktop": "1.25rem",
+          "space-lg": "1rem",
+          "margin": "1rem"
+        },
+        "fontFamily": {
+          "body-sm": ["Inter"],
+          "body-md": ["Inter"],
+          "title-md": ["Inter"],
+          "headline-lg": ["Inter"],
+          "headline-lg-mobile": ["Inter"],
+          "label-sm": ["JetBrains Mono"],
+          "headline-md": ["Inter"],
+          "label-md": ["Inter"],
+          "headline-sm": ["Inter"]
+        },
+        "fontSize": {
+          "body-sm": ["12px", {"lineHeight": "18px", "fontWeight": "400"}],
+          "body-md": ["13px", {"lineHeight": "20px", "fontWeight": "400"}],
+          "title-md": ["14px", {"lineHeight": "20px", "fontWeight": "500"}],
+          "headline-lg": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+          "headline-lg-mobile": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+          "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+          "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+          "label-md": ["13px", {"lineHeight": "18px", "fontWeight": "500"}],
+          "headline-sm": ["16px", {"lineHeight": "24px", "fontWeight": "500"}]
+        }
+      }
+    }
+  }
+</script></head><body class="bg-surface font-body-md text-text-primary antialiased selection:bg-primary selection:text-surface-root"><header class="fixed top-0 left-0 right-0 h-16 bg-surface-root/95 backdrop-blur-xl z-50 border-b border-border-subtle"><div class="h-16 w-full px-gutter flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><img alt="TraceX Emblem" class="h-8 w-auto object-contain filter invert opacity-95" src="https://lh3.googleusercontent.com/aida/ALJJyrCdLHZ4WDvydN7iooXOw177MSrrigkRT22qR244Dgb52F8sdGvKqrdUDON1_cju6k34d5Tg8qkKiBN-P1KlFf1ZIjsL6abTWBwToz5YLy-lKotVxrNNH6H82eewDvaTA3aHURgbh-owv0nxA_HemuLV5UsOOgznyfBR_l-tifHbeOsFxU2oPXlmi_tAZEQyIdKP76CmfawQZB30xw3wlV0rwupKUYA_thQZeEBU07OM"/><div class="flex flex-col justify-center"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-[15px] uppercase tracking-wider text-text-primary font-bold">TRACEX</span><span class="font-label-sm text-[10px] px-1.5 py-0.5 rounded bg-surface-elevated text-text-primary border border-border-strong font-semibold">PRO</span></div><span class="font-label-sm text-[10px] text-text-muted tracking-tight hidden 2xl:inline">NEURAL INTEL // CLASSIFIED LAW ENFORCEMENT ACCESS ONLY</span></div><div class="hidden xl:flex items-center gap-2 px-space-sm py-1 rounded bg-surface-elevated border border-border-subtle"><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-status-success opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-status-success"></span></span><span class="font-label-sm text-body-sm text-text-secondary font-medium">AI Engine: v4.8 ONLINE (14ms)</span></div></div><div class="flex-1 max-w-2xl hidden lg:flex items-center gap-space-xs px-space-sm py-1.5 bg-surface-card rounded border border-border-subtle focus-within:border-primary transition-all"><span class="material-symbols-outlined text-text-muted text-[18px]">search</span><input class="w-full bg-transparent font-body-sm text-body-sm text-text-primary placeholder:text-text-muted outline-none" placeholder="Search multi-entity topologies, aliases, crypto addresses, or FIR IDs..." type="text"/><div class="flex items-center gap-1 shrink-0"><span class="font-label-sm text-[11px] px-1.5 py-0.5 rounded bg-surface-elevated text-text-secondary border border-border-subtle">All Entities</span><span class="font-label-sm text-[11px] px-1.5 py-0.5 rounded bg-surface-elevated text-text-primary border border-border-strong">⌘K</span></div></div><div class="flex items-center gap-space-md shrink-0"><nav class="hidden 2xl:flex items-center gap-1 bg-surface-card p-1 rounded border border-border-subtle"><a class="px-space-sm py-1 rounded font-body-sm text-body-sm text-text-secondary hover:text-text-primary hover:bg-surface-elevated transition-colors" data-path="dashboard" href="#">Dashboard</a><a aria-current="page" class="px-space-sm py-1 rounded transition-colors bg-primary text-surface-root font-semibold shadow-sm" data-path="link-graph" href="#">Link Graph</a><a class="px-space-sm py-1 rounded font-body-sm text-body-sm text-text-secondary hover:text-text-primary hover:bg-surface-elevated transition-colors" data-path="timeline" href="#">Timeline</a><a class="px-space-sm py-1 rounded font-body-sm text-body-sm text-text-secondary hover:text-text-primary hover:bg-surface-elevated transition-colors" data-path="geospatial" href="#">Geospatial</a><a class="px-space-sm py-1 rounded font-body-sm text-body-sm text-text-secondary hover:text-text-primary hover:bg-surface-elevated transition-colors" data-path="mo-matcher" href="#">MO Matcher</a><a class="px-space-sm py-1 rounded font-body-sm text-body-sm text-text-secondary hover:text-text-primary hover:bg-surface-elevated transition-colors" data-path="cdrs-ledger" href="#">CDRs &amp; Ledger</a><a class="px-space-sm py-1 rounded font-body-sm text-body-sm text-text-secondary hover:text-text-primary hover:bg-surface-elevated transition-colors" data-path="case-dossier" href="#">Case Dossier</a></nav><div class="flex items-center gap-2 border-l border-border-subtle pl-space-md"><div class="relative flex items-center justify-center p-1.5 rounded bg-surface-card text-text-secondary hover:text-text-primary cursor-pointer border border-border-subtle"><span class="material-symbols-outlined text-[18px]">notifications</span><span class="absolute -top-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-status-critical text-white font-label-sm text-[9px] font-bold">3</span></div><div class="flex items-center gap-1 px-2 py-1 rounded bg-surface-card border border-border-subtle"><span class="material-symbols-outlined text-text-primary text-[14px]">lock</span><span class="font-label-sm text-[11px] text-text-secondary hidden sm:inline">SEC-NET // AES-256</span></div><div class="flex items-center gap-space-xs pl-1"><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-surface-root text-[18px]">person</span></div><div class="hidden md:flex flex-col text-left"><span class="font-headline-sm text-caption leading-tight text-text-primary font-semibold">SA D. Vance</span><span class="font-label-sm text-[11px] text-text-secondary leading-none">HSI-Cyber Taskforce</span></div></div></div></div></div></header><aside class="fixed left-0 top-16 bottom-0 w-80 bg-surface-card border-r border-border-subtle z-40 flex flex-col justify-between overflow-y-auto"><div class="flex flex-col"><div class="p-space-md border-b border-border-subtle bg-surface-root/50"><div class="flex items-center justify-between mb-1.5"><span class="font-label-sm text-[10px] text-text-muted uppercase tracking-wider">Active Case File</span><span class="font-label-sm text-[10px] px-1.5 py-0.5 rounded bg-status-critical/15 text-status-critical border border-status-critical/30 font-semibold">SEVERITY I</span></div><div class="flex items-center justify-between p-2 rounded bg-surface-elevated border border-border-subtle cursor-pointer hover:border-border-strong transition-all"><div class="flex flex-col truncate"><span class="font-headline-sm text-body-sm font-bold text-text-primary truncate">OP BLACK SKY</span><span class="font-label-sm text-label-sm text-text-secondary">#2024-ND-8891-HSI</span></div><span class="material-symbols-outlined text-text-muted text-[18px]">unfold_more</span></div></div><div class="p-space-md border-b border-border-subtle"><div class="flex items-center justify-between mb-space-sm"><div class="flex items-center gap-1.5"><span class="font-label-sm text-label-sm text-text-primary uppercase font-bold">AI Cross-Case Matches</span><span class="flex h-2 w-2 rounded-full bg-status-success animate-pulse"></span></div><span class="font-label-sm text-[11px] text-text-muted">Stream: 4 live</span></div><div class="flex flex-col gap-space-xs"><div class="p-2.5 rounded bg-surface-elevated border border-border-subtle hover:border-border-strong transition-colors"><div class="flex items-center justify-between mb-1"><span class="font-label-sm text-[11px] font-bold text-status-critical">MATCH 98.4%</span><span class="font-label-sm text-[10px] text-text-muted">DEA-NY / FIR-302</span></div><p class="font-body-sm text-[12px] text-text-primary line-clamp-2">Suspect 'K. Voronov' linked via Monero sub-address cluster [0x41f..89a]</p><div class="flex items-center justify-between mt-2 pt-1.5 border-t border-border-subtle"><span class="font-label-sm text-[10px] text-status-warning font-semibold">CRITICAL THREAT</span><button class="font-label-sm text-[11px] text-text-primary hover:underline flex items-center gap-0.5">Pin to Graph <span class="material-symbols-outlined text-[12px]">arrow_forward</span></button></div></div><div class="p-2.5 rounded bg-surface-elevated border border-border-subtle hover:border-border-strong transition-colors"><div class="flex items-center justify-between mb-1"><span class="font-label-sm text-[11px] font-bold text-text-secondary">MATCH 87.1%</span><span class="font-label-sm text-[10px] text-text-muted">EUROPOL / T-99</span></div><p class="font-body-sm text-[12px] text-text-primary line-clamp-2">Co-travel event identified: Zurich to Belgrade flight LH-1190</p><div class="flex items-center justify-between mt-2 pt-1.5 border-t border-border-subtle"><span class="font-label-sm text-[10px] text-text-muted">INTERPOL RED NOTICE</span><button class="font-label-sm text-[11px] text-text-primary hover:underline flex items-center gap-0.5">Review <span class="material-symbols-outlined text-[12px]">arrow_forward</span></button></div></div></div></div><div class="p-space-md"><div class="flex items-center justify-between mb-space-sm"><span class="font-label-sm text-[10px] text-text-muted uppercase tracking-wider">Evidence Filters</span><span class="font-label-sm text-[11px] text-text-primary cursor-pointer hover:underline">Reset</span></div><div class="flex flex-col gap-space-sm"><div class="flex flex-col gap-1"><label class="font-label-sm text-[11px] text-text-secondary">Confidence Threshold (Min %)</label><div class="flex items-center gap-2"><input class="w-full accent-primary h-1 bg-surface-elevated rounded appearance-none cursor-pointer" max="100" min="50" type="range" value="85"/><span class="font-label-sm text-[11px] text-text-primary font-bold">85%</span></div></div><div class="flex flex-col gap-1"><label class="font-label-sm text-[11px] text-text-secondary">Entity Modalities</label><div class="grid grid-cols-2 gap-1.5"><div class="flex items-center gap-1.5 p-1.5 rounded bg-surface-elevated border border-border-subtle cursor-pointer hover:border-border-strong"><span class="w-2 h-2 rounded-full bg-status-critical"></span><span class="font-label-sm text-[11px] text-text-primary">Suspects (14)</span></div><div class="flex items-center gap-1.5 p-1.5 rounded bg-surface-elevated border border-border-subtle cursor-pointer hover:border-border-strong"><span class="w-2 h-2 rounded-full bg-status-warning"></span><span class="font-label-sm text-[11px] text-text-primary">Vehicles (8)</span></div><div class="flex items-center gap-1.5 p-1.5 rounded bg-surface-elevated border border-border-subtle cursor-pointer hover:border-border-strong"><span class="w-2 h-2 rounded-full bg-status-success"></span><span class="font-label-sm text-[11px] text-text-primary">Wallets (31)</span></div><div class="flex items-center gap-1.5 p-1.5 rounded bg-surface-elevated border border-border-subtle cursor-pointer hover:border-border-strong"><span class="w-2 h-2 rounded-full bg-text-secondary"></span><span class="font-label-sm text-[11px] text-text-primary">IMEIs (19)</span></div></div></div></div></div></div><div class="p-space-md border-t border-border-subtle bg-surface-root/70 flex items-center justify-between"><div class="flex flex-col"><span class="font-label-sm text-[10px] text-text-muted uppercase">Cluster Graph Cache</span><span class="font-label-sm text-label-sm text-text-primary font-semibold">4,208 Nodes // 18,912 Edges</span></div><span class="material-symbols-outlined text-text-muted text-[18px] hover:text-text-primary cursor-pointer transition-colors">refresh</span></div></aside><div class="pl-80"><main class="relative pt-16 min-h-screen bg-surface-root"><div class="flex flex-col w-full h-[calc(100vh-4rem)] overflow-hidden select-none bg-surface-root">
+<!-- Top Forensic Navigation / Status Sub-Header -->
+<div class="flex items-center justify-between px-space-md py-space-xs bg-surface-card border-b border-border-subtle shrink-0">
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-sm text-[11px] uppercase tracking-wider text-text-primary font-bold">TOPOLOGICAL GRAPH EXPLORER</span>
+</div>
+<div class="flex items-center gap-2 px-space-sm py-1 rounded bg-surface-elevated border border-border-subtle">
+<span class="material-symbols-outlined text-text-muted text-[14px]">device_hub</span>
+<span class="font-label-sm text-[11px] text-text-secondary font-medium">TARGET: HYDRA CARGO TRANSIT // SYNDICATE #C-901</span>
+</div>
+<div class="hidden xl:flex items-center gap-1.5 px-space-sm py-1 rounded bg-surface-elevated border border-border-subtle">
+<span class="font-label-sm text-[10px] text-text-muted">EDGES WEIGHT:</span>
+<span class="font-label-sm text-[11px] text-text-primary font-semibold">&gt;70% PROBABILITY CONFIRMED</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<div class="flex items-center bg-surface-elevated rounded border border-border-subtle p-0.5">
+<button class="px-2.5 py-1 rounded bg-primary text-surface-root font-label-sm text-[11px] font-semibold transition-all shadow-sm" id="layout-force">Force-Directed</button>
+<button class="px-2.5 py-1 rounded text-text-secondary hover:text-text-primary font-label-sm text-[11px] font-medium transition-all" id="layout-hier">Hierarchical</button>
+<button class="px-2.5 py-1 rounded text-text-secondary hover:text-text-primary font-label-sm text-[11px] font-medium transition-all" id="layout-circ">Circular Radial</button>
+</div>
+<div class="h-4 w-px bg-border-subtle"></div>
+<button class="flex items-center gap-1.5 px-space-sm py-1 rounded bg-surface-elevated hover:bg-surface-bright text-text-primary border border-border-subtle font-label-sm text-[11px] font-medium transition-colors">
+<span class="material-symbols-outlined text-[15px] text-text-primary">add_circle</span>
+<span>Add Node</span>
+</button>
+<button class="flex items-center gap-1.5 px-space-sm py-1 rounded bg-primary text-surface-root font-label-sm text-[11px] font-semibold hover:bg-primary/90 transition-opacity">
+<span class="material-symbols-outlined text-[15px]">file_download</span>
+<span>Export Graph</span>
+</button>
+</div>
+</div>
+<!-- Operational Graph Sub-Toolbar -->
+<div class="flex items-center justify-between px-space-md py-1.5 bg-surface-card border-b border-border-subtle shrink-0">
+<!-- Interactive Graph Tools & Controls -->
+<div class="flex items-center gap-space-sm">
+<div class="flex items-center bg-surface-elevated rounded border border-border-subtle p-0.5">
+<button class="p-1 rounded bg-surface-bright text-text-primary transition-colors" title="Select &amp; Marquee Tool">
+<span class="material-symbols-outlined text-[18px]">near_me</span>
+</button>
+<button class="p-1 rounded text-text-muted hover:text-text-primary transition-colors" title="Hand Pan">
+<span class="material-symbols-outlined text-[18px]">pan_tool</span>
+</button>
+<button class="p-1 rounded text-text-muted hover:text-text-primary transition-colors" title="Lasso Link Selection">
+<span class="material-symbols-outlined text-[18px]">gesture</span>
+</button>
+</div>
+<!-- Edge Weight Threshold Filter -->
+<div class="flex items-center gap-2 px-space-sm py-1 rounded bg-surface-elevated border border-border-subtle">
+<span class="material-symbols-outlined text-text-muted text-[16px]">tune</span>
+<span class="font-label-sm text-[11px] text-text-secondary">Min Edge Weight:</span>
+<input class="w-20 accent-primary h-1 bg-border-strong rounded appearance-none cursor-pointer" id="edge-slider" max="95" min="50" type="range" value="70"/>
+<span class="font-label-sm text-[11px] text-text-primary font-bold" id="edge-val">70%</span>
+</div>
+<!-- Time Slider Filter -->
+<div class="flex items-center gap-2 px-space-sm py-1 rounded bg-surface-elevated border border-border-subtle">
+<span class="material-symbols-outlined text-text-muted text-[16px]">schedule</span>
+<span class="font-label-sm text-[11px] text-text-secondary">Timeframe:</span>
+<div class="flex items-center bg-surface-card rounded border border-border-subtle p-0.5">
+<button class="px-1.5 py-0.5 rounded font-label-sm text-[10px] text-text-muted hover:text-text-primary">7D</button>
+<button class="px-1.5 py-0.5 rounded bg-surface-elevated font-label-sm text-[10px] text-text-primary font-bold">30D</button>
+<button class="px-1.5 py-0.5 rounded font-label-sm text-[10px] text-text-muted hover:text-text-primary">All Time</button>
+</div>
+</div>
+<!-- Physics Mode Toggle -->
+<div class="flex items-center gap-2 px-space-sm py-1 rounded bg-surface-elevated border border-border-subtle">
+<span class="font-label-sm text-[11px] text-text-secondary">Physics Relaxer:</span>
+<button class="w-8 h-4 rounded-full bg-primary flex items-center justify-end p-0.5 cursor-pointer" id="toggle-physics">
+<span class="w-3 h-3 rounded-full bg-surface-root"></span>
+</button>
+</div>
+</div>
+<!-- Forensic Node Class Legend -->
+<div class="hidden lg:flex items-center gap-3">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 bg-status-critical rotate-45 inline-block rounded-xs"></span>
+<span class="font-label-sm text-[11px] text-text-primary">Suspect Hub</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 bg-status-warning inline-block rounded-xs"></span>
+<span class="font-label-sm text-[11px] text-text-primary">Shell Corp / Bank</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 bg-text-primary rotate-45 inline-block"></span>
+<span class="font-label-sm text-[11px] text-text-primary">Vehicle / Transport</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 bg-status-success rounded-full inline-block"></span>
+<span class="font-label-sm text-[11px] text-text-primary">Location / Geofence</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 bg-text-secondary rounded-xs inline-block"></span>
+<span class="font-label-sm text-[11px] text-text-primary">Linked Case File</span>
+</div>
+</div>
+</div>
+<!-- Main Canvas & Inspector Splitting Container -->
+<div class="relative flex flex-1 w-full overflow-hidden">
+<!-- SVG Network Graph Canvas Container -->
+<div class="relative flex-1 h-full w-full bg-surface-root overflow-hidden cursor-grab active:cursor-grabbing" id="graph-viewport">
+<!-- Crisp Technical Grid Background -->
+<svg class="absolute inset-0 w-full h-full pointer-events-none opacity-25" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern height="40" id="tactical-grid" patternunits="userSpaceOnUse" width="40">
+<path class="text-border-subtle" d="M 40 0 L 0 0 0 40" fill="none" stroke="currentColor" stroke-width="0.5"></path>
+<circle class="text-text-muted" cx="0" cy="0" fill="currentColor" r="0.75"></circle>
+</pattern>
+</defs>
+<rect fill="url(#tactical-grid)" height="100%" width="100%"></rect>
+</svg>
+<!-- Zoom & Reticle Overlays (Canvas HUD) -->
+<div class="absolute top-4 left-4 z-20 flex flex-col gap-1 p-1 bg-surface-card/95 border border-border-subtle backdrop-blur rounded shadow-md">
+<button class="w-7 h-7 flex items-center justify-center rounded bg-surface-elevated hover:bg-surface-bright text-text-primary transition-colors" title="Zoom In">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+<button class="w-7 h-7 flex items-center justify-center rounded bg-surface-elevated hover:bg-surface-bright text-text-primary transition-colors" title="Zoom Out">
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</button>
+<button class="w-7 h-7 flex items-center justify-center rounded bg-surface-elevated hover:bg-surface-bright text-text-primary transition-colors" title="Reset Viewport">
+<span class="material-symbols-outlined text-[16px]">center_focus_strong</span>
+</button>
+<button class="w-7 h-7 flex items-center justify-center rounded bg-surface-elevated hover:bg-surface-bright text-text-primary transition-colors" title="Cluster Hull Mask">
+<span class="material-symbols-outlined text-[16px]">blur_circular</span>
+</button>
+</div>
+<!-- Real-Time Metrics HUD (Canvas top right corner) -->
+<div class="absolute top-4 right-4 z-20 hidden md:flex items-center gap-space-sm px-space-md py-1.5 bg-surface-card/95 border border-border-subtle backdrop-blur rounded shadow-md">
+<div class="flex flex-col">
+<span class="font-label-sm text-[10px] text-text-muted uppercase">GRAPH TRAVERSAL</span>
+<span class="font-label-sm text-caption text-text-primary font-bold">DEPTH 3 // CONFIDENCE &gt;= 70%</span>
+</div>
+<div class="h-6 w-px bg-border-subtle"></div>
+<div class="flex flex-col">
+<span class="font-label-sm text-[10px] text-text-muted uppercase">MODULARITY INDEX</span>
+<span class="font-label-sm text-caption text-status-warning font-bold">0.842 (High Cluster)</span>
+</div>
+</div>
+<!-- High-Contrast Clean Network Graph Canvas -->
+<svg class="w-full h-full" id="interactive-svg-canvas" preserveaspectratio="xMidYMid meet" viewbox="0 0 1200 800">
+<!-- Crisp Cluster Enclosures (Clean borders, zero neon blur) -->
+<g class="cluster-hulls">
+<!-- Corporate laundering hull -->
+<polygon fill="#141619" fill-opacity="0.45" points="560,320 830,190 920,290 730,420" stroke="#F59E0B" stroke-dasharray="4,4" stroke-opacity="0.5" stroke-width="1"></polygon>
+<text class="font-label-sm text-[11px] font-semibold tracking-wider" fill="#F59E0B" x="760" y="220">CORP SHELL CLUSTER</text>
+<!-- Tactical Fleet Hull -->
+<polygon fill="#141619" fill-opacity="0.45" points="180,480 390,440 370,640 160,610" stroke="#3B424D" stroke-dasharray="4,4" stroke-opacity="0.7" stroke-width="1"></polygon>
+<text class="font-label-sm text-[11px] font-semibold tracking-wider" fill="#9CA3AF" x="210" y="625">LOGISTICS &amp; ANPR TRACE</text>
+</g>
+<!-- Interconnecting Edges (Crisp, High-Contrast Lines) -->
+<g class="network-edges">
+<!-- Hub -> Apex Logistics LLC -->
+<line stroke="#F59E0B" stroke-width="2" x1="560" x2="740" y1="360" y2="280"></line>
+<!-- Hub -> D. Vance (Ghost Alias) -->
+<line stroke="#9CA3AF" stroke-dasharray="5,4" stroke-width="1.75" x1="560" x2="400" y1="360" y2="220"></line>
+<!-- Hub -> 2023 Black Ford F-250 -->
+<line stroke="#3B424D" stroke-width="2" x1="560" x2="310" y1="360" y2="520"></line>
+<!-- Hub -> Safehouse Unit 4B -->
+<line stroke="#10B981" stroke-width="2" x1="560" x2="620" y1="360" y2="560"></line>
+<!-- Hub -> Cold Case FIR-2019-892 -->
+<line stroke="#6B7280" stroke-dasharray="4,4" stroke-width="1.75" x1="560" x2="790" y1="360" y2="490"></line>
+<!-- Apex Logistics -> Caymans Shadow Account -->
+<line stroke="#F59E0B" stroke-opacity="0.8" stroke-width="1.5" x1="740" x2="880" y1="280" y2="240"></line>
+<!-- Apex Logistics -> Front Port Cargo Terminal -->
+<line stroke="#F59E0B" stroke-opacity="0.8" stroke-width="1.5" x1="740" x2="840" y1="280" y2="380"></line>
+<!-- Ford F-250 -> Burner Phone IMEI #881 -->
+<line stroke="#3B424D" stroke-width="1.5" x1="310" x2="200" y1="520" y2="540"></line>
+<!-- Ford F-250 -> Warehouse Newark Pier 12 -->
+<line stroke="#3B424D" stroke-width="1.5" x1="310" x2="330" y1="520" y2="660"></line>
+<!-- Safehouse -> Encrypted Starlink Terminal -->
+<line stroke="#10B981" stroke-opacity="0.8" stroke-width="1.5" x1="620" x2="570" y1="560" y2="690"></line>
+<!-- Ghost Alias -> Signal App Handle 'Nyx_88' -->
+<line stroke="#9CA3AF" stroke-dasharray="3,3" stroke-width="1.5" x1="400" x2="290" y1="220" y2="160"></line>
+</g>
+<!-- Edge Confidence Badges / Relational Callouts -->
+<g class="edge-labels select-none pointer-events-none">
+<!-- Badge on Hub -> Apex -->
+<g transform="translate(635, 305)">
+<rect fill="#141619" height="18" rx="3" stroke="#3B424D" stroke-width="1" width="105" x="-4" y="-10"></rect>
+<text class="font-label-sm text-[9px] font-bold" fill="#F59E0B" text-anchor="middle" x="48" y="3">SHELL ENTITY 91%</text>
+</g>
+<!-- Badge on Hub -> D. Vance Ghost -->
+<g transform="translate(445, 275)">
+<rect fill="#141619" height="18" rx="3" stroke="#3B424D" stroke-width="1" width="112" x="-4" y="-10"></rect>
+<text class="font-label-sm text-[9px] font-bold" fill="#F3F4F6" text-anchor="middle" x="52" y="3">BURNER CDR: 42 PINGS</text>
+</g>
+<!-- Badge on Hub -> Ford F-250 -->
+<g transform="translate(390, 425)">
+<rect fill="#141619" height="18" rx="3" stroke="#3B424D" stroke-width="1" width="124" x="-4" y="-10"></rect>
+<text class="font-label-sm text-[9px] font-bold" fill="#9CA3AF" text-anchor="middle" x="58" y="3">ANPR SIGHTING 96%</text>
+</g>
+<!-- Badge on Hub -> Safehouse -->
+<g transform="translate(565, 460)">
+<rect fill="#141619" height="18" rx="3" stroke="#3B424D" stroke-width="1" width="120" x="-4" y="-10"></rect>
+<text class="font-label-sm text-[9px] font-bold" fill="#10B981" text-anchor="middle" x="56" y="3">GEOFENCE 3 MATCHES</text>
+</g>
+<!-- Badge on Hub -> Cold Case -->
+<g transform="translate(680, 435)">
+<rect fill="#141619" height="18" rx="3" stroke="#3B424D" stroke-width="1" width="118" x="-4" y="-10"></rect>
+<text class="font-label-sm text-[9px] font-bold" fill="#9CA3AF" text-anchor="middle" x="55" y="3">MO MATCH 89% (AI)</text>
+</g>
+</g>
+<!-- Network Graph Nodes -->
+<g class="network-nodes">
+<!-- 1. CENTER HUB: Viktor 'Kestrel' Rostov -->
+<g class="cursor-pointer group" transform="translate(560, 360)">
+<circle class="text-status-critical" cx="0" cy="0" fill="#141619" r="38" stroke="#EF4444" stroke-width="2.5"></circle>
+<!-- Suspect Icon -->
+<circle cx="0" cy="0" fill="#1D2024" r="30"></circle>
+<text class="material-symbols-outlined text-[24px]" fill="#F3F4F6" text-anchor="middle" x="0" y="5">person</text>
+<!-- Badge & Name -->
+<rect fill="#0B0C0E" height="22" rx="4" stroke="#3B424D" stroke-width="1" width="140" x="-70" y="44"></rect>
+<text class="font-headline-sm text-[11px] font-bold" fill="#F3F4F6" text-anchor="middle" x="0" y="59">Viktor "Kestrel" Rostov</text>
+<!-- Tag -->
+<rect fill="#EF4444" height="16" rx="2" width="90" x="-45" y="-52"></rect>
+<text class="font-label-sm text-[9px] font-bold tracking-wider" fill="#FFFFFF" text-anchor="middle" x="0" y="-40">KINGPIN // 98%</text>
+</g>
+<!-- 2. SELECTED NODE: Apex Logistics LLC (Solid Amber with High-Contrast border) -->
+<g class="cursor-pointer group ring-node" id="node-apex" transform="translate(740, 280)">
+<!-- High-Contrast Crisp Selection Ring -->
+<rect fill="none" height="60" rx="8" stroke="#FFFFFF" stroke-dasharray="4,2" stroke-width="1.5" width="60" x="-30" y="-30"></rect>
+<rect fill="#141619" height="48" rx="6" stroke="#F59E0B" stroke-width="2" width="48" x="-24" y="-24"></rect>
+<text class="material-symbols-outlined text-[22px]" fill="#F59E0B" text-anchor="middle" x="0" y="7">domain</text>
+<!-- Label -->
+<rect fill="#0B0C0E" height="20" rx="3" stroke="#3B424D" stroke-width="1" width="130" x="-65" y="32"></rect>
+<text class="font-headline-sm text-[11px] font-semibold" fill="#F3F4F6" text-anchor="middle" x="0" y="46">Apex Logistics LLC</text>
+<!-- Badge -->
+<rect fill="#1D2024" height="15" rx="2" stroke="#F59E0B" stroke-width="0.5" width="84" x="-42" y="-38"></rect>
+<text class="font-label-sm text-[8px] font-bold" fill="#F59E0B" text-anchor="middle" x="0" y="-27">DELAWARE SHELL</text>
+</g>
+<!-- 3. NODE: D. Vance (Ghost Alias) -->
+<g class="cursor-pointer group" transform="translate(400, 220)">
+<circle cx="0" cy="0" fill="#141619" r="22" stroke="#9CA3AF" stroke-width="1.5"></circle>
+<text class="material-symbols-outlined text-[18px]" fill="#F3F4F6" text-anchor="middle" x="0" y="6">incognito</text>
+<rect fill="#0B0C0E" height="18" rx="3" stroke="#2A2E35" stroke-width="1" width="120" x="-60" y="28"></rect>
+<text class="font-body-sm text-[10px] font-semibold" fill="#F3F4F6" text-anchor="middle" x="0" y="41">D. Vance (Ghost Alias)</text>
+</g>
+<!-- 4. NODE: 2023 Black Ford F-250 (Vehicle Neutral Diamond) -->
+<g class="cursor-pointer group" transform="translate(310, 520)">
+<rect fill="#141619" height="40" rx="4" stroke="#FFFFFF" stroke-width="1.5" transform="rotate(45)" width="40" x="-20" y="-20"></rect>
+<text class="material-symbols-outlined text-[18px]" fill="#F3F4F6" text-anchor="middle" x="0" y="6">local_shipping</text>
+<rect fill="#0B0C0E" height="18" rx="3" stroke="#2A2E35" stroke-width="1" width="140" x="-70" y="28"></rect>
+<text class="font-body-sm text-[10px] font-semibold" fill="#F3F4F6" text-anchor="middle" x="0" y="41">Ford F-250 (VIN: *9982)</text>
+</g>
+<!-- 5. NODE: Safehouse Unit 4B, Newark Docks -->
+<g class="cursor-pointer group" transform="translate(620, 560)">
+<circle cx="0" cy="0" fill="#141619" r="22" stroke="#10B981" stroke-width="2"></circle>
+<text class="material-symbols-outlined text-[18px]" fill="#10B981" text-anchor="middle" x="0" y="6">warehouse</text>
+<rect fill="#0B0C0E" height="18" rx="3" stroke="#2A2E35" stroke-width="1" width="140" x="-70" y="28"></rect>
+<text class="font-body-sm text-[10px] font-semibold" fill="#F3F4F6" text-anchor="middle" x="0" y="41">Safehouse 4B - Newark Docks</text>
+</g>
+<!-- 6. NODE: Cold Case FIR-2019-892 (Case Shield) -->
+<g class="cursor-pointer group" transform="translate(790, 490)">
+<rect fill="#141619" height="36" rx="4" stroke="#6B7280" stroke-width="1.5" width="36" x="-18" y="-18"></rect>
+<text class="material-symbols-outlined text-[18px]" fill="#9CA3AF" text-anchor="middle" x="0" y="6">shield</text>
+<rect fill="#0B0C0E" height="18" rx="3" stroke="#2A2E35" stroke-width="1" width="130" x="-65" y="26"></rect>
+<text class="font-body-sm text-[10px] font-semibold" fill="#F3F4F6" text-anchor="middle" x="0" y="39">Case #FIR-2019-892</text>
+</g>
+<!-- Peripheral Sub-Cluster Nodes -->
+<!-- Caymans Shadow Account -->
+<g class="cursor-pointer" transform="translate(880, 240)">
+<circle cx="0" cy="0" fill="#141619" r="14" stroke="#F59E0B" stroke-width="1.25"></circle>
+<text class="material-symbols-outlined text-[14px]" fill="#F59E0B" text-anchor="middle" x="0" y="4">account_balance</text>
+<text class="font-label-sm text-[9px]" fill="#9CA3AF" text-anchor="middle" x="0" y="24">Caymans Clr #902</text>
+</g>
+<!-- Port Cargo Terminal -->
+<g class="cursor-pointer" transform="translate(840, 380)">
+<circle cx="0" cy="0" fill="#141619" r="14" stroke="#F59E0B" stroke-width="1.25"></circle>
+<text class="material-symbols-outlined text-[14px]" fill="#F59E0B" text-anchor="middle" x="0" y="4">anchor</text>
+<text class="font-label-sm text-[9px]" fill="#9CA3AF" text-anchor="middle" x="0" y="24">Pier 51 Manifest</text>
+</g>
+<!-- Burner IMEI -->
+<g class="cursor-pointer" transform="translate(200, 540)">
+<circle cx="0" cy="0" fill="#141619" r="14" stroke="#3B424D" stroke-width="1.25"></circle>
+<text class="material-symbols-outlined text-[14px]" fill="#9CA3AF" text-anchor="middle" x="0" y="4">phone_android</text>
+<text class="font-label-sm text-[9px]" fill="#9CA3AF" text-anchor="middle" x="0" y="24">IMEI: 35894101</text>
+</g>
+<!-- Newark Pier 12 Warehouse -->
+<g class="cursor-pointer" transform="translate(330, 660)">
+<circle cx="0" cy="0" fill="#141619" r="14" stroke="#3B424D" stroke-width="1.25"></circle>
+<text class="material-symbols-outlined text-[14px]" fill="#9CA3AF" text-anchor="middle" x="0" y="4">location_on</text>
+<text class="font-label-sm text-[9px]" fill="#9CA3AF" text-anchor="middle" x="0" y="24">Pier 12 Depot</text>
+</g>
+<!-- Starlink Uplink -->
+<g class="cursor-pointer" transform="translate(570, 690)">
+<circle cx="0" cy="0" fill="#141619" r="14" stroke="#10B981" stroke-width="1.25"></circle>
+<text class="material-symbols-outlined text-[14px]" fill="#10B981" text-anchor="middle" x="0" y="4">satellite_alt</text>
+<text class="font-label-sm text-[9px]" fill="#9CA3AF" text-anchor="middle" x="0" y="24">MAC: 00:25:96:FF</text>
+</g>
+<!-- Signal Handle -->
+<g class="cursor-pointer" transform="translate(290, 160)">
+<circle cx="0" cy="0" fill="#141619" r="14" stroke="#9CA3AF" stroke-width="1.25"></circle>
+<text class="material-symbols-outlined text-[14px]" fill="#F3F4F6" text-anchor="middle" x="0" y="4">chat</text>
+<text class="font-label-sm text-[9px]" fill="#9CA3AF" text-anchor="middle" x="0" y="24">Nyx_88 (Signal)</text>
+</g>
+</g>
+</svg>
+<!-- Bottom Interactive Time-Series Playback Scrubber -->
+<div class="absolute bottom-3 left-4 right-4 z-20 flex items-center justify-between p-2.5 rounded bg-surface-card/95 border border-border-subtle backdrop-blur shadow-md">
+<div class="flex items-center gap-space-sm">
+<button class="p-1.5 rounded bg-surface-elevated hover:bg-surface-bright text-text-primary border border-border-subtle transition-colors">
+<span class="material-symbols-outlined text-[18px]">play_arrow</span>
+</button>
+<div class="flex flex-col">
+<span class="font-label-sm text-[10px] text-text-muted uppercase">INCIDENT TIMELINE RUNNER</span>
+<span class="font-label-sm text-body-sm text-text-primary font-semibold">14 OCT 2024 — 28 OCT 2024</span>
+</div>
+</div>
+<!-- Activity Sparkline & Clean Scrub Track -->
+<div class="flex-1 max-w-xl mx-4 flex flex-col gap-1">
+<div class="h-6 w-full flex items-end gap-1 px-1">
+<div class="flex-1 bg-surface-elevated h-2 rounded-xs"></div>
+<div class="flex-1 bg-surface-elevated h-3 rounded-xs"></div>
+<div class="flex-1 bg-border-strong h-5 rounded-xs"></div>
+<div class="flex-1 bg-border-strong h-4 rounded-xs"></div>
+<div class="flex-1 bg-status-critical/80 h-6 rounded-xs" title="Heist Event Spike"></div>
+<div class="flex-1 bg-primary h-5 rounded-xs"></div>
+<div class="flex-1 bg-surface-elevated h-3 rounded-xs"></div>
+<div class="flex-1 bg-status-warning/80 h-5 rounded-xs"></div>
+<div class="flex-1 bg-surface-elevated h-2 rounded-xs"></div>
+</div>
+<div class="relative w-full h-1.5 bg-surface-elevated rounded-full overflow-hidden border border-border-subtle">
+<div class="absolute left-0 top-0 bottom-0 w-3/5 bg-primary"></div>
+<div class="absolute left-[60%] top-1/2 -translate-y-1/2 w-3 h-3 rounded-full bg-primary border-2 border-surface-root"></div>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm text-text-muted">Cluster Density:</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-surface-elevated text-text-primary border border-border-subtle font-bold">14 Active Entities</span>
+</div>
+</div>
+</div>
+<!-- Collapsible Node Inspection Drawer (320px wide) -->
+<div class="w-80 shrink-0 bg-surface-card border-l border-border-subtle flex flex-col justify-between overflow-y-auto z-30 transition-all duration-300" id="inspector-drawer">
+<!-- Drawer Content -->
+<div class="flex flex-col">
+<!-- Drawer Header -->
+<div class="p-space-md bg-surface-elevated border-b border-border-subtle flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-xs bg-status-warning"></span>
+<div class="flex flex-col">
+<span class="font-label-sm text-[10px] text-text-muted uppercase">ENTITY INSPECTOR</span>
+<span class="font-headline-sm text-body-sm font-bold text-text-primary">Apex Logistics LLC</span>
+</div>
+</div>
+<span class="font-label-sm text-[10px] px-1.5 py-0.5 rounded bg-status-critical/15 text-status-critical border border-status-critical/30 font-bold">RISK: 94/100</span>
+</div>
+<!-- Entity Telemetry & Visual Card -->
+<div class="p-space-md flex flex-col gap-space-md">
+<!-- Corporate Registry Detail -->
+<div class="p-space-sm rounded bg-surface-root border border-border-subtle flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-[10px] text-text-muted uppercase">REGISTRATION ID</span>
+<span class="font-label-sm text-label-sm text-text-primary font-semibold">DE-89210-LLC</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-[10px] text-text-muted uppercase">FEDERAL EIN / TAX</span>
+<span class="font-label-sm text-label-sm text-text-primary">XX-XXX8419</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-[10px] text-text-muted uppercase">FORMATION DATE</span>
+<span class="font-label-sm text-label-sm text-text-primary">14-MAR-2021 (Wilmington)</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-[10px] text-text-muted uppercase">STATUS</span>
+<span class="font-label-sm text-[10px] px-1.5 py-0.5 rounded bg-status-warning/15 text-status-warning border border-status-warning/30 font-bold">FLAGGED // SHELL</span>
+</div>
+</div>
+<!-- Known Directors / Beneficial Owners -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-[10px] text-text-muted uppercase font-semibold">KNOWN CONTROLLERS &amp; PROXIES</span>
+<span class="font-label-sm text-[10px] text-text-primary">3 Proxies</span>
+</div>
+<div class="flex flex-col gap-1">
+<div class="p-2 rounded bg-surface-elevated border border-border-subtle flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded-full bg-status-critical/15 border border-status-critical/30 flex items-center justify-center text-status-critical">
+<span class="material-symbols-outlined text-[14px]">person</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-caption font-bold text-text-primary">V. Rostov</span>
+<span class="font-label-sm text-[9px] text-text-muted">Beneficial Owner (Undisclosed)</span>
+</div>
+</div>
+<span class="font-label-sm text-[11px] text-status-critical font-bold">98% Link</span>
+</div>
+<div class="p-2 rounded bg-surface-elevated border border-border-subtle flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded-full bg-surface-card border border-border-subtle flex items-center justify-center text-text-secondary">
+<span class="material-symbols-outlined text-[14px]">person_outline</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-caption font-bold text-text-primary">G. Martinez (Nominee)</span>
+<span class="font-label-sm text-[9px] text-text-muted">Registered Agent // 142 Corps</span>
+</div>
+</div>
+<span class="font-label-sm text-[11px] text-status-warning font-bold">Nominee</span>
+</div>
+</div>
+</div>
+<!-- Cross-Case Evidence Links (Multi-FIR Links) -->
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-[10px] text-text-muted uppercase font-semibold">CROSS-CASE ASSOCIATIONS</span>
+<span class="font-label-sm text-label-sm text-text-primary font-bold">4 Active Cases</span>
+</div>
+<div class="space-y-1">
+<div class="p-2 rounded bg-surface-elevated border border-border-subtle flex items-center justify-between hover:border-border-strong cursor-pointer transition-colors">
+<div class="flex flex-col">
+<span class="font-headline-sm text-caption font-semibold text-text-primary">FBI-NY // OP RED TIDE</span>
+<span class="font-label-sm text-[9px] text-text-muted">Port of Newark Contraband Inflow</span>
+</div>
+<span class="material-symbols-outlined text-text-muted text-[16px]">open_in_new</span>
+</div>
+<div class="p-2 rounded bg-surface-elevated border border-border-subtle flex items-center justify-between hover:border-border-strong cursor-pointer transition-colors">
+<div class="flex flex-col">
+<span class="font-headline-sm text-caption font-semibold text-text-primary">HSI // CARTEL-FIN-440</span>
+<span class="font-label-sm text-[9px] text-text-muted">12 Linked Wire Cleanings ($4.2M)</span>
+</div>
+<span class="material-symbols-outlined text-text-muted text-[16px]">open_in_new</span>
+</div>
+</div>
+</div>
+<!-- Financial / Ledger Summary Telemetry -->
+<div class="flex flex-col gap-1.5">
+<span class="font-label-sm text-[10px] text-text-muted uppercase font-semibold">LINKED FINANCIAL ACCOUNTS</span>
+<div class="grid grid-cols-2 gap-1.5">
+<div class="p-2 rounded bg-surface-elevated border border-border-subtle text-center">
+<span class="font-label-sm text-[9px] text-text-muted block">ACCOUNTS</span>
+<span class="font-label-sm text-[14px] text-text-primary font-bold">12</span>
+</div>
+<div class="p-2 rounded bg-surface-elevated border border-border-subtle text-center">
+<span class="font-label-sm text-[9px] text-text-muted block">SUSPICIOUS VOL</span>
+<span class="font-label-sm text-[14px] text-status-warning font-bold">$18.4M</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Operational Triggers Drawer Footer -->
+<div class="p-space-md bg-surface-root border-t border-border-subtle flex flex-col gap-space-xs">
+<button class="w-full py-2 px-space-sm rounded bg-primary text-surface-root font-body-sm text-body-sm font-semibold hover:bg-primary/90 flex items-center justify-center gap-1.5 transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[16px]">hub</span>
+<span>Expand 2nd Degree Neighbors</span>
+</button>
+<div class="grid grid-cols-2 gap-1.5">
+<button class="py-1.5 px-space-xs rounded bg-surface-elevated hover:bg-surface-bright text-text-primary border border-border-subtle font-label-sm text-[11px] font-medium flex items-center justify-center gap-1 transition-colors">
+<span class="material-symbols-outlined text-[14px]">post_add</span>
+<span>Add to Brief</span>
+</button>
+<button class="py-1.5 px-space-xs rounded bg-surface-elevated hover:bg-surface-bright text-status-critical border border-border-subtle font-label-sm text-[11px] font-medium flex items-center justify-center gap-1 transition-colors">
+<span class="material-symbols-outlined text-[14px]">filter_center_focus</span>
+<span>Isolate Cluster</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Micro-interactions for layout switcher and range slider
+  document.getElementById('edge-slider')?.addEventListener('input', function(e) {
+    const val = e.target.value;
+    const label = document.getElementById('edge-val');
+    if (label) label.textContent = val + '%';
+  });
+
+  const buttons = ['layout-force', 'layout-hier', 'layout-circ'];
+  buttons.forEach(id => {
+    document.getElementById(id)?.addEventListener('click', function() {
+      buttons.forEach(bId => {
+        const btn = document.getElementById(bId);
+        if (btn) {
+          btn.className = "px-2.5 py-1 rounded text-text-secondary hover:text-text-primary font-label-sm text-[11px] font-medium transition-all";
+        }
+      });
+      this.className = "px-2.5 py-1 rounded bg-primary text-surface-root font-label-sm text-[11px] font-semibold transition-all shadow-sm";
+    });
+  });
+
+  // Toggle physics indicator
+  const toggleBtn = document.getElementById('toggle-physics');
+  let physicsActive = true;
+  toggleBtn?.addEventListener('click', function() {
+    physicsActive = !physicsActive;
+    if (physicsActive) {
+      toggleBtn.className = "w-8 h-4 rounded-full bg-primary flex items-center justify-end p-0.5 cursor-pointer";
+    } else {
+      toggleBtn.className = "w-8 h-4 rounded-full bg-surface-elevated border border-border-subtle flex items-center justify-start p-0.5 cursor-pointer";
+    }
+  });
+</script></main></div></body></html>

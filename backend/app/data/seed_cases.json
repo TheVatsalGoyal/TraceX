@@ -1,0 +1,883 @@
+[
+  {
+    "id": "case_009",
+    "caseNumber": "CASE #2024-ND-8891-HSI",
+    "title": "Metro Armored Depot Heist - Houston / Dallas Corridor",
+    "category": "Organized Syndicate: Armored Depot Breach",
+    "status": "Under Investigation",
+    "date": "2024-10-15",
+    "jurisdiction": "Houston / Dallas, Texas (FBI / HSI Joint)",
+    "severity": "SEVERITY I",
+    "syndicate_cluster": "Klaus Mercer Vault Syndicate",
+    "summary": "A heavily disciplined, 5-man tactical syndicate breached the Metro Armored Depot vault utilizing high-output 14.8 MHz RF jamming countermeasures to disable local alarms and cell uplinks. The perpetrators cut through a 12-inch hardened molybdenum alloy door using a pyro-chemical thermite lance (72/28 barium nitrate and atomized magnesium). Operators wore Scott Safety CBRN respirators with zero verbal chatter. $14.2M in bearer bonds and cash was exfiltrated into a customized turbo-diesel flatbed later torched in a tidal salt marsh with magnesium-phosphorus charges, with funds converted to Monero peel chains within 28 minutes.",
+    "victim_profile": "Commercial Cash Depot & Armored Logistics Facility",
+    "financial_loss": "$14,200,000",
+    "mo": {
+      "category": "Organized Syndicate: Armored Depot Breach",
+      "pretext": "Tactical breach with high-level electronic countermeasure spoofing",
+      "target_profile": "High-volume regional cash transit depot with legacy electronic perimeter sensors",
+      "contact_channel": ["Tactical Infiltration", "Bone-Conduction Haptic Signals", "IR Directional Pointers"],
+      "psychological_lever": "Complete sensory blackout and surgical zero-latency execution",
+      "coercion_sequence": [
+        "Deployment of 14.8 MHz RF broad-spectrum jamming blanket over 650m perimeter",
+        "Physical perimeter fence breach using silent hydraulic wire-cutters",
+        "Application of high-thermal thermite lance to primary vault alloy hinges (~3,400C)",
+        "Entry with Scott Safety respirators and ceramic Level IV ballistic strike plates",
+        "Exfiltration of bearer bonds and currency directly into modified heavy-duty flatbed",
+        "Total forensic sanitization via magnesium-phosphorus arson at salt marsh site 14 miles southwest"
+      ],
+      "impersonated_entities": ["None (Tactical Black-Op Identity)"],
+      "financial_instrument": "Rapid conversion to unhosted Monero (XMR) peel-chains and Tron-based Tether (USDT)",
+      "key_artifacts": [
+        "Thermite slag residue with 72/28 barium nitrate chemical profile",
+        "Torched 2022 Ford F-450 chassis with destroyed VIN in marshland",
+        "14.8 MHz frequency anomaly recorded on regional aviation band",
+        "Monero sub-address cluster [0x41f..89a]"
+      ],
+      "signature_phrases": [
+        "Audio silence protocol maintained - Zero verbal chatter recorded on internal depot CCTV"
+      ]
+    },
+    "tags": ["Armored Robbery", "Thermite Lance", "RF Jamming", "Monero Laundering", "Vehicle Arson", "Klaus Mercer Syndicate"]
+  },
+  {
+    "id": "case_010",
+    "caseNumber": "COLD CASE #2021-TX-4102",
+    "title": "Dallas Reserve Vault Robbery (Cold Case)",
+    "category": "Organized Syndicate: Armored Depot Breach",
+    "status": "Cold Case",
+    "date": "2021-12-12",
+    "jurisdiction": "Dallas, Texas (FBI Dallas Field Office)",
+    "severity": "SEVERITY I",
+    "syndicate_cluster": "Klaus Mercer Vault Syndicate",
+    "summary": "Unsolved vault heist targeting the regional reserve vault in Dallas. Perpetrators breached subterranean vaults using identical magnesium-ribbon thermite lances (70/30 barium nitrate mix) with 14.8 MHz localized communications jamming. Operators wore full-face respirators and communicated purely via hand gestures with zero audio recorded. A torched Dodge getaway truck was found 9 miles away in a rural ditch with forensic traces of military magnesium-phosphorus ignition.",
+    "victim_profile": "Regional Reserve Vault Storage Facility",
+    "financial_loss": "$9,800,000",
+    "mo": {
+      "category": "Organized Syndicate: Armored Depot Breach",
+      "pretext": "Subterranean covert infiltration with RF jamming blanket",
+      "target_profile": "Subterranean vault infrastructure handling regional bulk currency",
+      "contact_channel": ["Military Hand Signals", "Zero Radio Transmission"],
+      "psychological_lever": "Speed and sensor neutralization",
+      "coercion_sequence": [
+        "Electronic surveillance kill-switch activated on street grid",
+        "Localized 14.8 MHz RF signal suppression deployed",
+        "Magnesium-ribbon thermite lance burn through secondary molybdenum safe doors",
+        "Getaway in cloned commercial truck subsequently torched with magnesium-phosphorus"
+      ],
+      "impersonated_entities": ["Contract Security Uniforms"],
+      "financial_instrument": "Offshore shell routing (Panama) and peer-to-peer crypto peel mixers",
+      "key_artifacts": [
+        "Magnesium-ribbon thermite slag marks (70/30 barium nitrate)",
+        "Phosphorus residue on torched Dodge truck chassis",
+        "Radio frequency log hit on 14.8 MHz aviation band"
+      ],
+      "signature_phrases": ["Zero audio communication logged during 16-minute breach"]
+    },
+    "tags": ["Cold Case", "Vault Breach", "Thermite Lance", "RF Jamming", "Phosphorus Arson", "Klaus Mercer Syndicate"]
+  },
+  {
+    "id": "case_011",
+    "caseNumber": "CASE #2023-CHI-1109",
+    "title": "Illinois Interstate Vault Penetration",
+    "category": "Organized Syndicate: Armored Depot Breach",
+    "status": "Linked",
+    "date": "2023-11-04",
+    "jurisdiction": "Chicago, Illinois (FBI Chicago)",
+    "severity": "SEVERITY I",
+    "syndicate_cluster": "Klaus Mercer Vault Syndicate",
+    "summary": "Four masked operators infiltrated an interstate armored transit transfer hub outside Chicago at 02:45 AM. A portable 14.8 MHz RF blocker suppressed perimeter GSM/LoRa telemetry for 21 minutes while a barium-nitrate thermite torch cut the vault locking bar. Getaway box truck was burned under an overpass using thermite-phosphorus accelerant, and proceeds were routed into Monero swaps.",
+    "victim_profile": "Interstate Armored Transit Hub",
+    "financial_loss": "$6,400,000",
+    "mo": {
+      "category": "Organized Syndicate: Armored Depot Breach",
+      "pretext": "Covert night perimeter cut with RF suppression",
+      "target_profile": "Midwest armored carrier hub near highway interchange",
+      "contact_channel": ["Haptic Cues", "Zero Radio Chatter"],
+      "psychological_lever": "Total telemetry blackout and rapid extraction",
+      "coercion_sequence": [
+        "14.8 MHz RF jammer deployed from adjacent service road",
+        "Hydraulic cutter entry through rear loading bay gate",
+        "Thermite lance cut through vault lock housing",
+        "Box truck destroyed by phosphorus arson 11 miles east"
+      ],
+      "impersonated_entities": ["None (Tactical Black-Op Identity)"],
+      "financial_instrument": "Monero OTC swaps routed through Delaware logistics shell",
+      "key_artifacts": [
+        "Barium nitrate thermite residue",
+        "14.8 MHz RF spectrum spike on FAA tower log",
+        "Phosphorus-melted VIN plate on Freightliner box truck"
+      ],
+      "signature_phrases": ["Silent breach execution without verbal orders"]
+    },
+    "tags": ["Vault Breach", "Thermite Lance", "RF Jamming", "Monero", "Vehicle Arson"]
+  },
+  {
+    "id": "case_012",
+    "caseNumber": "COLD CASE #2022-AZ-3318",
+    "title": "Phoenix Regional Cash Transit Breach",
+    "category": "Organized Syndicate: Armored Depot Breach",
+    "status": "Cold Case",
+    "date": "2022-07-19",
+    "jurisdiction": "Phoenix, Arizona",
+    "severity": "SEVERITY II",
+    "syndicate_cluster": "Klaus Mercer Vault Syndicate",
+    "summary": "Unidentified tactical unit disabled rooftop cellular backhaul via broad-spectrum 868/915 MHz and 14.8 MHz jamming before using an exothermic thermite lance to compromise a cash sorting depot. Operators wore respirators and Level IV body armor. Cloned flatbed recovered burned in desert wash.",
+    "victim_profile": "Southwest Cash Sorting Facility",
+    "financial_loss": "$4,900,000",
+    "mo": {
+      "category": "Organized Syndicate: Armored Depot Breach",
+      "pretext": "Night-shift electronic blindfold and exothermic vault breach",
+      "target_profile": "Cash sorting vault with exposed rooftop telemetry relays",
+      "contact_channel": ["IR Strobes", "Hand Signals"],
+      "psychological_lever": "Complete communications denial",
+      "coercion_sequence": [
+        "Dual-band RF jammer activation (14.8 MHz + 915 MHz)",
+        "Exothermic thermite lance penetration of alloy vault frame",
+        "Removal of high-denomination currency pallets",
+        "Desert wash vehicle arson destroying forensic trace"
+      ],
+      "impersonated_entities": ["None"],
+      "financial_instrument": "USDT Tron bridge into offshore maritime freight front",
+      "key_artifacts": [
+        "Magnesium-barium thermite slag",
+        "Cloned license plate flatbed torched in desert wash"
+      ],
+      "signature_phrases": ["Zero radio or spoken communications captured"]
+    },
+    "tags": ["Cold Case", "Armored Robbery", "Thermite Lance", "RF Jamming", "Vehicle Arson"]
+  },
+  {
+    "id": "case_013",
+    "caseNumber": "CASE #2023-TX-7740",
+    "title": "San Antonio Logistics Compound Thermite Infiltration",
+    "category": "Organized Syndicate: Armored Depot Breach",
+    "status": "Linked",
+    "date": "2023-05-08",
+    "jurisdiction": "San Antonio, Texas",
+    "severity": "SEVERITY II",
+    "syndicate_cluster": "Klaus Mercer Vault Syndicate",
+    "summary": "Armed crew bypassed armored depot guards using perimeter RF jamming and breached the secondary bullion cage with an industrial thermite cutting lance. Suspects used cloned Texas commercial plates linked to a straw-buyer logistics shell firm.",
+    "victim_profile": "Bullion & Cash Storage Compound",
+    "financial_loss": "$3,750,000",
+    "mo": {
+      "category": "Organized Syndicate: Armored Depot Breach",
+      "pretext": "Perimeter signal suppression and rapid alloy cutting",
+      "target_profile": "Private armored storage facility outside city center",
+      "contact_channel": ["Bone-Conduction Haptic", "Zero Verbal"],
+      "psychological_lever": "Rapid 12-minute operational window",
+      "coercion_sequence": [
+        "Signal jammer neutralizes alarm cellular backup",
+        "Thermite torch melts bullion cage hinges",
+        "Escaped in cloned commercial flatbed"
+      ],
+      "impersonated_entities": ["Commercial Fleet Maintenance"],
+      "financial_instrument": "Shell trucking invoices and crypto OTC clearing",
+      "key_artifacts": [
+        "Cloned TX plates tied to straw buyer",
+        "Thermite lance nozzle fragments"
+      ],
+      "signature_phrases": ["No verbal communication observed on guard cameras"]
+    },
+    "tags": ["Vault Breach", "Thermite Lance", "Shell Fleet", "RF Jamming"]
+  },
+  {
+    "id": "case_001",
+    "caseNumber": "FIR/2024/0412",
+    "title": "CBI Impersonation Digital Arrest - Mumbai",
+    "category": "Cyber Scam: Digital Arrest",
+    "status": "Linked",
+    "date": "2024-03-15",
+    "jurisdiction": "Mumbai, Maharashtra",
+    "severity": "SEVERITY II",
+    "syndicate_cluster": "South Asia Digital Arrest Consortium",
+    "summary": "A 67-year-old retired school principal in Bandra West received an automated VoIP call from fake FedEx courier dispatch claiming a parcel containing 140g of MDMA narcotics and counterfeit passports in her name was intercepted. Escalated via Skype video to fake Mumbai Cyber Crime and CBI DIG officers seated before a police station backdrop, she was shown a forged Supreme Court Digital Arrest Warrant citing PMLA and kept under 8-hour video custody before transferring ₹14.5 lakh via RTGS to an RBI clearance mule account.",
+    "victim_profile": "Female, 67, Retired School Principal, living alone in Bandra West",
+    "financial_loss": "₹14,50,000",
+    "mo": {
+      "category": "Cyber Scam: Digital Arrest",
+      "pretext": "Courier parcel intercepted with narcotics (MDMA) linked to victim Aadhaar",
+      "target_profile": "Elderly retired professional living alone with substantial savings and low cyber literacy",
+      "contact_channel": ["VoIP Call (spoofed +91-11)", "Skype Video Call"],
+      "psychological_lever": "Panic over narcotics trafficking charges, shame, fear of immediate physical arrest, isolation",
+      "coercion_sequence": [
+        "Initial robocall from fake FedEx courier claiming parcel contained MDMA narcotics",
+        "Call transferred to fake Cyber Crime Inspector alleging Aadhaar misuse in 24 bank accounts",
+        "Escalated to fake CBI DIG via Skype featuring simulated police room and Indian flag",
+        "Screen sharing of forged Supreme Court non-bailable arrest warrant with victim photo and Aadhaar",
+        "Strict isolation order forbidding disconnecting camera or informing family",
+        "Mandatory RTGS transfer for RBI security verification with promised 2-hour refund"
+      ],
+      "impersonated_entities": [
+        "FedEx Express",
+        "Mumbai Police Cyber Cell",
+        "Central Bureau of Investigation (CBI)",
+        "Supreme Court of India",
+        "Reserve Bank of India"
+      ],
+      "financial_instrument": "RTGS transfer to mule current account at XYZ Bank, Connaught Place branch",
+      "key_artifacts": [
+        "Fake Supreme Court Arrest Warrant #SC/ARR/2024/4471",
+        "Counterfeit CBI ID Badge #CBI-DIG-7823",
+        "Forged RBI Verification Clearance Certificate",
+        "Skype feed with staged police headquarters background"
+      ],
+      "signature_phrases": [
+        "Your Aadhaar has been linked to a money laundering case under PMLA",
+        "Digital arrest warrant has been issued by Chief Justice bench",
+        "Do not disconnect the video link or field teams will breach your residence"
+      ]
+    },
+    "tags": ["Digital Arrest", "CBI Impersonation", "Narcotics Pretext", "Mule Account", "Skype Video", "Elderly Victim"]
+  },
+  {
+    "id": "case_002",
+    "caseNumber": "FIR/2024/1189",
+    "title": "TRAI Disconnection Digital Arrest - Delhi",
+    "category": "Cyber Scam: Digital Arrest",
+    "status": "Under Investigation",
+    "date": "2024-04-02",
+    "jurisdiction": "New Delhi, Delhi",
+    "severity": "SEVERITY II",
+    "syndicate_cluster": "South Asia Digital Arrest Consortium",
+    "summary": "A 59-year-old central government employee received an automated IVR call claiming all mobile numbers registered against his Aadhaar would be terminated within 2 hours due to illegal advertising and money laundering complaints. Transferred to fraudsters impersonating Delhi Police and NCB officers over WhatsApp video, he was placed under continuous digital custody and coerced into liquidating fixed deposits worth ₹22 lakh into designated RBI national security verification accounts.",
+    "victim_profile": "Male, 59, Senior Section Officer (Central Govt), residing in Rohini",
+    "financial_loss": "₹22,00,000",
+    "mo": {
+      "category": "Cyber Scam: Digital Arrest",
+      "pretext": "TRAI SIM deactivation notice citing harassment complaints and darknet money laundering",
+      "target_profile": "Approaching retirement government servant susceptible to disciplinary and criminal threats",
+      "contact_channel": ["IVR Automated Call", "WhatsApp Video Call", "Encrypted Telegram Voice"],
+      "psychological_lever": "Threat to career pension, public humiliation, impending 90-day judicial remand",
+      "coercion_sequence": [
+        "Automated TRAI notification warning of immediate 2-hour SIM disconnection",
+        "Keypad transfer to fake regulatory officer alleging a second SIM in victim name",
+        "Second transfer to fake NCB Special Task Force officer via WhatsApp video",
+        "Display of fake Enforcement Directorate and Ministry of Home Affairs letterhead",
+        "Demand for continuous video supervision while breaking fixed deposits at bank",
+        "RTGS/IMPS transfer to three designated national security verification mule accounts"
+      ],
+      "impersonated_entities": [
+        "Telecom Regulatory Authority of India (TRAI)",
+        "Delhi Police Special Cell",
+        "Narcotics Control Bureau (NCB)",
+        "Enforcement Directorate (ED)",
+        "Reserve Bank of India"
+      ],
+      "financial_instrument": "IMPS/RTGS transfers split across three mule accounts in Connaught Place and rural branches",
+      "key_artifacts": [
+        "Fake TRAI Notice with National Emblem",
+        "Counterfeit NCB Arrest Notice #NCB/DEL/2024/091",
+        "MHA Cyber Security Clearance Certificate"
+      ],
+      "signature_phrases": [
+        "All SIM cards linked to this identity are scheduled for termination in 120 minutes",
+        "Your credentials are tied to a money mule syndicate under PMLA",
+        "Cooperate with our video interrogation under digital arrest protocol"
+      ]
+    },
+    "tags": ["Digital Arrest", "TRAI Pretext", "NCB Impersonation", "WhatsApp Video", "Mule Account", "Fixed Deposit"]
+  },
+  {
+    "id": "case_003",
+    "caseNumber": "FIR/2024/0701",
+    "title": "Customs MDMA Parcel Scam - Bangalore",
+    "category": "Cyber Scam: Digital Arrest",
+    "status": "Linked",
+    "date": "2024-02-28",
+    "jurisdiction": "Bangalore, Karnataka",
+    "severity": "SEVERITY II",
+    "syndicate_cluster": "South Asia Digital Arrest Consortium",
+    "summary": "A 71-year-old retired professor in Malleshwaram was contacted via WhatsApp call by an alleged DHL representative claiming a parcel dispatched to Malaysia in his name contained MDMA narcotics and 16 unauthorized credit cards. Routed to uniformed impersonators claiming to be Bangalore Police and CBI officials on Zoom video for 14 hours, the victim transferred ₹8.7 lakh via RTGS to a CBI RBI-Monitored Escrow mule firm.",
+    "victim_profile": "Male, 71, Retired Professor/Scientist, residing in Malleshwaram",
+    "financial_loss": "₹8,70,000",
+    "mo": {
+      "category": "Cyber Scam: Digital Arrest",
+      "pretext": "DHL international parcel intercepted with MDMA narcotics and cloned debit cards",
+      "target_profile": "Retired academic with high social standing, sensitive to reputational damage",
+      "contact_channel": ["WhatsApp Voice Call", "Zoom Video Meeting"],
+      "psychological_lever": "Acute fear of public dishonor, threat of freezing pension and passport",
+      "coercion_sequence": [
+        "Automated IVR claiming DHL Bangalore air cargo intercepted illegal narcotics parcel",
+        "Transferred to Customs Clearance Desk operator providing docket #DHL-BLR-9921",
+        "Escalated to fake IPS/CBI officer on Zoom wearing uniform with authentic insignia",
+        "Shown counterfeit Supreme Court Asset Freezing Order over screen share",
+        "Instructed to transfer funds via RTGS to RBI-monitored clearance escrow",
+        "Continuous 14-hour confinement under video surveillance"
+      ],
+      "impersonated_entities": [
+        "DHL Express Logistics",
+        "Bangalore Customs Airport Division",
+        "Bangalore City Police Cyber Division",
+        "Central Bureau of Investigation (CBI)",
+        "Supreme Court of India"
+      ],
+      "financial_instrument": "RTGS transfer to cooperative bank current account registered to fake shell firm",
+      "key_artifacts": [
+        "Counterfeit DHL Air Waybill #BLR-MY-8841",
+        "Forged Supreme Court Asset Freezing Order",
+        "Fake Police ID Card showing IPS badge"
+      ],
+      "signature_phrases": [
+        "Your name is flagged on Interpol database for narcotics trafficking",
+        "You are under digital arrest surveillance through this secure video terminal",
+        "Funds must be audited by RBI certified forensic escrow"
+      ]
+    },
+    "tags": ["Digital Arrest", "Customs Pretext", "Narcotics Pretext", "Zoom Video", "Elderly Academic", "CBI Impersonation"]
+  },
+  {
+    "id": "case_014",
+    "caseNumber": "FIR/2023/9044",
+    "title": "FedEx Narcotics Parcel Digital Custody - Pune",
+    "category": "Cyber Scam: Digital Arrest",
+    "status": "Linked",
+    "date": "2023-11-22",
+    "jurisdiction": "Pune, Maharashtra",
+    "severity": "SEVERITY II",
+    "syndicate_cluster": "South Asia Digital Arrest Consortium",
+    "summary": "A 64-year-old retired bank manager in Kothrud received a spoofed +91-11 VoIP call pretending to be FedEx security regarding a Taiwan-bound parcel containing MDMA and fake passports. Transferred to fake CBI officials on Skype wearing police uniforms in front of national emblems, he was held under 10-hour digital arrest and coerced into wiring ₹19.2 lakh via RTGS.",
+    "victim_profile": "Male, 64, Retired Bank Officer, living alone in Pune",
+    "financial_loss": "₹19,20,000",
+    "mo": {
+      "category": "Cyber Scam: Digital Arrest",
+      "pretext": "FedEx parcel to Taiwan intercepted with MDMA and counterfeit passports",
+      "target_profile": "Retired senior citizen living alone with liquid savings",
+      "contact_channel": ["VoIP Call (spoofed +91-11)", "Skype Video Call"],
+      "psychological_lever": "Fear of PMLA money laundering prosecution and family shame",
+      "coercion_sequence": [
+        "Automated FedEx alert about seized Taiwan parcel",
+        "Transfer to fake Pune Cyber Cell inspector citing Aadhaar breach",
+        "Skype video escalation to fake CBI officer in staged police backdrop",
+        "Screen-shared forged Supreme Court Warrant citing PMLA Section 12",
+        "RTGS transfer to RBI security verification account"
+      ],
+      "impersonated_entities": ["FedEx Express", "Central Bureau of Investigation (CBI)", "Supreme Court of India", "Reserve Bank of India"],
+      "financial_instrument": "RTGS transfer to mule current account later layered via IMPS",
+      "key_artifacts": ["Fake Supreme Court Warrant #SC/ARR/2023/8104", "Skype station backdrop with CBI logo"],
+      "signature_phrases": ["Do not disconnect Skype or local police will arrest you", "Aadhaar linked to PMLA money laundering syndicate"]
+    },
+    "tags": ["Digital Arrest", "CBI Impersonation", "Skype Video", "FedEx Pretext", "PMLA"]
+  },
+  {
+    "id": "case_015",
+    "caseNumber": "FIR/2024/0519",
+    "title": "CBI Enforcement Directorate Video Interrogation - Chennai",
+    "category": "Cyber Scam: Digital Arrest",
+    "status": "Under Investigation",
+    "date": "2024-03-29",
+    "jurisdiction": "Chennai, Tamil Nadu",
+    "severity": "SEVERITY II",
+    "syndicate_cluster": "South Asia Digital Arrest Consortium",
+    "summary": "A 61-year-old software consultant was threatened via WhatsApp video by impersonators claiming to be Enforcement Directorate and CBI investigators after a fake courier customs seizure. Shown a forged Supreme Court restraint order bearing her Aadhaar details, she transferred ₹11.8 lakh to a fake RBI verification escrow account.",
+    "victim_profile": "Female, 61, Independent IT Consultant, Adyar, Chennai",
+    "financial_loss": "₹11,80,000",
+    "mo": {
+      "category": "Cyber Scam: Digital Arrest",
+      "pretext": "International courier seizure linked to PMLA laundering",
+      "target_profile": "Older professional working remotely",
+      "contact_channel": ["VoIP Call", "WhatsApp Video Call"],
+      "psychological_lever": "Fear of bank freeze and public indictment",
+      "coercion_sequence": [
+        "Courier customs seizure notification via spoofed VoIP",
+        "Escalation to fake ED/CBI panel on WhatsApp video",
+        "Screen-shared forged court order with victim Aadhaar",
+        "RTGS transfer to RBI audit mule account"
+      ],
+      "impersonated_entities": ["Enforcement Directorate (ED)", "Central Bureau of Investigation (CBI)", "Reserve Bank of India", "Supreme Court of India"],
+      "financial_instrument": "RTGS transfer to mule shell account",
+      "key_artifacts": ["Forged Supreme Court Restraint Order", "Fake ED Summons Seal"],
+      "signature_phrases": ["Funds will be verified by RBI and refunded within 2 hours", "National security non-disclosure order applies"]
+    },
+    "tags": ["Digital Arrest", "ED Impersonation", "CBI Impersonation", "Mule Account"]
+  },
+  {
+    "id": "case_016",
+    "caseNumber": "FIR/2023/8820",
+    "title": "Mumbai Airport Customs Contraband Warrant Fraud - Ahmedabad",
+    "category": "Cyber Scam: Digital Arrest",
+    "status": "Cold Case",
+    "date": "2023-09-14",
+    "jurisdiction": "Ahmedabad, Gujarat",
+    "severity": "SEVERITY III",
+    "syndicate_cluster": "South Asia Digital Arrest Consortium",
+    "summary": "Retired textile executive deceived by spoofed Mumbai Customs & CBI impersonators claiming his Aadhaar was used to ship synthetic narcotics. Held on Skype video for 6 hours and forced to wire ₹9.5 lakh to clear an alleged PMLA warrant.",
+    "victim_profile": "Male, 68, Retired Textile Businessman",
+    "financial_loss": "₹9,50,000",
+    "mo": {
+      "category": "Cyber Scam: Digital Arrest",
+      "pretext": "Airport customs narcotics parcel tied to victim Aadhaar",
+      "target_profile": "Affluent retired business owner",
+      "contact_channel": ["VoIP Call", "Skype Video Call"],
+      "psychological_lever": "Threat of immediate customs raid and asset seizure",
+      "coercion_sequence": [
+        "Mumbai Airport Customs seizure call",
+        "Skype interrogation by fake CBI officer",
+        "Forged arrest warrant screen-share",
+        "RTGS transfer to clearing mule"
+      ],
+      "impersonated_entities": ["Mumbai Customs", "Central Bureau of Investigation (CBI)", "Supreme Court of India"],
+      "financial_instrument": "RTGS transfer to shell trading current account",
+      "key_artifacts": ["Fake CBI badge screenshot", "Forged arrest warrant PDF"],
+      "signature_phrases": ["Remain on camera for digital custody clearance"]
+    },
+    "tags": ["Cold Case", "Digital Arrest", "Customs Pretext", "Skype Video"]
+  },
+  {
+    "id": "case_006",
+    "caseNumber": "FIR/2024/0288",
+    "title": "Ghost Vendor Shell Billing Corporate Fraud - Mumbai",
+    "category": "Corporate Fraud: Procurement Embezzlement",
+    "status": "Linked",
+    "date": "2024-03-08",
+    "jurisdiction": "Mumbai, Maharashtra (EOW)",
+    "severity": "SEVERITY II",
+    "syndicate_cluster": "Apex Industrial Shell Syndicate",
+    "summary": "A mid-size automotive OEM was defrauded of ₹1.45 crore over 14 months via seven non-existent ghost vendor accounts created in SAP ERP. A senior procurement manager colluded with external operators using forged GSTIN certificates, counterfeit weighbridge slips, and fictitious freight invoices for raw aluminum ingots that were never delivered. RTGS payouts were peeled into 42 mule accounts and converted to gold bullion.",
+    "victim_profile": "Corporate Entity (Tier-2 Auto Ancillary OEM, Annual Turnover ₹180 Cr)",
+    "financial_loss": "₹1,45,00,000",
+    "mo": {
+      "category": "Corporate Fraud: Procurement Embezzlement",
+      "pretext": "Emergency procurement of specialized raw materials below market price during supply shortages",
+      "target_profile": "Manufacturing enterprises with fragmented ERP vendor onboarding and manual three-way matching overrides",
+      "contact_channel": ["Corporate Email Spoofing", "Forged Physical Invoices", "Internal Collusion"],
+      "psychological_lever": "Urgency of factory line shutdown prevention, fabricated cost-saving incentives",
+      "coercion_sequence": [
+        "Procurement manager flagged imminent raw material stockout threatening production halt",
+        "Expedited vendor onboarding bypass approved under Emergency Production Policy",
+        "Seven shell firms registered using forged MSME and GSTIN certificates",
+        "Fictitious purchase orders generated just below senior director approval threshold",
+        "Fabricated warehouse gate passes and weighbridge slips stamped with counterfeit seals",
+        "Payments processed via RTGS and immediately peeled into 42 retail accounts and physical gold bullion"
+      ],
+      "impersonated_entities": [
+        "Apex Metal Logistics Pvt Ltd (Shell)",
+        "Vanguard Industrial Supplies (Shell)",
+        "Maharashtra Weighbridge Corporation (Forged seal)"
+      ],
+      "financial_instrument": "Corporate RTGS transfers peeled across 42 mule accounts and converted to physical gold bullion",
+      "key_artifacts": [
+        "Forged GSTIN certificates with fabricated addresses",
+        "Counterfeit weighbridge slips with duplicated vehicle numbers",
+        "Altered SAP purchase order change-logs"
+      ],
+      "signature_phrases": [
+        "Emergency spot-market procurement required to avert factory shutdown penalty",
+        "Vendor requires immediate 100% advance RTGS for priority freight dispatch"
+      ]
+    },
+    "tags": ["Corporate Fraud", "Ghost Vendor", "Procurement Embezzlement", "SAP Tampering", "Bullion Laundering", "Mumbai"]
+  },
+  {
+    "id": "case_017",
+    "caseNumber": "FIR/2023/4410",
+    "title": "Automotive OEM SAP ERP Procurement Fraud - Pune",
+    "category": "Corporate Fraud: Procurement Embezzlement",
+    "status": "Linked",
+    "date": "2023-08-19",
+    "jurisdiction": "Pune, Maharashtra",
+    "severity": "SEVERITY II",
+    "syndicate_cluster": "Apex Industrial Shell Syndicate",
+    "summary": "Tier-1 auto parts supplier lost ₹98 lakh through five shell vendor entities onboarded into SAP under emergency raw-steel procurement waivers. External conspirators supplied forged GSTIN filings, duplicated weighbridge tickets, and phantom transport receipts; RTGS funds were routed to retail accounts and converted into gold bars.",
+    "victim_profile": "Automotive Forging & Casting Manufacturer, Chakan MIDC",
+    "financial_loss": "₹98,00,000",
+    "mo": {
+      "category": "Corporate Fraud: Procurement Embezzlement",
+      "pretext": "Urgent alloy & aluminum ingot restock bypassing tender controls",
+      "target_profile": "MIDC industrial manufacturers running SAP MM procurement modules",
+      "contact_channel": ["Internal Collusion", "Forged GSTIN & Freight Bills"],
+      "psychological_lever": "Factory assembly line penalty avoidance",
+      "coercion_sequence": [
+        "Vendor master data edited in SAP bypassing dual-signoff",
+        "Forged GSTIN and fake weighbridge tickets submitted for phantom shipments",
+        "Split purchase orders kept under ₹5L audit limit",
+        "RTGS proceeds layered through 28 mule accounts into bullion"
+      ],
+      "impersonated_entities": ["Apex Metal Logistics Pvt Ltd (Shell)", "Chakan Weighbridge Seals"],
+      "financial_instrument": "RTGS disbursements split into mule accounts and gold bullion",
+      "key_artifacts": ["Counterfeit weighbridge slips", "Fake GSTIN certificates", "SAP MM master override logs"],
+      "signature_phrases": ["Urgent spot buy required to avoid OEM line stoppage penalty"]
+    },
+    "tags": ["Corporate Fraud", "Ghost Vendor", "SAP Tampering", "Forged GSTIN", "Bullion Laundering"]
+  },
+  {
+    "id": "case_018",
+    "caseNumber": "FIR/2024/0152",
+    "title": "Circular Aluminum Ingot Invoicing Ring - Surat",
+    "category": "Corporate Fraud: Procurement Embezzlement",
+    "status": "Under Investigation",
+    "date": "2024-01-24",
+    "jurisdiction": "Surat, Gujarat",
+    "severity": "SEVERITY II",
+    "syndicate_cluster": "Apex Industrial Shell Syndicate",
+    "summary": "Fabrication conglomerate defrauded of ₹2.1 crore via circular invoicing across six ghost trading firms claiming delivery of industrial aluminum ingots. Duplicated truck plate numbers appeared on weighbridge slips across three warehouses simultaneously.",
+    "victim_profile": "Industrial Metal Fabrication Group",
+    "financial_loss": "₹2,10,00,000",
+    "mo": {
+      "category": "Corporate Fraud: Procurement Embezzlement",
+      "pretext": "Discounted bulk aluminum ingot supply with advance RTGS requirement",
+      "target_profile": "High-throughput metal fabricators with decentralized gate verification",
+      "contact_channel": ["Email Spoofing", "Counterfeit Weighbridge Challans"],
+      "psychological_lever": "Raw commodity price lock-in urgency",
+      "coercion_sequence": [
+        "Onboarding of six shell GSTIN vendors",
+        "Issuance of recycled weighbridge slips with cloned lorry plates",
+        "Immediate RTGS settlement prior to physical inspection"
+      ],
+      "impersonated_entities": ["Vanguard Industrial Supplies (Shell)"],
+      "financial_instrument": "RTGS to shell bank accounts peeled into hawala and bullion",
+      "key_artifacts": ["Duplicated lorry weighbridge logs", "Forged GSTIN registration sheets"],
+      "signature_phrases": ["100% advance RTGS needed to lock commodity price"]
+    },
+    "tags": ["Corporate Fraud", "Ghost Vendor", "Circular Trading", "Weighbridge Fraud"]
+  },
+  {
+    "id": "case_019",
+    "caseNumber": "COLD CASE #2022-HR-6190",
+    "title": "Phantom Logistics Freight Billing Embezzlement - Gurugram",
+    "category": "Corporate Fraud: Procurement Embezzlement",
+    "status": "Cold Case",
+    "date": "2022-10-11",
+    "jurisdiction": "Gurugram, Haryana",
+    "severity": "SEVERITY III",
+    "syndicate_cluster": "Apex Industrial Shell Syndicate",
+    "summary": "Unsolved ₹74 lakh embezzlement at an automotive assembly vendor involving fabricated freight manifests, cloned e-way bills, and ghost logistics contractors created in ERP.",
+    "victim_profile": "Automobile Assembly Logistics Division",
+    "financial_loss": "₹74,00,000",
+    "mo": {
+      "category": "Corporate Fraud: Procurement Embezzlement",
+      "pretext": "Emergency freight surcharges and subcontracted carrier billing",
+      "target_profile": "High-volume automotive supply chain hubs",
+      "contact_channel": ["Internal ERP Override", "Forged E-Way Bills"],
+      "psychological_lever": "Just-in-time delivery disruption threat",
+      "coercion_sequence": [
+        "Subcontractor shell added during night shift",
+        "Forged e-way bills and gate stamps matched to ghost deliveries",
+        "RTGS payouts liquidated via layered accounts"
+      ],
+      "impersonated_entities": ["Northern Corridor Freight (Shell)"],
+      "financial_instrument": "RTGS payouts via dormant shell accounts",
+      "key_artifacts": ["Cloned e-way bill numbers", "Counterfeit warehouse gate stamps"],
+      "signature_phrases": ["Waive physical three-way match due to JIT urgency"]
+    },
+    "tags": ["Cold Case", "Corporate Fraud", "Ghost Vendor", "ERP Fraud"]
+  },
+  {
+    "id": "case_020",
+    "caseNumber": "FIR/2023/7105",
+    "title": "Fake GSTIN & Weighbridge Supply Chain Diversion - Chennai",
+    "category": "Corporate Fraud: Procurement Embezzlement",
+    "status": "Under Investigation",
+    "date": "2023-12-03",
+    "jurisdiction": "Chennai, Tamil Nadu",
+    "severity": "SEVERITY III",
+    "syndicate_cluster": "Apex Industrial Shell Syndicate",
+    "summary": "Engineering export firm lost ₹86 lakh when procurement insiders created four ghost raw-material vendors using stolen PAN/GSTIN identities and forged weighbridge gate passes.",
+    "victim_profile": "Precision Engineering Exporter, Sriperumbudur",
+    "financial_loss": "₹86,00,000",
+    "mo": {
+      "category": "Corporate Fraud: Procurement Embezzlement",
+      "pretext": "Discounted aluminum and copper rod procurement",
+      "target_profile": "Industrial exporters",
+      "contact_channel": ["Forged Invoices", "ERP Vendor Tampering"],
+      "psychological_lever": "Export deadline penalty pressure",
+      "coercion_sequence": [
+        "Stolen GSTIN vendor onboarding",
+        "Fake gate pass generation without goods receipt",
+        "Peeled RTGS payouts converted to bullion"
+      ],
+      "impersonated_entities": ["Deccan Alloy Traders (Shell)"],
+      "financial_instrument": "Peeled RTGS transfers to bullion merchants",
+      "key_artifacts": ["Fake GSTIN filings", "Forged weighbridge slips"],
+      "signature_phrases": ["Priority dispatch contingent on immediate advance"]
+    },
+    "tags": ["Corporate Fraud", "Ghost Vendor", "Forged GSTIN", "Bullion Laundering"]
+  },
+  {
+    "id": "case_004",
+    "caseNumber": "FIR/2023/5521",
+    "title": "Fake Electricity Bill Disconnection APK Scam - Pune",
+    "category": "Cyber Scam: Remote Access Trojan APK",
+    "status": "Under Investigation",
+    "date": "2023-11-18",
+    "jurisdiction": "Pune, Maharashtra",
+    "severity": "SEVERITY II",
+    "syndicate_cluster": "Jamtara / Mewat APK Remote Access Ring",
+    "summary": "Victims received SMS alerts warning their household electricity would be cut off at 9:30 PM due to unverified previous month billing. Calling the helpline led to an operator sending a malicious Android APK ('MSEDCL_QuickPay.apk') via WhatsApp that granted screen-mirroring and SMS OTP forwarding, draining ₹3.2 lakh.",
+    "victim_profile": "Urban Homeowner, 52, Pune",
+    "financial_loss": "₹3,20,000",
+    "mo": {
+      "category": "Cyber Scam: Remote Access Trojan APK",
+      "pretext": "Electricity meter disconnection scheduled tonight at 9:30 PM",
+      "target_profile": "Residential utility subscribers",
+      "contact_channel": ["Bulk SMS", "WhatsApp APK Delivery"],
+      "psychological_lever": "Imminent night-time power cutoff urgency",
+      "coercion_sequence": [
+        "Urgent SMS warning of 9:30 PM power disconnection",
+        "Victim calls fake utility officer number listed in SMS",
+        "Victim installs sideloaded MSEDCL_QuickPay.apk granting accessibility permissions",
+        "Attacker harvests ₹10 test PIN and intercepts bank OTPs silently"
+      ],
+      "impersonated_entities": ["MSEDCL Electricity Board"],
+      "financial_instrument": "UPI & NetBanking sweep into e-wallet gift vouchers and mule accounts",
+      "key_artifacts": ["Malicious APK package com.msedcl.update.support", "C2 SMS forwarder endpoint"],
+      "signature_phrases": ["Your electricity power will be disconnected tonight at 9:30 PM because your previous month bill was not updated"]
+    },
+    "tags": ["APK Scam", "Utility Disconnection", "SMS Phishing", "Screen Mirroring", "OTP Hijack"]
+  },
+  {
+    "id": "case_021",
+    "caseNumber": "FIR/2024/0314",
+    "title": "Municipal Gas Pipeline Cutoff Remote APK Intrusion - Noida",
+    "category": "Cyber Scam: Remote Access Trojan APK",
+    "status": "Linked",
+    "date": "2024-02-11",
+    "jurisdiction": "Noida, Uttar Pradesh",
+    "severity": "SEVERITY III",
+    "syndicate_cluster": "Jamtara / Mewat APK Remote Access Ring",
+    "summary": "Resident received an SMS warning piped PNG gas supply would be disconnected at 9:30 PM unless KYC was updated via WhatsApp helpline. Operator sent 'IGL_GasUpdate.apk' sharing identical C2 SMS-forwarding code signature as Pune electricity APK cases, draining ₹4.6 lakh.",
+    "victim_profile": "Retired Engineer, 63, Sector 62 Noida",
+    "financial_loss": "₹4,60,000",
+    "mo": {
+      "category": "Cyber Scam: Remote Access Trojan APK",
+      "pretext": "Piped gas connection disconnection tonight at 9:30 PM",
+      "target_profile": "Gated community residential utility customers",
+      "contact_channel": ["Bulk SMS", "WhatsApp APK Delivery"],
+      "psychological_lever": "Evening utility termination panic",
+      "coercion_sequence": [
+        "Bulk SMS threatening 9:30 PM gas cutoff",
+        "WhatsApp sideload of IGL_GasUpdate.apk",
+        "Accessibility permission enabled, banking OTPs mirrored"
+      ],
+      "impersonated_entities": ["Indraprastha Gas Limited (IGL)"],
+      "financial_instrument": "Instant IMPS drain to e-gift cards and mule UPI handles",
+      "key_artifacts": ["IGL_GasUpdate.apk sharing identical signing cert with MSEDCL APK"],
+      "signature_phrases": ["Your gas supply will be disconnected tonight at 9:30 PM"]
+    },
+    "tags": ["APK Scam", "Utility Disconnection", "OTP Hijack", "Screen Mirroring"]
+  },
+  {
+    "id": "case_022",
+    "caseNumber": "COLD CASE #2022-RJ-2091",
+    "title": "Indane LPG KYC Update AnyDesk Trojan - Jaipur",
+    "category": "Cyber Scam: Remote Access Trojan APK",
+    "status": "Cold Case",
+    "date": "2022-08-27",
+    "jurisdiction": "Jaipur, Rajasthan",
+    "severity": "SEVERITY III",
+    "syndicate_cluster": "Jamtara / Mewat APK Remote Access Ring",
+    "summary": "Complainant tricked into installing AnyDesk and entering a 9-digit screen-share code under threat of subsidy cancellation and gas cutoff, resulting in ₹2.8 lakh unauthorized NetBanking transfer.",
+    "victim_profile": "Small Business Owner, 48, Jaipur",
+    "financial_loss": "₹2,80,000",
+    "mo": {
+      "category": "Cyber Scam: Remote Access Trojan APK",
+      "pretext": "Mandatory KYC verification to prevent LPG connection suspension",
+      "target_profile": "Domestic LPG consumers",
+      "contact_channel": ["SMS Phishing", "Voice Call", "AnyDesk Remote Control"],
+      "psychological_lever": "Urgency of account suspension",
+      "coercion_sequence": [
+        "SMS warning of connection termination",
+        "Operator directs installation of AnyDesk remote viewer",
+        "₹5 verification fee reveals card and NetBanking PIN"
+      ],
+      "impersonated_entities": ["Indane Gas Corporation"],
+      "financial_instrument": "NetBanking transfer via payment gateway wallet load",
+      "key_artifacts": ["AnyDesk session ID log", "Spoofed helpline VoIP number"],
+      "signature_phrases": ["Share the 9-digit verification code to update your meter"]
+    },
+    "tags": ["Cold Case", "AnyDesk", "Utility Disconnection", "Screen Mirroring"]
+  },
+  {
+    "id": "case_023",
+    "caseNumber": "FIR/2024/0667",
+    "title": "Telecom KYC Verification Screen-Mirroring Drainer - Kolkata",
+    "category": "Cyber Scam: Remote Access Trojan APK",
+    "status": "Under Investigation",
+    "date": "2024-03-21",
+    "jurisdiction": "Kolkata, West Bengal",
+    "severity": "SEVERITY III",
+    "syndicate_cluster": "Jamtara / Mewat APK Remote Access Ring",
+    "summary": "Mobile subscriber threatened with SIM block within 2 hours coerced into installing 'Telecom_eKYC.apk' over WhatsApp, allowing silent SMS OTP forwarding and ₹5.9 lakh savings account wipeout.",
+    "victim_profile": "Teacher, 54, Salt Lake, Kolkata",
+    "financial_loss": "₹5,90,000",
+    "mo": {
+      "category": "Cyber Scam: Remote Access Trojan APK",
+      "pretext": "SIM card KYC suspension within 120 minutes",
+      "target_profile": "Middle-aged salaried professionals",
+      "contact_channel": ["SMS Alert", "WhatsApp APK"],
+      "psychological_lever": "Sudden loss of mobile banking & phone access",
+      "coercion_sequence": [
+        "Warning SMS of SIM block",
+        "WhatsApp transfer of malicious eKYC APK",
+        "Silent OTP exfiltration and UPI drain"
+      ],
+      "impersonated_entities": ["Department of Telecommunications"],
+      "financial_instrument": "Layered UPI & digital gold vouchers",
+      "key_artifacts": ["Telecom_eKYC.apk C2 server matching Noida gas APK"],
+      "signature_phrases": ["Your SIM will be blocked today if eKYC APK is not updated"]
+    },
+    "tags": ["APK Scam", "SIM Block Pretext", "OTP Hijack"]
+  },
+  {
+    "id": "case_005",
+    "caseNumber": "FIR/2024/0933",
+    "title": "Telegram Hotel Rating Crypto Task Scam - Hyderabad",
+    "category": "Cyber Scam: Pig Butchering / Task Fraud",
+    "status": "Linked",
+    "date": "2024-03-19",
+    "jurisdiction": "Hyderabad, Telangana",
+    "severity": "SEVERITY II",
+    "syndicate_cluster": "Southeast Asia Telegram Task Syndicate",
+    "summary": "29-year-old software engineer lured via WhatsApp part-time job offer into a Telegram VIP group paying ₹150 per hotel review. After receiving small initial payouts, victim was routed into 'Prepaid Merchant Tasks' on a spoofed web dashboard requiring escalating USDT/UPI deposits, losing ₹18 lakh.",
+    "victim_profile": "Male, 29, Software Engineer, Madhapur",
+    "financial_loss": "₹18,00,000",
+    "mo": {
+      "category": "Cyber Scam: Pig Butchering / Task Fraud",
+      "pretext": "High-return part-time hospitality brand promotion & hotel rating tasks",
+      "target_profile": "Young salaried tech professionals seeking supplemental income",
+      "contact_channel": ["WhatsApp Recruitment", "Telegram VIP Channels", "Spoofed Task Web Portal"],
+      "psychological_lever": "Sunk-cost fallacy, manufactured trust via small early payouts, social proof from bot accounts",
+      "coercion_sequence": [
+        "Unsolicited WhatsApp message offering ₹3,000-8,000 daily part-time pay",
+        "Transition to Telegram receptionist assigning 5-star Google Maps hotel review tasks",
+        "Small initial rewards (₹450-1,200) credited to build trust",
+        "Upgrade to Prepaid Crypto Merchant Tasks requiring progressive deposits",
+        "Withdrawal locked citing 'credit score drop' requiring additional top-up penalty"
+      ],
+      "impersonated_entities": ["Booking.com Partner Agency", "Marriott Promotional Desk"],
+      "financial_instrument": "UPI/IMPS deposits into rotating current mule accounts converted to USDT TRC-20",
+      "key_artifacts": ["Spoofed merchant portal domain", "Telegram Receptionist bot handles", "USDT TRC-20 cluster"],
+      "signature_phrases": [
+        "Your merchant task sequence is incomplete; complete the final triple-order to unlock all principal plus 30% bonus",
+        "System credit score dropped to 80%; deposit security margin to restore withdrawal"
+      ]
+    },
+    "tags": ["Task Scam", "Telegram", "Crypto Laundering", "USDT", "Prepaid Task", "Hyderabad"]
+  },
+  {
+    "id": "case_024",
+    "caseNumber": "FIR/2024/1042",
+    "title": "Prepaid Merchant Task Peel-Chain Fraud - Bengaluru",
+    "category": "Cyber Scam: Pig Butchering / Task Fraud",
+    "status": "Linked",
+    "date": "2024-04-05",
+    "jurisdiction": "Bengaluru, Karnataka",
+    "severity": "SEVERITY II",
+    "syndicate_cluster": "Southeast Asia Telegram Task Syndicate",
+    "summary": "Data analyst lost ₹14.2 lakh on a fake e-commerce product-boosting Telegram channel using identical 'triple merchant order' and 'credit score frozen' coercion scripts as the Hyderabad task syndicate, laundering funds via USDT TRC-20.",
+    "victim_profile": "Female, 31, Data Analyst, Whitefield",
+    "financial_loss": "₹14,20,000",
+    "mo": {
+      "category": "Cyber Scam: Pig Butchering / Task Fraud",
+      "pretext": "Remote brand boosting & e-commerce review tasks",
+      "target_profile": "Young IT professionals in metro hubs",
+      "contact_channel": ["WhatsApp Hook", "Telegram Group", "Spoofed Web App"],
+      "psychological_lever": "Sunk-cost escalation and fake VIP mentor pressure",
+      "coercion_sequence": [
+        "WhatsApp part-time invitation",
+        "Small test payouts via UPI",
+        "Escalating prepaid merchant task combos",
+        "Frozen withdrawal claiming credit score penalty"
+      ],
+      "impersonated_entities": ["Amazon Global Merchant Partner"],
+      "financial_instrument": "Layered mule bank accounts swept to Tron USDT TRC-20",
+      "key_artifacts": ["Shared USDT TRC-20 hot wallet", "Identical spoofed merchant UI template"],
+      "signature_phrases": ["Complete the triple merchant order to release frozen funds", "Credit score requires security margin deposit"]
+    },
+    "tags": ["Task Scam", "Telegram", "USDT", "Prepaid Task", "Bengaluru"]
+  },
+  {
+    "id": "case_025",
+    "caseNumber": "FIR/2023/3381",
+    "title": "Distraction Burglary Luxury Watch Ring - South Delhi",
+    "category": "Serial Physical Crime: Luxury Horology Syndicate",
+    "status": "Linked",
+    "date": "2023-10-14",
+    "jurisdiction": "New Delhi, Delhi",
+    "severity": "SEVERITY II",
+    "syndicate_cluster": "Eastern Horology Physical Ring",
+    "summary": "Three well-dressed suspects entered a luxury watch boutique posing as diplomatic buyers, using coordinated spatial distraction to swap display trays and steal 9 high-value Swiss timepieces worth ₹1.1 crore while jamming internal Wi-Fi POS locks.",
+    "victim_profile": "Luxury Horology Boutique, Khan Market",
+    "financial_loss": "₹1,10,00,000",
+    "mo": {
+      "category": "Serial Physical Crime: Luxury Horology Syndicate",
+      "pretext": "Diplomatic VIP private viewing appointment",
+      "target_profile": "High-end watch boutiques without mantrap doors",
+      "contact_channel": ["In-Person Social Engineering", "Pocket Wi-Fi Jammer"],
+      "psychological_lever": "High-ticket buyer deference and multi-operator distraction",
+      "coercion_sequence": [
+        "Two accomplices distract sales associate requesting vault inventory",
+        "Third suspect deploys pocket 2.4 GHz jammer and lifts showcase latches",
+        "Rapid tray swap with replica cases before exiting separately"
+      ],
+      "impersonated_entities": ["Foreign Embassy Procurement Staff"],
+      "financial_instrument": "Cross-border hand carry and grey-market watch brokers",
+      "key_artifacts": ["Replica display pillows left in tray", "2.4 GHz CCTV Wi-Fi drop"],
+      "signature_phrases": ["Viewing pieces for visiting diplomatic delegation"]
+    },
+    "tags": ["Luxury Watch", "Distraction Burglary", "Wi-Fi Jamming", "Physical Crime"]
+  },
+  {
+    "id": "case_026",
+    "caseNumber": "COLD CASE #2022-MH-1904",
+    "title": "High-End Horology Boutique Smash-and-Grab - Mumbai",
+    "category": "Serial Physical Crime: Luxury Horology Syndicate",
+    "status": "Cold Case",
+    "date": "2022-11-09",
+    "jurisdiction": "Mumbai, Maharashtra",
+    "severity": "SEVERITY II",
+    "syndicate_cluster": "Eastern Horology Physical Ring",
+    "summary": "Unsolved theft of 11 Swiss chronographs from a South Mumbai boutique using distraction tactics, showcase latch bypass, and cloned getaway plates.",
+    "victim_profile": "Luxury Watch Gallery, Kala Ghoda",
+    "financial_loss": "₹1,35,00,000",
+    "mo": {
+      "category": "Serial Physical Crime: Luxury Horology Syndicate",
+      "pretext": "VIP collector inquiry during shift change",
+      "target_profile": "Boutique retail jewelry and watch stores",
+      "contact_channel": ["In-Person Distraction", "Cloned Sedan"],
+      "psychological_lever": "High-value customer distraction",
+      "coercion_sequence": [
+        "Group requests rear vault viewing to split staff",
+        "Display latches bypassed silently",
+        "Watches fenced via grey-market dealers"
+      ],
+      "impersonated_entities": ["Private Collector"],
+      "financial_instrument": "Cash & hawala settlement for stolen watches",
+      "key_artifacts": ["Cloned registration sedan", "Identical tray pillow swap"],
+      "signature_phrases": ["Private gift selection for corporate board"]
+    },
+    "tags": ["Cold Case", "Luxury Watch", "Distraction Burglary", "Physical Crime"]
+  },
+  {
+    "id": "case_027",
+    "caseNumber": "COLD CASE #2021-PB-5120",
+    "title": "Bank Locker Hydraulic & Gas-Cutting Night Breach - Chandigarh",
+    "category": "Organized Syndicate: Armored Depot Breach",
+    "status": "Cold Case",
+    "date": "2021-06-17",
+    "jurisdiction": "Chandigarh",
+    "severity": "SEVERITY II",
+    "syndicate_cluster": "Northern Vault Breach Crew",
+    "summary": "Night infiltration through an adjacent vacant shop wall into a cooperative bank strongroom. Perpetrators jammed local GSM towers, used an oxy-thermic cutting torch on 18 safety deposit lockers, and abandoned a burned hatchback 15 km outside city limits.",
+    "victim_profile": "Cooperative Bank Strongroom Facility",
+    "financial_loss": "₹3,40,00,000",
+    "mo": {
+      "category": "Organized Syndicate: Armored Depot Breach",
+      "pretext": "Adjacent property wall tunneling during holiday weekend",
+      "target_profile": "Bank branches sharing party walls with vacant commercial units",
+      "contact_channel": ["Zero Radio Protocol", "GSM Jammer"],
+      "psychological_lever": "Weekend blind spot and rapid thermal breach",
+      "coercion_sequence": [
+        "Rent or force adjacent vacant retail unit",
+        "Deploy portable GSM jammer",
+        "Cut through reinforced concrete and locker steel with thermal torch",
+        "Burn getaway vehicle with accelerant outside city limits"
+      ],
+      "impersonated_entities": ["None"],
+      "financial_instrument": "Physical gold bullion melting and hawala transfer",
+      "key_artifacts": ["Thermal torch slag", "Burned vehicle 15 km out of jurisdiction"],
+      "signature_phrases": ["Zero mobile tower activity during 3-hour window"]
+    },
+    "tags": ["Cold Case", "Vault Breach", "Thermal Cutter", "Vehicle Arson", "Jamming"]
+  }
+]

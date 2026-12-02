@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-background": "#e3e2e5",
+          "on-surface-variant": "#c4c7c8",
+          "primary-fixed-dim": "#c6c6c7",
+          "on-secondary-fixed-variant": "#404752",
+          "secondary-fixed-dim": "#c0c7d3",
+          "text-primary": "#F3F4F6",
+          "primary": "#ffffff",
+          "on-primary-container": "#0B0C0E",
+          "on-secondary-fixed": "#151c25",
+          "status-success": "#10B981",
+          "secondary-fixed": "#dce3f0",
+          "surface-container-highest": "#282C33",
+          "border-subtle": "#2A2E35",
+          "border-contrast": "#3B424D",
+          "status-critical": "#EF4444",
+          "on-secondary-container": "#afb5c2",
+          "background": "#0B0C0E",
+          "outline-variant": "#2A2E35",
+          "surface-root": "#0B0C0E",
+          "surface-variant": "#23272E",
+          "on-tertiary-fixed": "#151c25",
+          "outline": "#6B7280",
+          "on-primary-fixed": "#1a1c1c",
+          "inverse-surface": "#e3e2e5",
+          "surface-container-high": "#1D2024",
+          "on-primary-fixed-variant": "#454747",
+          "on-tertiary-fixed-variant": "#404752",
+          "error-container": "#3F161A",
+          "on-error-container": "#FFDAD6",
+          "tertiary-fixed": "#dce3f0",
+          "on-tertiary": "#2a313b",
+          "surface-bright": "#2A2E35",
+          "text-secondary": "#9CA3AF",
+          "surface-container-lowest": "#07080A",
+          "surface-elevated": "#1D2024",
+          "primary-container": "#FFFFFF",
+          "surface-container": "#141619",
+          "tertiary-container": "#322718",
+          "on-tertiary-container": "#FFDDB8",
+          "secondary-container": "#20252D",
+          "error": "#EF4444",
+          "surface-dim": "#0B0C0E",
+          "text-muted": "#6B7280",
+          "tertiary": "#F59E0B",
+          "on-surface": "#F3F4F6",
+          "on-primary": "#0B0C0E",
+          "surface": "#0B0C0E",
+          "primary-fixed": "#e2e2e2",
+          "surface-tint": "#ffffff",
+          "surface-container-low": "#101215",
+          "inverse-on-surface": "#303033",
+          "tertiary-fixed-dim": "#c0c7d3",
+          "secondary": "#9CA3AF",
+          "status-warning": "#F59E0B",
+          "on-error": "#ffffff",
+          "inverse-primary": "#5d5f5f",
+          "surface-card": "#141619",
+          "on-secondary": "#2a313b"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "space-xl": "1.25rem",
+          "space-xs": "0.25rem",
+          "margin-desktop": "1.5rem",
+          "space-sm": "0.5rem",
+          "space-md": "0.75rem",
+          "gutter": "1rem",
+          "gutter-desktop": "1.25rem",
+          "space-lg": "1rem",
+          "margin": "1rem"
+        },
+        "fontFamily": {
+          "body-sm": ["Inter"],
+          "body-md": ["Inter"],
+          "title-md": ["Inter"],
+          "headline-lg": ["Inter"],
+          "label-sm": ["JetBrains Mono"],
+          "headline-md": ["Inter"],
+          "label-md": ["Inter"],
+          "headline-sm": ["Inter"]
+        },
+        "fontSize": {
+          "body-sm": ["12px", {"lineHeight": "18px", "fontWeight": "400"}],
+          "body-md": ["13px", {"lineHeight": "20px", "fontWeight": "400"}],
+          "title-md": ["14px", {"lineHeight": "20px", "fontWeight": "500"}],
+          "headline-lg": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+          "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+          "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+          "label-md": ["13px", {"lineHeight": "18px", "fontWeight": "500"}],
+          "headline-sm": ["16px", {"lineHeight": "24px", "fontWeight": "600"}]
+        }
+      }
+    }
+  }
+</script></head><body class="bg-surface-root font-body-md text-on-surface antialiased selection:bg-primary selection:text-surface-root"><header class="fixed top-0 left-0 right-0 h-16 bg-surface-container-lowest/95 backdrop-blur-xl z-50 border-b border-border-contrast/60"><div class="h-16 w-full px-gutter flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><img alt="TraceX Emblem" class="h-8 w-auto object-contain brightness-125" src="https://lh3.googleusercontent.com/aida/ALJJyrCdLHZ4WDvydN7iooXOw177MSrrigkRT22qR244Dgb52F8sdGvKqrdUDON1_cju6k34d5Tg8qkKiBN-P1KlFf1ZIjsL6abTWBwToz5YLy-lKotVxrNNH6H82eewDvaTA3aHURgbh-owv0nxA_HemuLV5UsOOgznyfBR_l-tifHbeOsFxU2oPXlmi_tAZEQyIdKP76CmfawQZB30xw3wlV0rwupKUYA_thQZeEBU07OM"/><div class="flex flex-col justify-center"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm uppercase tracking-wider text-text-primary font-bold">TRACEX</span><span class="font-label-sm text-[10px] px-1.5 py-0.5 rounded bg-surface-elevated text-text-primary border border-border-contrast">PRO</span></div><span class="font-label-sm text-[10px] text-text-muted tracking-tight hidden 2xl:inline">NEURAL INTEL // CLASSIFIED LAW ENFORCEMENT ACCESS ONLY</span></div><div class="hidden xl:flex items-center gap-1.5 px-space-sm py-1 rounded bg-surface-container-high border border-border-subtle"><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-status-success opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-status-success"></span></span><span class="font-label-sm text-[11px] text-on-surface-variant font-medium">AI Engine: v4.8 ONLINE (Latency 14ms)</span></div></div><div class="flex-1 max-w-2xl hidden lg:flex items-center gap-space-xs px-space-sm py-1.5 bg-surface-container rounded border border-border-subtle focus-within:border-primary/80 transition-all"><span class="material-symbols-outlined text-outline text-[18px]">search</span><input class="w-full bg-transparent font-body-sm text-body-sm text-on-surface placeholder:text-text-muted outline-none" placeholder="Search multi-entity topologies, aliases, crypto addresses, or FIR IDs..." type="text"/><div class="flex items-center gap-1 shrink-0"><span class="font-label-sm text-[10px] px-1.5 py-0.5 rounded bg-surface-elevated text-on-surface-variant border border-border-subtle">All Entities</span><span class="font-label-sm text-[10px] px-1.5 py-0.5 rounded bg-surface-container-highest text-primary border border-border-contrast font-mono">⌘K</span></div></div><div class="flex items-center gap-space-md shrink-0"><nav class="hidden 2xl:flex items-center gap-1 bg-surface-container p-1 rounded-lg border border-border-subtle"><a class="px-space-sm py-1 rounded font-body-sm text-body-sm text-text-muted hover:text-text-primary transition-colors" data-path="dashboard" href="#">Dashboard</a><a class="px-space-sm py-1 rounded font-body-sm text-body-sm text-text-muted hover:text-text-primary transition-colors" data-path="link-graph" href="#">Link Graph</a><a class="px-space-sm py-1 rounded font-body-sm text-body-sm text-text-muted hover:text-text-primary transition-colors" data-path="timeline" href="#">Timeline</a><a class="px-space-sm py-1 rounded font-body-sm text-body-sm text-text-muted hover:text-text-primary transition-colors" data-path="geospatial" href="#">Geospatial</a><a class="px-space-sm py-1 rounded font-body-sm text-body-sm text-text-muted hover:text-text-primary transition-colors" data-path="mo-matcher" href="#">MO Matcher</a><a class="px-space-sm py-1 rounded font-body-sm text-body-sm bg-primary text-surface-root font-semibold shadow-sm" data-path="cdrs-ledger" href="#">CDRs &amp; Ledger</a><a class="px-space-sm py-1 rounded font-body-sm text-body-sm text-text-muted hover:text-text-primary transition-colors" data-path="case-dossier" href="#">Case Dossier</a></nav><div class="flex items-center gap-2 border-l border-border-subtle pl-space-md"><div class="relative flex items-center justify-center p-1.5 rounded-lg bg-surface-elevated text-text-secondary hover:text-text-primary cursor-pointer border border-border-subtle"><span class="material-symbols-outlined text-[18px]">notifications</span><span class="absolute -top-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-status-critical text-primary font-label-sm text-[9px] font-bold">3</span></div><div class="flex items-center gap-1 px-2 py-1 rounded-lg bg-surface-elevated border border-border-subtle"><span class="material-symbols-outlined text-text-primary text-[14px]">lock</span><span class="font-label-sm text-[10px] text-text-secondary hidden sm:inline">SEC-NET // AES-256</span></div><div class="flex items-center gap-space-xs pl-1"><div class="w-8 h-8 rounded-full bg-surface-elevated border border-border-contrast flex items-center justify-center text-text-primary"><span class="material-symbols-outlined text-[18px]">person</span></div><div class="hidden md:flex flex-col text-left"><span class="font-headline-sm text-caption leading-tight text-on-surface font-semibold">SA D. Vance</span><span class="font-label-sm text-[10px] text-text-muted leading-none">HSI-Cyber Taskforce</span></div></div></div></div></div></header><aside class="fixed left-0 top-16 bottom-0 w-80 bg-surface-container-lowest border-r border-border-contrast/60 z-40 flex flex-col justify-between overflow-y-auto"><div class="flex flex-col"><div class="p-space-md border-b border-border-subtle bg-surface-container-low"><div class="flex items-center justify-between mb-1.5"><span class="font-label-sm text-[10px] text-text-muted uppercase tracking-wider">Active Case File</span><span class="font-label-sm text-[10px] px-1.5 py-0.5 rounded bg-tertiary/10 text-status-warning border border-status-warning/30 font-semibold">SEVERITY I</span></div><div class="flex items-center justify-between p-2 rounded-lg bg-surface-card border border-border-contrast hover:border-text-secondary transition-all cursor-pointer"><div class="flex flex-col truncate"><span class="font-headline-sm text-body-sm font-bold text-text-primary truncate">OP BLACK SKY</span><span class="font-label-sm text-label-sm text-text-muted font-mono">#2024-ND-8891-HSI</span></div><span class="material-symbols-outlined text-outline text-[18px]">unfold_more</span></div></div><div class="p-space-md border-b border-border-subtle"><div class="flex items-center justify-between mb-space-sm"><div class="flex items-center gap-1.5"><span class="font-label-sm text-[11px] text-text-primary uppercase font-bold tracking-wide">AI Cross-Case Matches</span><span class="flex h-2 w-2 rounded-full bg-status-success animate-pulse"></span></div><span class="font-label-sm text-[10px] text-text-muted">Stream: 4 live</span></div><div class="flex flex-col gap-space-xs"><div class="p-2.5 rounded-lg bg-surface-card border border-border-subtle hover:border-border-contrast transition-colors"><div class="flex items-center justify-between mb-1"><span class="font-label-sm text-[11px] font-bold text-status-critical">MATCH 98.4%</span><span class="font-label-sm text-[10px] text-text-muted">DEA-NY / FIR-302</span></div><p class="font-body-sm text-caption text-on-surface-variant line-clamp-2">Suspect 'K. Voronov' linked via Monero sub-address cluster [0x41f..89a]</p><div class="flex items-center justify-between mt-2 pt-1.5 border-t border-border-subtle"><span class="font-label-sm text-[10px] text-status-warning font-semibold">CRITICAL THREAT</span><button class="font-label-sm text-[11px] text-text-primary hover:underline flex items-center gap-0.5">Pin to Graph <span class="material-symbols-outlined text-[12px]">arrow_forward</span></button></div></div><div class="p-2.5 rounded-lg bg-surface-card border border-border-subtle hover:border-border-contrast transition-colors"><div class="flex items-center justify-between mb-1"><span class="font-label-sm text-[11px] font-bold text-text-primary">MATCH 87.1%</span><span class="font-label-sm text-[10px] text-text-muted">EUROPOL / T-99</span></div><p class="font-body-sm text-caption text-on-surface-variant line-clamp-2">Co-travel event identified: Zurich to Belgrade flight LH-1190</p><div class="flex items-center justify-between mt-2 pt-1.5 border-t border-border-subtle"><span class="font-label-sm text-[10px] text-text-muted">INTERPOL RED NOTICE</span><button class="font-label-sm text-[11px] text-text-primary hover:underline flex items-center gap-0.5">Review <span class="material-symbols-outlined text-[12px]">arrow_forward</span></button></div></div></div></div><div class="p-space-md"><div class="flex items-center justify-between mb-space-sm"><span class="font-label-sm text-[10px] text-text-muted uppercase tracking-wider">Evidence Filters</span><span class="font-label-sm text-[11px] text-text-primary cursor-pointer hover:underline">Reset</span></div><div class="flex flex-col gap-space-sm"><div class="flex flex-col gap-1"><label class="font-label-sm text-label-sm text-text-secondary">Confidence Threshold (Min %)</label><div class="flex items-center gap-2"><input class="w-full accent-primary h-1 bg-surface-elevated rounded-lg appearance-none cursor-pointer" max="100" min="50" type="range" value="85"/><span class="font-label-sm text-label-sm text-text-primary font-bold">85%</span></div></div><div class="flex flex-col gap-1"><label class="font-label-sm text-label-sm text-text-secondary">Entity Modalities</label><div class="grid grid-cols-2 gap-1.5"><div class="flex items-center gap-1.5 p-1.5 rounded-lg bg-surface-card border border-border-subtle cursor-pointer hover:border-border-contrast"><span class="w-2 h-2 rounded-full bg-text-primary"></span><span class="font-label-sm text-label-sm text-on-surface">Suspects (14)</span></div><div class="flex items-center gap-1.5 p-1.5 rounded-lg bg-surface-card border border-border-subtle cursor-pointer hover:border-border-contrast"><span class="w-2 h-2 rounded-full bg-status-warning"></span><span class="font-label-sm text-label-sm text-on-surface">Vehicles (8)</span></div><div class="flex items-center gap-1.5 p-1.5 rounded-lg bg-surface-card border border-border-subtle cursor-pointer hover:border-border-contrast"><span class="w-2 h-2 rounded-full bg-text-secondary"></span><span class="font-label-sm text-label-sm text-on-surface">Wallets (31)</span></div><div class="flex items-center gap-1.5 p-1.5 rounded-lg bg-surface-card border border-border-subtle cursor-pointer hover:border-border-contrast"><span class="w-2 h-2 rounded-full bg-status-critical"></span><span class="font-label-sm text-label-sm text-on-surface">IMEIs (19)</span></div></div></div></div></div></div><div class="p-space-md border-t border-border-subtle bg-surface-container-low flex items-center justify-between"><div class="flex flex-col"><span class="font-label-sm text-[10px] text-text-muted uppercase">Cluster Graph Cache</span><span class="font-label-sm text-label-sm text-on-surface font-semibold font-mono">4,208 Nodes // 18,912 Edges</span></div><span class="material-symbols-outlined text-outline text-[18px] hover:text-text-primary cursor-pointer">refresh</span></div></aside><div class="pl-80"><main class="relative pt-16 min-h-screen bg-surface-root"><div class="flex flex-col w-full">
+<!-- Sub-Header / Ledger Telemetry Command Bar -->
+<div class="p-margin bg-surface-card border-b border-border-contrast/60 flex flex-wrap items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="w-10 h-10 rounded-lg bg-surface-elevated border border-border-contrast flex items-center justify-center shrink-0 text-text-primary">
+<span class="material-symbols-outlined text-headline-md">account_tree</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-space-sm">
+<span class="font-headline-sm text-headline-sm text-text-primary uppercase tracking-wide">Financial Flow &amp; CDR Matrix</span>
+<span class="font-label-sm text-[10px] px-1.5 py-0.5 rounded bg-surface-elevated border border-border-contrast text-text-primary uppercase font-bold tracking-wider">SEC-DIV 04</span>
+<span class="flex h-2 w-2 rounded-full bg-status-success animate-ping"></span>
+</div>
+<span class="font-label-sm text-label-sm text-text-muted truncate font-mono">CORRELATION SESSION: HSI-WARRANT-9921B // LIVE TRACE INGESTION</span>
+</div>
+</div>
+<!-- Quick Aggregate Counters -->
+<div class="flex items-center gap-space-lg flex-wrap">
+<div class="flex flex-col">
+<span class="font-label-sm text-[10px] text-text-muted uppercase tracking-wider">Tracked Asset Pool</span>
+<span class="font-label-sm text-headline-sm text-text-primary font-bold font-mono">$4,250,000 USD</span>
+</div>
+<div class="h-6 w-px bg-border-contrast"></div>
+<div class="flex flex-col">
+<span class="font-label-sm text-[10px] text-text-muted uppercase tracking-wider">Identified Hops</span>
+<span class="font-label-sm text-headline-sm text-on-surface font-semibold font-mono">4 Layers // 6 Conduits</span>
+</div>
+<div class="h-6 w-px bg-border-contrast"></div>
+<div class="flex flex-col">
+<span class="font-label-sm text-[10px] text-text-muted uppercase tracking-wider">Intercept Intercepts</span>
+<span class="font-label-sm text-headline-sm text-status-warning font-bold font-mono">144 Handover Events</span>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="flex items-center gap-space-xs px-space-md py-1.5 rounded-lg bg-surface-elevated border border-border-contrast hover:border-text-secondary text-text-primary font-body-sm text-body-sm transition-all shadow-sm" id="exportFincenBtn">
+<span class="material-symbols-outlined text-caption">file_download</span>
+<span>FinCEN XML</span>
+</button>
+<button class="flex items-center gap-space-xs px-space-md py-1.5 rounded-lg bg-primary hover:bg-neutral-200 text-surface-root font-headline-sm text-caption uppercase tracking-wider font-semibold transition-all shadow-sm">
+<span class="material-symbols-outlined text-caption">sync</span>
+<span>Rescan Node Mesh</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Main Split Forensic Workspace (50% Flow & 50% CDR Table) -->
+<div class="grid grid-cols-1 xl:grid-cols-2 gap-margin p-margin">
+<!-- LEFT PANEL: Directed Financial Flow Diagram & Multi-Hop Tracer -->
+<div class="flex flex-col bg-surface-card border border-border-contrast rounded-xl p-space-lg shadow-md min-w-0">
+<!-- Panel Header & Pipeline Metrics -->
+<div class="flex flex-col gap-space-sm pb-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-text-primary text-headline-sm">payments</span>
+<span class="font-headline-sm text-headline-sm text-text-primary uppercase tracking-wide">Multi-Hop Financial Topology</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-[10px] px-2 py-0.5 rounded bg-error-container text-on-error-container border border-status-critical/40 font-bold">SAR FILED: NY-990</span>
+<span class="font-label-sm text-[10px] px-2 py-0.5 rounded bg-surface-elevated border border-border-subtle text-text-muted">AUTO-REFRESH: 5s</span>
+</div>
+</div>
+<!-- Funnel Progression Status Bar -->
+<div class="p-space-sm bg-surface-container-low border border-border-subtle rounded-lg grid grid-cols-3 gap-space-xs text-center shadow-sm">
+<div class="flex flex-col py-1 px-2 rounded bg-surface-elevated border border-border-subtle">
+<span class="font-label-sm text-[10px] text-text-muted uppercase">Total Inflow</span>
+<span class="font-label-sm text-label-md text-text-primary font-bold font-mono">$4,250,000 USD</span>
+</div>
+<div class="flex flex-col py-1 px-2 rounded bg-surface-elevated border border-border-subtle">
+<span class="font-label-sm text-[10px] text-text-muted uppercase">Obfuscation Peel</span>
+<span class="font-label-sm text-label-md text-status-warning font-bold font-mono">12 OTC / 4 Mixers</span>
+</div>
+<div class="flex flex-col py-1 px-2 rounded bg-surface-elevated border border-border-subtle">
+<span class="font-label-sm text-[10px] text-text-muted uppercase">Final Settlement</span>
+<span class="font-label-sm text-label-md text-text-primary font-bold">Helios Gibraltar Ltd</span>
+</div>
+</div>
+</div>
+<!-- Interactive Sankey / Multi-Hop Graph Canvas -->
+<div class="relative w-full rounded-xl bg-surface-container-lowest border border-border-contrast/80 p-space-md overflow-hidden min-h-[580px] flex flex-col justify-between shadow-xl">
+<!-- Technical Grid Background Grid Overlay -->
+<div class="absolute inset-0 opacity-10 pointer-events-none bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:16px_16px]"></div>
+<!-- Stage Headers Across Topological Axis -->
+<div class="relative z-10 grid grid-cols-5 text-center gap-2 pb-2 border-b border-border-subtle/50">
+<span class="font-label-sm text-[10px] text-text-muted uppercase tracking-wider">Origination</span>
+<span class="font-label-sm text-[10px] text-text-muted uppercase tracking-wider">Layer 1 (Shell)</span>
+<span class="font-label-sm text-[10px] text-text-muted uppercase tracking-wider">Layer 2 (OTC)</span>
+<span class="font-label-sm text-[10px] text-text-muted uppercase tracking-wider">Layer 3 (Mixer)</span>
+<span class="font-label-sm text-[10px] text-text-muted uppercase tracking-wider">Destination</span>
+</div>
+<!-- Flow Diagram SVG Paths & Interconnected Nodes -->
+<div class="relative z-10 w-full flex-1 flex flex-col justify-center">
+<!-- Embedded SVG Vector Connectors -->
+<svg class="absolute inset-0 w-full h-full pointer-events-none" preserveaspectratio="none" viewbox="0 0 1000 480" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<lineargradient id="flowGrad1" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#ffffff" stop-opacity="0.8"></stop>
+<stop offset="100%" stop-color="#F59E0B" stop-opacity="0.8"></stop>
+</lineargradient>
+<lineargradient id="flowGrad2" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#F59E0B" stop-opacity="0.8"></stop>
+<stop offset="100%" stop-color="#EF4444" stop-opacity="0.85"></stop>
+</lineargradient>
+<lineargradient id="flowGrad3" x1="0%" x2="100%" y1="0%" y2="0%">
+<stop offset="0%" stop-color="#EF4444" stop-opacity="0.8"></stop>
+<stop offset="100%" stop-color="#10B981" stop-opacity="0.9"></stop>
+</lineargradient>
+</defs>
+<!-- Connections from Origin (x=80, y=240) to Stage 1 (x=280, y=140 & 340) -->
+<path class="opacity-75" d="M 120 240 C 200 240, 200 130, 280 130" fill="none" stroke="url(#flowGrad1)" stroke-dasharray="6,4" stroke-width="2.5"></path>
+<path class="opacity-75" d="M 120 240 C 200 240, 200 350, 280 350" fill="none" stroke="url(#flowGrad1)" stroke-dasharray="6,4" stroke-width="2.5"></path>
+<!-- Connections from Stage 1 to Stage 2 OTCs (x=480, y=80, 240, 400) -->
+<path d="M 390 130 C 430 130, 440 90, 490 90" fill="none" stroke="url(#flowGrad1)" stroke-width="2"></path>
+<path d="M 390 130 C 430 130, 440 230, 490 230" fill="none" stroke="url(#flowGrad1)" stroke-width="2"></path>
+<path d="M 390 350 C 430 350, 440 250, 490 250" fill="none" stroke="url(#flowGrad1)" stroke-width="2"></path>
+<path d="M 390 350 C 430 350, 440 390, 490 390" fill="none" stroke="url(#flowGrad1)" stroke-width="2"></path>
+<!-- Connections Stage 2 to Mixers (x=700, y=170, 310) -->
+<path d="M 590 90 C 640 90, 650 170, 710 170" fill="none" stroke="url(#flowGrad2)" stroke-dasharray="4,2" stroke-width="2.5"></path>
+<path d="M 590 240 C 640 240, 650 180, 710 180" fill="none" stroke="url(#flowGrad2)" stroke-dasharray="4,2" stroke-width="2"></path>
+<path d="M 590 240 C 640 240, 650 310, 710 310" fill="none" stroke="url(#flowGrad2)" stroke-dasharray="4,2" stroke-width="2"></path>
+<path d="M 590 390 C 640 390, 650 320, 710 320" fill="none" stroke="url(#flowGrad2)" stroke-dasharray="4,2" stroke-width="2.5"></path>
+<!-- Connections Mixer to Helios Destination (x=900, y=240) -->
+<path d="M 790 170 C 840 170, 850 230, 890 230" fill="none" stroke="url(#flowGrad3)" stroke-width="3"></path>
+<path d="M 790 310 C 840 310, 850 250, 890 250" fill="none" stroke="url(#flowGrad3)" stroke-width="3"></path>
+</svg>
+<!-- Interactive Node Layer -->
+<div class="relative z-20 flex justify-between items-center w-full px-2 py-6">
+<!-- Col 1: Origin Source -->
+<div class="flex flex-col items-center">
+<div class="w-32 p-space-sm bg-surface-elevated border border-border-contrast rounded-lg shadow-xl hover:border-text-primary cursor-pointer transition-all">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-[9px] text-text-primary uppercase font-bold">SOURCE</span>
+<span class="material-symbols-outlined text-caption text-text-primary">account_balance</span>
+</div>
+<p class="font-headline-sm text-caption text-on-surface font-bold leading-tight">Metro Vault Currency</p>
+<div class="mt-2 pt-1 bg-surface-container-lowest px-1.5 py-0.5 rounded border border-border-subtle flex justify-between items-center">
+<span class="font-label-sm text-[10px] text-text-muted font-mono font-semibold">$4.25M</span>
+<span class="font-label-sm text-[9px] text-status-critical font-bold">RISK 99</span>
+</div>
+</div>
+</div>
+<!-- Col 2: Stage 1 Shell Entities -->
+<div class="flex flex-col gap-16">
+<!-- Node 1A -->
+<div class="w-36 p-space-sm bg-surface-elevated border border-border-contrast rounded-lg shadow-xl hover:border-text-primary cursor-pointer transition-all">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-[9px] text-status-warning uppercase font-bold">CONDUIT #1</span>
+<span class="material-symbols-outlined text-caption text-status-warning">domain</span>
+</div>
+<p class="font-headline-sm text-caption text-on-surface font-semibold leading-tight">Apex Logistics LLC</p>
+<span class="font-label-sm text-[9px] text-text-muted block font-mono">DE Corp #488102</span>
+<div class="mt-1.5 flex justify-between items-center font-label-sm text-[10px]">
+<span class="text-on-surface font-mono font-bold">$2,125,000</span>
+<span class="px-1 py-0.2 rounded bg-tertiary-container border border-status-warning/30 text-status-warning text-[9px]">SAR-77</span>
+</div>
+</div>
+<!-- Node 1B -->
+<div class="w-36 p-space-sm bg-surface-elevated border border-border-contrast rounded-lg shadow-xl hover:border-text-primary cursor-pointer transition-all">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-[9px] text-status-warning uppercase font-bold">CONDUIT #2</span>
+<span class="material-symbols-outlined text-caption text-status-warning">sailing</span>
+</div>
+<p class="font-headline-sm text-caption text-on-surface font-semibold leading-tight">Kestrel Marine Freight</p>
+<span class="font-label-sm text-[9px] text-text-muted block font-mono">Panama Registry</span>
+<div class="mt-1.5 flex justify-between items-center font-label-sm text-[10px]">
+<span class="text-on-surface font-mono font-bold">$2,125,000</span>
+<span class="px-1 py-0.2 rounded bg-tertiary-container border border-status-warning/30 text-status-warning text-[9px]">SAR-82</span>
+</div>
+</div>
+</div>
+<!-- Col 3: Stage 2 OTC Brokers & Peel Chains -->
+<div class="flex flex-col gap-6">
+<div class="w-32 p-space-xs bg-surface-elevated border border-border-subtle rounded-md shadow-md">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-[9px] text-text-secondary font-bold">OTC-01 (Peel)</span>
+<span class="w-1.5 h-1.5 rounded-full bg-status-success"></span>
+</div>
+<span class="font-label-sm text-[10px] text-text-muted block truncate font-mono">0x91f3...b4a1</span>
+<span class="font-label-sm text-[10px] text-on-surface font-bold font-mono">$680,000</span>
+</div>
+<div class="w-32 p-space-xs bg-surface-elevated border border-border-subtle rounded-md shadow-md">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-[9px] text-text-secondary font-bold">OTC-02 (Split)</span>
+<span class="w-1.5 h-1.5 rounded-full bg-status-warning"></span>
+</div>
+<span class="font-label-sm text-[10px] text-text-muted block truncate font-mono">bc1qa8...cc88</span>
+<span class="font-label-sm text-[10px] text-on-surface font-bold font-mono">$1,445,000</span>
+</div>
+<div class="w-32 p-space-xs bg-surface-elevated border border-border-subtle rounded-md shadow-md">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-[9px] text-text-secondary font-bold">OTC-03 (Dubai)</span>
+<span class="w-1.5 h-1.5 rounded-full bg-status-success"></span>
+</div>
+<span class="font-label-sm text-[10px] text-text-muted block truncate font-mono">0x37a9...f022</span>
+<span class="font-label-sm text-[10px] text-on-surface font-bold font-mono">$2,125,000</span>
+</div>
+</div>
+<!-- Col 4: Stage 3 Obfuscation / Mixer -->
+<div class="flex flex-col gap-12">
+<div class="w-32 p-space-sm bg-surface-elevated border-l-2 border-l-status-critical border-t border-r border-b border-border-contrast rounded-lg shadow-xl">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-[9px] text-status-critical font-bold">TORNADO CASH</span>
+<span class="material-symbols-outlined text-[13px] text-status-critical">shuffle</span>
+</div>
+<span class="font-label-sm text-[9px] text-text-muted block">100 ETH Pools</span>
+<span class="font-label-sm text-[11px] text-on-surface font-bold font-mono">$1,850,000</span>
+<span class="font-label-sm text-[8px] text-status-critical block mt-0.5 font-bold uppercase tracking-wider">OFAC SANCTIONED</span>
+</div>
+<div class="w-32 p-space-sm bg-surface-elevated border-l-2 border-l-status-warning border-t border-r border-b border-border-contrast rounded-lg shadow-xl">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-[9px] text-status-warning font-bold">XMR STEALTH</span>
+<span class="material-symbols-outlined text-[13px] text-status-warning">shield</span>
+</div>
+<span class="font-label-sm text-[9px] text-text-muted block">RingCT Sub-addr</span>
+<span class="font-label-sm text-[11px] text-on-surface font-bold font-mono">$2,400,000</span>
+<span class="font-label-sm text-[8px] text-text-muted block mt-0.5 font-mono">RING SIZE: 16</span>
+</div>
+</div>
+<!-- Col 5: Settlement Endpoint -->
+<div class="flex flex-col items-center">
+<div class="w-36 p-space-sm bg-surface-elevated rounded-lg shadow-xl border border-text-primary">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-sm text-[9px] text-text-primary font-bold">SETTLEMENT</span>
+<span class="material-symbols-outlined text-caption text-text-primary">apartment</span>
+</div>
+<p class="font-headline-sm text-caption text-on-surface font-bold leading-tight">Helios Gibraltar Ltd</p>
+<span class="font-label-sm text-[9px] text-text-secondary block">Real Estate Wire</span>
+<div class="mt-2 pt-1 bg-surface-container-lowest px-1.5 py-1 rounded border border-border-subtle flex flex-col">
+<span class="font-label-sm text-label-md text-text-primary font-bold font-mono">$2,400,000</span>
+<span class="font-label-sm text-[9px] text-text-muted font-mono truncate">IBAN: GI64BARC20...</span>
+</div>
+<div class="mt-2 flex items-center justify-center gap-1 py-1 rounded bg-error-container border border-status-critical/30 text-on-error-container font-label-sm text-[9px] font-bold">
+<span class="material-symbols-outlined text-[11px]">gavel</span>
+<span>ASSET FREEZE READY</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Node Drilldown Micro-Inspector / Telemetry Footnote -->
+<div class="relative z-10 pt-2 border-t border-border-subtle flex items-center justify-between text-text-muted font-label-sm text-caption">
+<div class="flex items-center gap-space-sm">
+<span class="w-2 h-2 rounded-full bg-status-critical"></span>
+<span class="text-on-surface-variant font-mono">ANOMALY: Split ratio 50.0/50.0 executed within 213ms (Algorithmic Routing)</span>
+</div>
+<button class="text-text-primary hover:underline flex items-center gap-0.5 font-semibold">
+            Full Ingress Ledger <span class="material-symbols-outlined text-[13px]">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- SAR & Asset Recovery Action Strip -->
+<div class="mt-space-md grid grid-cols-2 gap-space-sm">
+<div class="p-space-sm rounded-lg bg-surface-elevated border border-border-contrast flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-status-warning text-headline-sm">warning</span>
+<div class="flex flex-col">
+<span class="font-headline-sm text-caption text-on-surface font-bold">FinCEN Target SAR Match</span>
+<span class="font-body-sm text-caption text-text-muted">Cross-matched with DEA Operation DeepSnow</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-1 rounded bg-tertiary-container border border-status-warning/40 text-status-warning font-bold">CONFIDENCE 96%</span>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-elevated border border-border-contrast flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-status-success text-headline-sm">security_update_good</span>
+<div class="flex flex-col">
+<span class="font-headline-sm text-caption text-on-surface font-bold">Chainalysis &amp; TRM Ingest</span>
+<span class="font-body-sm text-caption text-text-muted font-mono">Cluster Hash: #TRX-9981-LNDR</span>
+</div>
+</div>
+<button class="px-space-sm py-1 rounded-lg bg-surface-container border border-border-subtle hover:border-text-secondary text-text-primary font-label-sm text-label-sm">
+            Export Graph
+          </button>
+</div>
+</div>
+</div>
+<!-- RIGHT PANEL: High-Density CDR Matrix & Tower Handover Azimuths -->
+<div class="flex flex-col bg-surface-card border border-border-contrast rounded-xl p-space-lg shadow-md min-w-0">
+<!-- Panel Header with Intercept Controls -->
+<div class="flex flex-col gap-space-sm pb-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-text-primary text-headline-sm">cell_tower</span>
+<span class="font-headline-sm text-headline-sm text-text-primary uppercase tracking-wide">CDR Matrix &amp; Tower Handover Log</span>
+</div>
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-[10px] px-2 py-0.5 rounded bg-surface-elevated border border-border-subtle text-text-secondary font-semibold font-mono">SECTOR AZIMUTH: 340° NNE</span>
+<span class="font-label-sm text-[10px] px-2 py-0.5 rounded bg-status-success/15 border border-status-success/40 text-status-success font-bold font-mono">6 TARGETS ACTIVE</span>
+</div>
+</div>
+<!-- Telemetry Query / Filter Bar -->
+<div class="grid grid-cols-1 sm:grid-cols-4 gap-space-xs pt-1">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-2 top-2 text-outline text-[16px]">filter_alt</span>
+<input class="w-full bg-surface-container-lowest border border-border-subtle text-on-surface font-label-sm text-label-sm pl-7 pr-2 py-1.5 rounded-lg outline-none focus:border-text-primary shadow-sm" placeholder="Filter IMEI / IMSI..." type="text" value="860291048821902"/>
+</div>
+<div>
+<select class="w-full bg-surface-container-lowest border border-border-subtle text-on-surface font-label-sm text-label-sm px-2 py-1.5 rounded-lg outline-none cursor-pointer focus:border-text-primary shadow-sm">
+<option>Call Type: All Types (6)</option>
+<option>VoIP / Signal Burst</option>
+<option>GSM Voice Call</option>
+<option>Encrypted SMS / PDU</option>
+<option>Cell Handover Ping</option>
+</select>
+</div>
+<div>
+<select class="w-full bg-surface-container-lowest border border-border-subtle text-on-surface font-label-sm text-label-sm px-2 py-1.5 rounded-lg outline-none cursor-pointer focus:border-text-primary shadow-sm">
+<option>Tower Sector: All BTS Nodes</option>
+<option>BTS-NY-401 (Wall St)</option>
+<option>BTS-NY-404 (Tunnel Ext)</option>
+<option>BTS-NJ-109 (Jersey City)</option>
+</select>
+</div>
+<div class="flex items-center gap-1">
+<button class="w-full bg-surface-elevated border border-border-contrast hover:border-text-secondary text-text-primary font-label-sm text-label-sm py-1.5 rounded-lg transition-colors shadow-sm flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-[14px]">tune</span>
+<span>Filter Timeframe</span>
+</button>
+</div>
+</div>
+</div>
+<!-- High-Density Forensic Table -->
+<div class="w-full overflow-x-auto rounded-lg bg-surface-container-lowest border border-border-contrast/80 shadow-md flex-1 max-h-[380px] overflow-y-auto">
+<table class="w-full text-left border-collapse">
+<thead class="sticky top-0 bg-surface-elevated/95 backdrop-blur z-20 border-b border-border-contrast">
+<tr class="font-label-sm text-[10px] text-text-muted uppercase tracking-wider">
+<th class="py-2.5 px-3">UTC Timestamp</th>
+<th class="py-2.5 px-3">Originator / IMEI</th>
+<th class="py-2.5 px-3">Terminating Target</th>
+<th class="py-2.5 px-3">BTS ID &amp; Azimuth</th>
+<th class="py-2.5 px-3">Type / Dur</th>
+<th class="py-2.5 px-3">Sig (dBm)</th>
+<th class="py-2.5 px-3 text-right">Target Match</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-border-subtle font-label-sm text-caption">
+<!-- Row 1: High Threat Burner Phone Simultaneous Handover -->
+<tr class="bg-error-container/20 hover:bg-error-container/30 transition-colors group cursor-pointer">
+<td class="py-2 px-3 text-on-surface font-mono whitespace-nowrap">
+<div class="flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-status-critical animate-ping"></span>
+<span class="font-bold text-status-critical font-mono">14:02:18.410</span>
+</div>
+</td>
+<td class="py-2 px-3 whitespace-nowrap">
+<span class="text-on-surface font-semibold block">+1 (212) 555-0199</span>
+<span class="text-[9px] text-status-critical font-mono font-bold">IMEI: 860291048821902</span>
+</td>
+<td class="py-2 px-3 whitespace-nowrap">
+<span class="text-on-surface block">+44 7700 900481</span>
+<span class="text-[9px] text-text-muted font-mono">IMSI: 310-410-0982</span>
+</td>
+<td class="py-2 px-3 whitespace-nowrap">
+<span class="text-text-primary font-bold block">BTS-NY-401</span>
+<span class="text-[9px] text-text-muted">Azimuth: 042° (Sector Alpha)</span>
+</td>
+<td class="py-2 px-3 whitespace-nowrap">
+<span class="px-1.5 py-0.5 rounded bg-surface-elevated border border-border-subtle text-on-surface-variant font-bold text-[9px] block w-fit">VoIP / 42s</span>
+<span class="text-[9px] text-status-critical font-bold uppercase">BURNER TRIGGER</span>
+</td>
+<td class="py-2 px-3 text-on-surface font-mono">-68 dBm</td>
+<td class="py-2 px-3 text-right whitespace-nowrap">
+<span class="px-2 py-0.5 rounded bg-status-critical text-on-error font-label-sm text-[9px] font-bold">SUSPECT 01 // CRITICAL</span>
+</td>
+</tr>
+<!-- Row 2: Encrypted Data Burst -->
+<tr class="hover:bg-surface-elevated/40 transition-colors cursor-pointer">
+<td class="py-2 px-3 text-on-surface font-mono whitespace-nowrap">14:01:55.109</td>
+<td class="py-2 px-3 whitespace-nowrap">
+<span class="text-on-surface block">+1 (212) 555-0144</span>
+<span class="text-[9px] text-text-muted font-mono">IMEI: 359128081290481</span>
+</td>
+<td class="py-2 px-3 whitespace-nowrap">
+<span class="text-on-surface block">Relay Node 18.22.91.4</span>
+<span class="text-[9px] text-text-muted font-mono">Port: 8443 (TLS v1.3)</span>
+</td>
+<td class="py-2 px-3 whitespace-nowrap">
+<span class="text-on-surface block">BTS-NY-401</span>
+<span class="text-[9px] text-text-muted">Azimuth: 045° (Sector Alpha)</span>
+</td>
+<td class="py-2 px-3 whitespace-nowrap">
+<span class="px-1.5 py-0.5 rounded bg-surface-elevated border border-border-subtle text-on-surface-variant text-[9px] block w-fit">Burst / 1.2MB</span>
+<span class="text-[9px] text-text-muted">Raw PDU Packet</span>
+</td>
+<td class="py-2 px-3 text-on-surface font-mono">-72 dBm</td>
+<td class="py-2 px-3 text-right whitespace-nowrap">
+<span class="px-2 py-0.5 rounded bg-surface-elevated border border-border-contrast text-text-primary font-label-sm text-[9px] font-bold">CO-CONSP #3</span>
+</td>
+</tr>
+<!-- Row 3: Coordinated Handover during Vault Breach -->
+<tr class="bg-tertiary-container/20 hover:bg-tertiary-container/30 transition-colors cursor-pointer">
+<td class="py-2 px-3 text-on-surface font-mono whitespace-nowrap">
+<div class="flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-status-warning"></span>
+<span class="font-bold text-status-warning font-mono">13:58:02.880</span>
+</div>
+</td>
+<td class="py-2 px-3 whitespace-nowrap">
+<span class="text-on-surface block">+1 (646) 555-0811</span>
+<span class="text-[9px] text-status-warning font-mono font-semibold">IMEI: 860291048821902</span>
+</td>
+<td class="py-2 px-3 whitespace-nowrap">
+<span class="text-on-surface block">Cell Ping Broadcast</span>
+<span class="text-[9px] text-text-muted font-mono">LAC: 4891 // CID: 108</span>
+</td>
+<td class="py-2 px-3 whitespace-nowrap">
+<span class="text-status-warning font-bold block">BTS-NY-404</span>
+<span class="text-[9px] text-text-muted">Azimuth: 180° (Sector Gamma)</span>
+</td>
+<td class="py-2 px-3 whitespace-nowrap">
+<span class="px-1.5 py-0.5 rounded bg-surface-elevated border border-border-subtle text-on-surface-variant text-[9px] block w-fit">Handover / 0s</span>
+<span class="text-[9px] text-status-warning font-bold">RADIAL DISPLACEMENT</span>
+</td>
+<td class="py-2 px-3 text-on-surface font-mono">-91 dBm</td>
+<td class="py-2 px-3 text-right whitespace-nowrap">
+<span class="px-2 py-0.5 rounded bg-tertiary-container border border-status-warning/40 text-status-warning font-label-sm text-[9px] font-bold">SIMULTANEOUS HANDOVER</span>
+</td>
+</tr>
+<!-- Row 4: SMS Wiretap Intercept -->
+<tr class="hover:bg-surface-elevated/40 transition-colors cursor-pointer">
+<td class="py-2 px-3 text-on-surface font-mono whitespace-nowrap">13:54:19.002</td>
+<td class="py-2 px-3 whitespace-nowrap">
+<span class="text-on-surface block">+1 (201) 555-9011</span>
+<span class="text-[9px] text-text-muted font-mono">IMEI: 354091002381201</span>
+</td>
+<td class="py-2 px-3 whitespace-nowrap">
+<span class="text-on-surface block">+1 (212) 555-0199</span>
+<span class="text-[9px] text-text-muted font-mono">IMEI: 860291048821902</span>
+</td>
+<td class="py-2 px-3 whitespace-nowrap">
+<span class="text-on-surface block">BTS-NJ-109</span>
+<span class="text-[9px] text-text-muted">Azimuth: 310° (Sector Beta)</span>
+</td>
+<td class="py-2 px-3 whitespace-nowrap">
+<span class="px-1.5 py-0.5 rounded bg-surface-elevated border border-border-subtle text-on-surface-variant text-[9px] block w-fit">SMS / Intercepted</span>
+<span class="text-[9px] text-text-muted">UTF-8 Hex Encoded</span>
+</td>
+<td class="py-2 px-3 text-on-surface font-mono">-64 dBm</td>
+<td class="py-2 px-3 text-right whitespace-nowrap">
+<span class="px-2 py-0.5 rounded bg-surface-elevated border border-border-subtle text-text-secondary font-label-sm text-[9px]">SUSPECT 02 // LOGISTICS</span>
+</td>
+</tr>
+<!-- Row 5: Voice Intercept Record -->
+<tr class="hover:bg-surface-elevated/40 transition-colors cursor-pointer">
+<td class="py-2 px-3 text-on-surface font-mono whitespace-nowrap">13:48:40.665</td>
+<td class="py-2 px-3 whitespace-nowrap">
+<span class="text-on-surface block">+44 7700 900481</span>
+<span class="text-[9px] text-text-muted font-mono">IMSI: 234-10-8841</span>
+</td>
+<td class="py-2 px-3 whitespace-nowrap">
+<span class="text-on-surface block">+1 (212) 555-0199</span>
+<span class="text-[9px] text-text-muted font-mono">IMEI: 860291048821902</span>
+</td>
+<td class="py-2 px-3 whitespace-nowrap">
+<span class="text-on-surface block">BTS-NY-401</span>
+<span class="text-[9px] text-text-muted">Azimuth: 042° (Sector Alpha)</span>
+</td>
+<td class="py-2 px-3 whitespace-nowrap">
+<span class="px-1.5 py-0.5 rounded bg-surface-elevated border border-border-subtle text-on-surface-variant text-[9px] block w-fit">Voice / 184s</span>
+<span class="text-[9px] text-status-success font-semibold">Audio Captured</span>
+</td>
+<td class="py-2 px-3 text-on-surface font-mono">-59 dBm</td>
+<td class="py-2 px-3 text-right whitespace-nowrap">
+<span class="px-2 py-0.5 rounded bg-status-critical text-on-error font-label-sm text-[9px] font-bold">SUSPECT 01 // CRITICAL</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- BOTTOM FORENSIC INTERCEPT & AUDIO TRANSCRIPTION CARD -->
+<div class="mt-space-md bg-surface-elevated border border-border-contrast rounded-xl p-space-md shadow-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<span class="w-8 h-8 rounded-lg bg-surface-container border border-border-subtle flex items-center justify-center text-text-primary">
+<span class="material-symbols-outlined text-caption">graphic_eq</span>
+</span>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-caption text-text-primary font-bold">Live Audio Intercept Transcript: Capture #992-TX</span>
+<span class="px-1.5 py-0.2 rounded bg-error-container border border-status-critical/40 text-on-error-container font-label-sm text-[9px] font-bold">TITLE III VERIFIED</span>
+</div>
+<span class="font-label-sm text-label-sm text-text-muted font-mono">Target: IMEI 860291048821902 // Intercept Duration: 03:04 (184s)</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="p-1.5 rounded-lg bg-surface-container border border-border-subtle hover:border-text-primary text-text-primary">
+<span class="material-symbols-outlined text-[16px]">play_arrow</span>
+</button>
+<button class="p-1.5 rounded-lg bg-surface-container border border-border-subtle hover:border-text-primary text-text-primary">
+<span class="material-symbols-outlined text-[16px]">volume_up</span>
+</button>
+<button class="p-1.5 rounded-lg bg-surface-container border border-border-subtle hover:border-text-primary text-text-muted hover:text-text-primary">
+<span class="material-symbols-outlined text-[16px]">download</span>
+</button>
+</div>
+</div>
+<!-- Simulated Audio Waveform Bar -->
+<div class="w-full h-8 bg-surface-container-lowest border border-border-subtle rounded-md px-2 flex items-center gap-0.5 overflow-hidden">
+<div class="h-2 w-1 rounded-sm bg-neutral-600"></div>
+<div class="h-3 w-1 rounded-sm bg-neutral-500"></div>
+<div class="h-5 w-1 rounded-sm bg-neutral-400"></div>
+<div class="h-4 w-1 rounded-sm bg-text-primary"></div>
+<div class="h-6 w-1 rounded-sm bg-text-primary"></div>
+<div class="h-7 w-1 rounded-sm bg-text-primary"></div>
+<div class="h-3 w-1 rounded-sm bg-neutral-500"></div>
+<div class="h-2 w-1 rounded-sm bg-neutral-600"></div>
+<div class="h-4 w-1 rounded-sm bg-neutral-400"></div>
+<div class="h-6 w-1 rounded-sm bg-text-primary"></div>
+<div class="h-5 w-1 rounded-sm bg-text-primary"></div>
+<div class="h-3 w-1 rounded-sm bg-neutral-500"></div>
+<div class="h-7 w-1 rounded-sm bg-text-primary"></div>
+<div class="h-6 w-1 rounded-sm bg-text-primary"></div>
+<div class="h-2 w-1 rounded-sm bg-neutral-600"></div>
+<div class="h-4 w-1 rounded-sm bg-neutral-400"></div>
+<div class="h-5 w-1 rounded-sm bg-text-primary"></div>
+<div class="h-7 w-1 rounded-sm bg-text-primary"></div>
+<div class="h-3 w-1 rounded-sm bg-neutral-500"></div>
+<div class="h-2 w-1 rounded-sm bg-neutral-600"></div>
+<div class="h-6 w-1 rounded-sm bg-text-primary"></div>
+<div class="h-4 w-1 rounded-sm bg-neutral-400"></div>
+<div class="h-2 w-1 rounded-sm bg-neutral-600"></div>
+<div class="h-5 w-1 rounded-sm bg-text-primary"></div>
+<div class="h-6 w-1 rounded-sm bg-text-primary"></div>
+<div class="h-3 w-1 rounded-sm bg-neutral-500"></div>
+<div class="h-2 w-1 rounded-sm bg-neutral-600"></div>
+<div class="h-5 w-1 rounded-sm bg-neutral-400"></div>
+<div class="h-6 w-1 rounded-sm bg-text-primary"></div>
+<div class="h-7 w-1 rounded-sm bg-text-primary"></div>
+<div class="h-4 w-1 rounded-sm bg-neutral-400"></div>
+<div class="h-2 w-1 rounded-sm bg-neutral-600"></div>
+<div class="h-1 w-1 rounded-sm bg-neutral-700"></div>
+</div>
+<!-- Forensic Transcription Dialog Text -->
+<div class="p-space-sm rounded-lg bg-surface-container-lowest border border-border-subtle flex flex-col gap-1">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-[10px] text-status-warning font-bold uppercase">TARGET SPEAKER [K. VORONOV - VOICE ID: 94.2%]:</span>
+<span class="font-label-sm text-[9px] text-text-muted font-mono">OFFSET: +00:44.200</span>
+</div>
+<p class="font-body-sm text-caption text-on-surface italic leading-relaxed">
+            "The courier is already past Lincoln Tunnel. Split the funds into the Delaware LLC first. Once the OTC batch confirms 12 confirmations, funnel half into the Monero pool and dispatch the Gibraltar settlement wire."
+          </p>
+</div>
+<!-- Verification Footprint Hash -->
+<div class="flex items-center justify-between text-text-muted font-label-sm text-[10px] pt-1 border-t border-border-subtle">
+<div class="flex items-center gap-1 font-mono">
+<span>SHA-256 EVID-HASH:</span>
+<span class="text-text-secondary truncate">e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855</span>
+</div>
+<span class="text-text-primary font-bold">WARRANT EXP: 48h 12m</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Operational Footer Bar: Case Actions & Audit Trace -->
+<div class="px-margin py-space-sm bg-surface-container-lowest border-t border-border-contrast/60 flex items-center justify-between shadow-inner">
+<div class="flex items-center gap-space-md">
+<span class="font-label-sm text-label-sm text-text-muted">FEDERAL EVIDENCE AUDIT LOG: CHAIN-OF-CUSTODY ACTIVE</span>
+<div class="flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-status-success"></span>
+<span class="font-label-sm text-label-sm text-text-secondary font-mono">SIGINT Node BTS-NY-401 Locked</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="px-space-md py-1.5 rounded-lg bg-surface-elevated border border-border-contrast hover:border-text-secondary text-text-primary font-body-sm text-body-sm transition-all shadow-sm">
+        Cross-Reference Europol Wire
+      </button>
+<button class="px-space-md py-1.5 rounded-lg bg-status-critical hover:bg-red-600 text-primary font-headline-sm text-caption uppercase tracking-wider font-semibold transition-all shadow-md">
+        Issue Title III Emergency Seizure
+      </button>
+</div>
+</div>
+</div>
+<script>
+  // Simple interactive feedback for FinCEN button & audio trigger
+  document.getElementById('exportFincenBtn')?.addEventListener('click', function() {
+    const originalText = this.innerHTML;
+    this.innerHTML = '<span class="material-symbols-outlined text-caption animate-spin">refresh</span><span>Compiling XML...</span>';
+    setTimeout(() => {
+      this.innerHTML = '<span class="material-symbols-outlined text-caption text-status-success">check_circle</span><span>Exported SAR-990</span>';
+      setTimeout(() => {
+        this.innerHTML = originalText;
+      }, 2500);
+    }, 1200);
+  });
+</script></main></div></body></html>

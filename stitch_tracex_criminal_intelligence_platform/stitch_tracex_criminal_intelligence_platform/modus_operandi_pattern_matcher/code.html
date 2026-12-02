@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-background": "#e3e2e5",
+          "on-surface-variant": "#c4c7c8",
+          "primary-fixed-dim": "#c6c6c7",
+          "on-secondary-fixed-variant": "#404752",
+          "secondary-fixed-dim": "#c0c7d3",
+          "text-primary": "#F3F4F6",
+          "primary": "#ffffff",
+          "on-primary-container": "#121315",
+          "on-secondary-fixed": "#151c25",
+          "status-success": "#10B981",
+          "secondary-fixed": "#dce3f0",
+          "surface-container-highest": "#282C34",
+          "border-subtle": "#2A2E35",
+          "border-contrast": "#3B424D",
+          "status-critical": "#EF4444",
+          "on-secondary-container": "#afb5c2",
+          "background": "#0B0C0E",
+          "outline-variant": "#3B424D",
+          "surface-root": "#0B0C0E",
+          "surface-variant": "#23272E",
+          "on-tertiary-fixed": "#151c25",
+          "outline": "#8e9192",
+          "on-primary-fixed": "#1a1c1c",
+          "inverse-surface": "#e3e2e5",
+          "surface-container-high": "#23272F",
+          "on-primary-fixed-variant": "#454747",
+          "on-tertiary-fixed-variant": "#404752",
+          "error-container": "#3F1B1F",
+          "on-error-container": "#FCA5A5",
+          "tertiary-fixed": "#dce3f0",
+          "on-tertiary": "#2a313b",
+          "surface-bright": "#38393b",
+          "text-secondary": "#9CA3AF",
+          "surface-container-lowest": "#08090B",
+          "surface-elevated": "#1D2024",
+          "primary-container": "#F3F4F6",
+          "surface-container": "#181B1F",
+          "tertiary-container": "#2E2415",
+          "on-tertiary-container": "#FBBF24",
+          "secondary-container": "#282C34",
+          "error": "#EF4444",
+          "surface-dim": "#0B0C0E",
+          "text-muted": "#6B7280",
+          "tertiary": "#F59E0B",
+          "on-surface": "#F3F4F6",
+          "on-primary": "#0B0C0E",
+          "surface": "#0B0C0E",
+          "primary-fixed": "#e2e2e2",
+          "surface-tint": "#c6c6c7",
+          "surface-container-low": "#111316",
+          "inverse-on-surface": "#303033",
+          "tertiary-fixed-dim": "#c0c7d3",
+          "secondary": "#c0c7d3",
+          "status-warning": "#F59E0B",
+          "on-error": "#ffffff",
+          "inverse-primary": "#5d5f5f",
+          "surface-card": "#141619",
+          "on-secondary": "#2a313b"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "space-xl": "1.25rem",
+          "space-xs": "0.25rem",
+          "margin-desktop": "1.5rem",
+          "space-sm": "0.5rem",
+          "space-md": "0.75rem",
+          "gutter": "1rem",
+          "gutter-desktop": "1.25rem",
+          "space-lg": "1rem",
+          "margin": "1rem"
+        },
+        "fontFamily": {
+          "body-sm": ["Inter"],
+          "body-md": ["Inter"],
+          "title-md": ["Inter"],
+          "headline-lg": ["Inter"],
+          "headline-lg-mobile": ["Inter"],
+          "label-sm": ["JetBrains Mono"],
+          "label-mono-sm": ["JetBrains Mono"],
+          "label-mono-md": ["JetBrains Mono"],
+          "label-mono-lg": ["JetBrains Mono"],
+          "headline-md": ["Inter"],
+          "label-md": ["Inter"],
+          "headline-sm": ["Inter"]
+        },
+        "fontSize": {
+          "body-sm": ["12px", {"lineHeight": "18px", "fontWeight": "400"}],
+          "body-md": ["13px", {"lineHeight": "20px", "fontWeight": "400"}],
+          "title-md": ["14px", {"lineHeight": "20px", "fontWeight": "500"}],
+          "headline-lg": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+          "headline-lg-mobile": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+          "label-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+          "label-mono-sm": ["11px", {"lineHeight": "16px", "fontWeight": "500"}],
+          "label-mono-md": ["12px", {"lineHeight": "17px", "fontWeight": "600"}],
+          "label-mono-lg": ["13px", {"lineHeight": "18px", "fontWeight": "600"}],
+          "headline-md": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+          "label-md": ["13px", {"lineHeight": "18px", "fontWeight": "500"}],
+          "headline-sm": ["16px", {"lineHeight": "24px", "fontWeight": "500"}]
+        }
+      }
+    }
+  }
+</script></head><body class="bg-surface-root font-body-md text-text-primary antialiased selection:bg-primary selection:text-on-primary"><header class="fixed top-0 left-0 right-0 h-16 bg-[#141619]/95 backdrop-blur-xl z-50 border-b border-[#3B424D]"><div class="h-16 w-full px-gutter flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md shrink-0"><img alt="TraceX Emblem" class="h-8 w-auto object-contain filter brightness-110" src="https://lh3.googleusercontent.com/aida/ALJJyrCdLHZ4WDvydN7iooXOw177MSrrigkRT22qR244Dgb52F8sdGvKqrdUDON1_cju6k34d5Tg8qkKiBN-P1KlFf1ZIjsL6abTWBwToz5YLy-lKotVxrNNH6H82eewDvaTA3aHURgbh-owv0nxA_HemuLV5UsOOgznyfBR_l-tifHbeOsFxU2oPXlmi_tAZEQyIdKP76CmfawQZB30xw3wlV0rwupKUYA_thQZeEBU07OM"/><div class="flex flex-col justify-center"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm uppercase tracking-wider text-text-primary font-bold">TRACEX</span><span class="font-label-mono-sm text-label-mono-sm px-1.5 py-0.5 rounded bg-surface-elevated text-text-primary border border-[#3B424D]">PRO</span></div><span class="font-label-mono-sm text-[10px] text-text-muted tracking-tight hidden 2xl:inline">NEURAL INTEL // CLASSIFIED LAW ENFORCEMENT ACCESS ONLY</span></div><div class="hidden xl:flex items-center gap-1.5 px-space-sm py-1 rounded bg-[#1D2024] border border-[#3B424D]"><span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-status-success opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-status-success"></span></span><span class="font-label-mono-sm text-label-mono-sm text-text-secondary font-medium">AI Engine: v4.8 ONLINE (Latency 14ms)</span></div></div><div class="flex-1 max-w-2xl hidden lg:flex items-center gap-space-xs px-space-sm py-1.5 bg-[#141619] rounded border border-[#3B424D] focus-within:border-text-primary transition-all"><span class="material-symbols-outlined text-text-muted text-[18px]">search</span><input class="w-full bg-transparent font-body-sm text-body-sm text-text-primary placeholder:text-text-muted outline-none" placeholder="Search multi-entity topologies, aliases, crypto addresses, or FIR IDs..." type="text"/><div class="flex items-center gap-1 shrink-0"><span class="font-label-mono-sm text-label-mono-sm px-1.5 py-0.5 rounded bg-[#1D2024] text-text-secondary border border-[#3B424D]">All Entities</span><span class="font-label-mono-sm text-label-mono-sm px-1.5 py-0.5 rounded bg-[#282C34] text-text-primary border border-[#3B424D]">⌘K</span></div></div><div class="flex items-center gap-space-md shrink-0"><nav class="hidden 2xl:flex items-center gap-1 bg-[#141619] p-1 rounded border border-[#3B424D]" data-active-classes="bg-primary text-on-primary font-semibold shadow-sm"><a class="px-space-sm py-1 rounded font-body-sm text-body-sm text-text-secondary hover:text-text-primary transition-colors" data-path="dashboard" href="#">Dashboard</a><a class="px-space-sm py-1 rounded font-body-sm text-body-sm text-text-secondary hover:text-text-primary transition-colors" data-path="link-graph" href="#">Link Graph</a><a class="px-space-sm py-1 rounded font-body-sm text-body-sm text-text-secondary hover:text-text-primary transition-colors" data-path="timeline" href="#">Timeline</a><a class="px-space-sm py-1 rounded font-body-sm text-body-sm text-text-secondary hover:text-text-primary transition-colors" data-path="geospatial" href="#">Geospatial</a><a aria-current="page" class="px-space-sm py-1 rounded transition-colors bg-primary text-on-primary font-semibold shadow-sm" data-path="mo-matcher" href="#">MO Matcher</a><a class="px-space-sm py-1 rounded font-body-sm text-body-sm text-text-secondary hover:text-text-primary transition-colors" data-path="cdrs-ledger" href="#">CDRs &amp; Ledger</a><a class="px-space-sm py-1 rounded font-body-sm text-body-sm text-text-secondary hover:text-text-primary transition-colors" data-path="case-dossier" href="#">Case Dossier</a></nav><div class="flex items-center gap-2 border-l border-[#3B424D] pl-space-md"><div class="relative flex items-center justify-center p-1.5 rounded bg-[#1D2024] text-text-secondary hover:text-text-primary cursor-pointer border border-[#3B424D]"><span class="material-symbols-outlined text-[18px]">notifications</span><span class="absolute -top-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-status-critical text-white font-label-mono-sm text-[9px] font-bold">3</span></div><div class="flex items-center gap-1 px-2 py-1 rounded bg-[#1D2024] border border-[#3B424D]"><span class="material-symbols-outlined text-text-primary text-[14px]">lock</span><span class="font-label-mono-sm text-label-mono-sm text-text-secondary hidden sm:inline">SEC-NET // AES-256</span></div><div class="flex items-center gap-space-xs pl-1"><div class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold font-headline-sm text-xs">DV</div><div class="hidden md:flex flex-col text-left"><span class="font-headline-sm text-caption leading-tight text-text-primary font-semibold">SA D. Vance</span><span class="font-label-mono-sm text-label-mono-sm text-text-muted leading-none">HSI-Cyber Taskforce</span></div></div></div></div></div></header><aside class="fixed left-0 top-16 bottom-0 w-80 bg-[#141619] border-r border-[#3B424D] z-40 flex flex-col justify-between overflow-y-auto"><div class="flex flex-col"><div class="p-space-md border-b border-[#3B424D] bg-[#111316]"><div class="flex items-center justify-between mb-1.5"><span class="font-label-mono-sm text-label-mono-sm text-text-muted uppercase tracking-wider">Active Case File</span><span class="font-label-mono-sm text-label-mono-sm px-1.5 py-0.5 rounded bg-tertiary-container text-on-tertiary-container border border-status-warning/40 font-semibold">SEVERITY I</span></div><div class="flex items-center justify-between p-2.5 rounded bg-[#1D2024] border border-[#3B424D] cursor-pointer hover:border-text-primary transition-all"><div class="flex flex-col truncate"><span class="font-headline-sm text-body-sm font-bold text-text-primary truncate">OP BLACK SKY</span><span class="font-label-mono-sm text-label-mono-sm text-text-secondary">#2024-ND-8891-HSI</span></div><span class="material-symbols-outlined text-text-muted text-[18px]">unfold_more</span></div></div><div class="p-space-md border-b border-[#3B424D]"><div class="flex items-center justify-between mb-space-sm"><div class="flex items-center gap-1.5"><span class="font-label-mono-sm text-label-mono-sm text-text-primary uppercase font-bold">AI Cross-Case Matches</span><span class="flex h-2 w-2 rounded-full bg-status-success animate-pulse"></span></div><span class="font-label-mono-sm text-label-mono-sm text-text-muted">Stream: 4 live</span></div><div class="flex flex-col gap-space-xs"><div class="p-2.5 rounded bg-[#1D2024] border border-[#3B424D] hover:border-text-primary transition-colors"><div class="flex items-center justify-between mb-1"><span class="font-label-mono-sm text-label-mono-sm font-bold text-status-critical">MATCH 98.4%</span><span class="font-label-mono-sm text-label-mono-sm text-text-muted">DEA-NY / FIR-302</span></div><p class="font-body-sm text-caption text-text-secondary line-clamp-2">Suspect 'K. Voronov' linked via Monero sub-address cluster [0x41f..89a]</p><div class="flex items-center justify-between mt-2 pt-1.5 border-t border-[#3B424D]"><span class="font-label-mono-sm text-[10px] text-status-warning font-semibold">CRITICAL THREAT</span><button class="font-label-mono-sm text-label-mono-sm text-text-primary hover:underline flex items-center gap-0.5">Pin to Graph <span class="material-symbols-outlined text-[12px]">arrow_forward</span></button></div></div><div class="p-2.5 rounded bg-[#1D2024] border border-[#3B424D] hover:border-text-primary transition-colors"><div class="flex items-center justify-between mb-1"><span class="font-label-mono-sm text-label-mono-sm font-bold text-text-primary">MATCH 87.1%</span><span class="font-label-mono-sm text-label-mono-sm text-text-muted">EUROPOL / T-99</span></div><p class="font-body-sm text-caption text-text-secondary line-clamp-2">Co-travel event identified: Zurich to Belgrade flight LH-1190</p><div class="flex items-center justify-between mt-2 pt-1.5 border-t border-[#3B424D]"><span class="font-label-mono-sm text-[10px] text-text-muted">INTERPOL RED NOTICE</span><button class="font-label-mono-sm text-label-mono-sm text-text-primary hover:underline flex items-center gap-0.5">Review <span class="material-symbols-outlined text-[12px]">arrow_forward</span></button></div></div></div></div><div class="p-space-md"><div class="flex items-center justify-between mb-space-sm"><span class="font-label-mono-sm text-label-mono-sm text-text-muted uppercase tracking-wider">Evidence Filters</span><span class="font-label-mono-sm text-label-mono-sm text-text-primary cursor-pointer hover:underline">Reset</span></div><div class="flex flex-col gap-space-sm"><div class="flex flex-col gap-1"><label class="font-label-mono-sm text-label-mono-sm text-text-secondary">Confidence Threshold (Min %)</label><div class="flex items-center gap-2"><input class="w-full accent-white h-1 bg-[#282C34] rounded-lg appearance-none cursor-pointer" max="100" min="50" type="range" value="85"/><span class="font-label-mono-sm text-label-mono-sm text-text-primary font-bold">85%</span></div></div><div class="flex flex-col gap-1"><label class="font-label-mono-sm text-label-mono-sm text-text-secondary">Entity Modalities</label><div class="grid grid-cols-2 gap-1.5"><div class="flex items-center gap-1.5 p-1.5 rounded bg-[#1D2024] border border-[#3B424D] cursor-pointer"><span class="w-2 h-2 rounded-full bg-text-primary"></span><span class="font-label-mono-sm text-label-mono-sm text-text-primary">Suspects (14)</span></div><div class="flex items-center gap-1.5 p-1.5 rounded bg-[#1D2024] border border-[#3B424D] cursor-pointer"><span class="w-2 h-2 rounded-full bg-status-warning"></span><span class="font-label-mono-sm text-label-mono-sm text-text-primary">Vehicles (8)</span></div><div class="flex items-center gap-1.5 p-1.5 rounded bg-[#1D2024] border border-[#3B424D] cursor-pointer"><span class="w-2 h-2 rounded-full bg-text-muted"></span><span class="font-label-mono-sm text-label-mono-sm text-text-primary">Wallets (31)</span></div><div class="flex items-center gap-1.5 p-1.5 rounded bg-[#1D2024] border border-[#3B424D] cursor-pointer"><span class="w-2 h-2 rounded-full bg-status-critical"></span><span class="font-label-mono-sm text-label-mono-sm text-text-primary">IMEIs (19)</span></div></div></div></div></div></div><div class="p-space-md border-t border-[#3B424D] bg-[#111316] flex items-center justify-between"><div class="flex flex-col"><span class="font-label-mono-sm text-[10px] text-text-muted uppercase">Cluster Graph Cache</span><span class="font-label-mono-sm text-label-mono-sm text-text-primary font-semibold">4,208 Nodes // 18,912 Edges</span></div><span class="material-symbols-outlined text-text-muted text-[18px] hover:text-text-primary cursor-pointer">refresh</span></div></aside><div class="pl-80"><main class="relative pt-16 min-h-screen bg-surface-root"><div class="flex flex-col w-full">
+<!-- Sub-Header / Tactical Query Controls Bar -->
+<div class="bg-[#141619] border-b border-[#3B424D] px-gutter py-space-md">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<!-- Title & Classification Identifiers -->
+<div class="flex items-center gap-space-md min-w-0">
+<div class="p-2.5 rounded bg-[#1D2024] border border-[#3B424D] text-text-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[22px]">hub</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2">
+<span class="font-label-mono-sm text-label-mono-sm text-text-primary uppercase font-bold tracking-wider">NEURAL REASONING CORE</span>
+<span class="font-label-mono-sm text-[10px] px-1.5 py-0.5 rounded bg-tertiary-container text-on-tertiary-container font-semibold border border-status-warning/30">PATTERN MATCHER v4.8</span>
+</div>
+<div class="flex items-center gap-space-sm mt-0.5">
+<h1 class="font-headline-sm text-headline-sm text-text-primary truncate font-bold">MODUS OPERANDI (MO) SIMILARITY ENGINE</h1>
+<span class="font-label-mono-sm text-label-mono-sm text-text-muted hidden sm:inline">// SIG-ID: 0x992B-HYDRA</span>
+</div>
+</div>
+</div>
+<!-- Action Cluster: Vector Threshold & Execution Controls -->
+<div class="flex flex-wrap items-center gap-space-sm">
+<div class="flex items-center gap-2 px-space-sm py-1.5 rounded bg-[#1D2024] border border-[#3B424D]">
+<span class="material-symbols-outlined text-text-muted text-[16px]">tune</span>
+<span class="font-label-mono-sm text-label-mono-sm text-text-secondary">Min Similarity:</span>
+<span class="font-label-mono-sm text-label-mono-sm text-text-primary font-bold">80.0%</span>
+</div>
+<div class="flex items-center gap-1.5 px-space-sm py-1.5 rounded bg-[#1D2024] border border-[#3B424D]">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-status-success opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-status-success"></span>
+</span>
+<span class="font-label-mono-sm text-label-mono-sm text-text-primary">Embeddings: 142,809 FIRs Ingested</span>
+</div>
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded bg-primary text-on-primary font-headline-sm text-body-sm font-semibold hover:bg-neutral-200 transition-colors shadow-sm" id="recomputeBtn">
+<span class="material-symbols-outlined text-[16px]">psychology</span>
+<span>Re-Compute Embeddings</span>
+</button>
+</div>
+</div>
+<!-- Active MO Signature Filter Chips Strip -->
+<div class="flex flex-wrap items-center gap-space-xs mt-space-md pt-space-sm border-t border-[#3B424D]">
+<span class="font-label-mono-sm text-label-mono-sm text-text-muted uppercase mr-1">Vector Dimensions:</span>
+<button class="flex items-center gap-1.5 px-2.5 py-1 rounded bg-[#1D2024] border border-text-primary text-text-primary font-label-mono-sm text-label-mono-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">shield</span>
+<span>Breach Method (Weight 1.8x)</span>
+<span class="material-symbols-outlined text-[12px]">check</span>
+</button>
+<button class="flex items-center gap-1.5 px-2.5 py-1 rounded bg-[#1D2024] border border-text-primary text-text-primary font-label-mono-sm text-label-mono-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">radar</span>
+<span>RF / Comms Hygiene (Weight 1.5x)</span>
+<span class="material-symbols-outlined text-[12px]">check</span>
+</button>
+<button class="flex items-center gap-1.5 px-2.5 py-1 rounded bg-[#1D2024] border border-text-primary text-text-primary font-label-mono-sm text-label-mono-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">local_fire_department</span>
+<span>Escape Telemetry &amp; Arson (Weight 1.4x)</span>
+<span class="material-symbols-outlined text-[12px]">check</span>
+</button>
+<button class="flex items-center gap-1.5 px-2.5 py-1 rounded bg-[#141619] border border-[#3B424D] text-text-secondary hover:text-text-primary hover:border-text-secondary font-label-mono-sm text-label-mono-sm transition-colors">
+<span class="material-symbols-outlined text-[14px]">security</span>
+<span>PPE / Disguise Spec</span>
+</button>
+<button class="flex items-center gap-1.5 px-2.5 py-1 rounded bg-[#141619] border border-[#3B424D] text-text-secondary hover:text-text-primary hover:border-text-secondary font-label-mono-sm text-label-mono-sm transition-colors">
+<span class="material-symbols-outlined text-[14px]">currency_bitcoin</span>
+<span>Loot Laundering Velocity</span>
+</button>
+<button class="flex items-center gap-1 px-2.5 py-1 rounded bg-[#1D2024] border border-[#3B424D] text-text-primary font-label-mono-sm text-label-mono-sm ml-auto hover:bg-[#282C34] transition-colors">
+<span class="material-symbols-outlined text-[14px]">add</span>
+<span>Add Vector Modality</span>
+</button>
+</div>
+</div>
+<!-- Primary Analytical Split-Workspace -->
+<div class="p-gutter flex flex-col gap-space-lg">
+<!-- Dual Column Comparison Canvas -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-md">
+<!-- LEFT MATRIX: Current Case Signature Evidence (5 cols) -->
+<div class="xl:col-span-5 flex flex-col gap-space-sm bg-surface-card p-space-md rounded border border-border-contrast shadow-sm relative overflow-hidden">
+<!-- Panel Header -->
+<div class="flex items-start justify-between pb-space-sm border-b border-[#3B424D]">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-mono-sm text-label-mono-sm px-2 py-0.5 rounded bg-error-container text-on-error-container border border-status-critical/40 font-bold tracking-wider">TARGET SIGNATURE</span>
+<span class="font-label-mono-sm text-label-mono-sm text-text-muted">PRIMARY INCIDENT</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-text-primary font-bold mt-1">Metro Armored Depot Heist</h2>
+<span class="font-label-mono-sm text-label-mono-sm text-text-secondary">Case #2024-ND-8891 // 15-OCT-2024 03:14:22 UTC</span>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label-mono-sm text-label-mono-sm text-text-muted">FORENSIC READINESS</span>
+<span class="font-label-mono-lg text-label-mono-lg text-text-primary font-bold">100% INGESTED</span>
+</div>
+</div>
+<!-- Case Evidence Modality Cards -->
+<div class="flex flex-col gap-space-xs mt-1">
+<!-- Modality 1: Breaching Chemistry -->
+<div class="bg-surface-elevated p-space-sm rounded border border-[#3B424D] transition-all hover:border-text-secondary">
+<div class="flex items-center justify-between mb-1">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-status-warning text-[18px]">local_fire_department</span>
+<span class="font-headline-sm text-body-sm font-semibold text-text-primary">1. Vault Infiltration &amp; Breaching</span>
+</div>
+<span class="font-label-mono-sm text-label-mono-sm px-1.5 py-0.5 rounded bg-tertiary-container text-on-tertiary-container border border-status-warning/40">PYRO-CHEMICAL</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary">
+              Thermite lance cutting on 12-inch hardened molybdenum vault alloy door. Residue tests confirm 72/28 barium nitrate and atomized magnesium ribbon ignition catalyst. Core thermal estimate: ~3,400°C.
+            </p>
+<div class="mt-2 flex items-center justify-between text-caption text-text-muted font-label-mono-sm">
+<span>Time-to-Breach: 04m 12s</span>
+<span class="text-on-tertiary-container font-bold">Vector Signature: [0.892, 0.941, 0.118]</span>
+</div>
+</div>
+<!-- Modality 2: Electronic / RF -->
+<div class="bg-surface-elevated p-space-sm rounded border border-[#3B424D] transition-all hover:border-text-secondary">
+<div class="flex items-center justify-between mb-1">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-text-primary text-[18px]">wifi_tethering_off</span>
+<span class="font-headline-sm text-body-sm font-semibold text-text-primary">2. RF Countermeasures &amp; Electronic Warfare</span>
+</div>
+<span class="font-label-mono-sm text-label-mono-sm px-1.5 py-0.5 rounded bg-[#282C34] text-text-primary border border-[#3B424D]">EW SPEC-OPS</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary">
+              High-output 14.8 MHz RF jamming burst combined with 868/915 MHz LoRa-band saturation. Completely neutralized facility uplink and cellular IMSI catchers within a 650m perimeter radius.
+            </p>
+<div class="mt-2 flex items-center justify-between text-caption text-text-muted font-label-mono-sm">
+<span>Duration: 18m continuous</span>
+<span class="text-text-primary font-bold">Frequency Profile: 14.802 MHz ± 40Hz</span>
+</div>
+</div>
+<!-- Modality 3: Ballistics / Tact -->
+<div class="bg-surface-elevated p-space-sm rounded border border-[#3B424D] transition-all hover:border-text-secondary">
+<div class="flex items-center justify-between mb-1">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-text-secondary text-[18px]">masks</span>
+<span class="font-headline-sm text-body-sm font-semibold text-text-primary">3. Operator PPE &amp; Audio Silence Protocol</span>
+</div>
+<span class="font-label-mono-sm text-label-mono-sm px-1.5 py-0.5 rounded bg-[#282C34] text-text-secondary border border-[#3B424D]">DISCIPLINE 5/5</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary">
+              Operators equipped with Level IV ceramic strike plates and Scott Safety CBRN tactical gas respirators. Zero verbal exchange recorded on internal depot CCTVs; synchronized entirely via bone-conduction haptic cues and directional infrared signals.
+            </p>
+</div>
+<!-- Modality 4: Egress / Destruction -->
+<div class="bg-surface-elevated p-space-sm rounded border border-[#3B424D] transition-all hover:border-text-secondary">
+<div class="flex items-center justify-between mb-1">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-status-critical text-[18px]">directions_car</span>
+<span class="font-headline-sm text-body-sm font-semibold text-text-primary">4. Extraction &amp; Forensic Arson Sanitization</span>
+</div>
+<span class="font-label-mono-sm text-label-mono-sm px-1.5 py-0.5 rounded bg-error-container text-on-error-container border border-status-critical/40 font-bold">CRITICAL MO</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary">
+              Heavy-duty turbo-diesel flatbed with cloned commercial state plates. Abandoned 14 miles southwest in tidal salt marsh; torched using military magnesium-phosphorus charge destroying chassis VIN and cabin DNA.
+            </p>
+</div>
+<!-- Modality 5: Financial Liquidation -->
+<div class="bg-surface-elevated p-space-sm rounded border border-[#3B424D] transition-all hover:border-text-secondary">
+<div class="flex items-center justify-between mb-1">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-text-secondary text-[18px]">swap_horiz</span>
+<span class="font-headline-sm text-body-sm font-semibold text-text-primary">5. Loot Disposition &amp; Crypto Slicing</span>
+</div>
+<span class="font-label-mono-sm text-label-mono-sm text-text-muted">FIN-INTEL</span>
+</div>
+<p class="font-body-sm text-body-sm text-text-secondary">
+              $14.2M physical bearer bonds converted to peer-to-peer Monero (XMR) peel-chains and Tron-based Tether within 28 minutes of vault exit via unauthorized cross-border OTC desk.
+            </p>
+</div>
+</div>
+<!-- Evidence Attachment Teaser -->
+<div class="mt-2 p-space-sm rounded bg-surface-elevated border border-[#3B424D] flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-text-muted text-[18px]">attachment</span>
+<span class="font-label-mono-sm text-label-mono-sm text-text-primary">Physical Evidence Pack: 24 Exhibits Attached</span>
+</div>
+<button class="font-label-mono-sm text-label-mono-sm text-text-primary hover:underline flex items-center gap-0.5">
+            Dossier View <span class="material-symbols-outlined text-[14px]">open_in_new</span>
+</button>
+</div>
+</div>
+<!-- RIGHT MATRIX: Top AI Pattern Candidates (7 cols) -->
+<div class="xl:col-span-7 flex flex-col gap-space-md">
+<!-- Candidate 1: The Prime Lead (94.2% Similarity) -->
+<div class="bg-surface-card p-space-md rounded border border-border-contrast shadow-sm relative overflow-hidden">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between pb-space-sm border-b border-[#3B424D] gap-2">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-mono-sm text-label-mono-sm px-2 py-0.5 rounded bg-error-container text-on-error-container border border-status-critical/40 font-bold flex items-center gap-1">
+<span class="h-1.5 w-1.5 rounded-full bg-status-critical animate-ping"></span>
+                  94.2% CRITICAL SIMILARITY OVERLAP
+                </span>
+<span class="font-label-mono-sm text-label-mono-sm text-text-muted">EUROPOL / DEA ARCHIVE</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-text-primary font-bold mt-1">Cold Case #2021-TX-4102: Dallas Reserve Vault Robbery</h3>
+<span class="font-label-mono-sm text-label-mono-sm text-text-secondary">Incident Date: 12-DEC-2021 // Unsolved Syndicate File</span>
+</div>
+<!-- Action buttons -->
+<div class="flex items-center gap-2 shrink-0">
+<button class="px-2.5 py-1.5 rounded bg-[#1D2024] border border-[#3B424D] text-text-primary hover:border-text-secondary font-label-mono-sm text-label-mono-sm flex items-center gap-1 transition-colors">
+<span class="material-symbols-outlined text-[14px]">push_pin</span>
+<span>Pin to Case</span>
+</button>
+<button class="px-3 py-1.5 rounded bg-primary text-on-primary hover:bg-neutral-200 font-headline-sm text-body-sm font-semibold flex items-center gap-1 transition-colors shadow-sm">
+<span class="material-symbols-outlined text-[16px]">merge</span>
+<span>Merge MO Chain</span>
+</button>
+</div>
+</div>
+<!-- Radar Chart & Forensic Modality Metrics -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-space-md mt-space-sm pt-space-sm">
+<!-- Inline SVG Vector Radar Chart Visualization (5 cols) -->
+<div class="md:col-span-5 flex flex-col items-center justify-center p-space-sm bg-surface-elevated rounded border border-[#3B424D] relative">
+<span class="font-label-mono-sm text-[10px] text-text-muted uppercase tracking-wider mb-1 self-start font-semibold">Neural Signature Geometry</span>
+<!-- 5-Point Radar SVG Chart -->
+<svg class="w-full max-w-[210px] h-auto text-text-muted" viewbox="0 0 200 180">
+<!-- Concentric Guide Rings -->
+<polygon fill="none" points="100,20 176,75 147,160 53,160 24,75" stroke="#3B424D" stroke-width="1"></polygon>
+<polygon fill="none" points="100,45 151,82 131,140 69,140 49,82" stroke="#3B424D" stroke-width="1"></polygon>
+<polygon fill="none" points="100,70 126,90 115,120 85,120 74,90" stroke="#3B424D" stroke-width="1"></polygon>
+<!-- Axis Lines -->
+<line stroke="#3B424D" stroke-dasharray="2,2" stroke-width="1" x1="100" x2="100" y1="95" y2="20"></line>
+<line stroke="#3B424D" stroke-dasharray="2,2" stroke-width="1" x1="100" x2="176" y1="95" y2="75"></line>
+<line stroke="#3B424D" stroke-dasharray="2,2" stroke-width="1" x1="100" x2="147" y1="95" y2="160"></line>
+<line stroke="#3B424D" stroke-dasharray="2,2" stroke-width="1" x1="100" x2="53" y1="95" y2="160"></line>
+<line stroke="#3B424D" stroke-dasharray="2,2" stroke-width="1" x1="100" x2="24" y1="95" y2="75"></line>
+<!-- Current Case Target Polygon (High-Contrast White Outline) -->
+<polygon fill="rgba(255, 255, 255, 0.08)" points="100,22 170,78 142,156 58,154 28,78" stroke="#FFFFFF" stroke-width="2"></polygon>
+<!-- Dallas Match 2021 Candidate Polygon (Amber Fill) -->
+<polygon fill="rgba(245, 158, 11, 0.25)" points="100,25 165,81 138,150 63,148 32,80" stroke="#F59E0B" stroke-width="1.8"></polygon>
+<!-- Data Points (Candidate) -->
+<circle cx="100" cy="25" fill="#F59E0B" r="3"></circle>
+<circle cx="165" cy="81" fill="#F59E0B" r="3"></circle>
+<circle cx="138" cy="150" fill="#F59E0B" r="3"></circle>
+<circle cx="63" cy="148" fill="#F59E0B" r="3"></circle>
+<circle cx="32" cy="80" fill="#F59E0B" r="3"></circle>
+<!-- Axis Labels -->
+<text fill="#9CA3AF" font-family="JetBrains Mono" font-size="8" font-weight="600" text-anchor="middle" x="100" y="14">BREACH (98%)</text>
+<text fill="#9CA3AF" font-family="JetBrains Mono" font-size="8" font-weight="600" text-anchor="start" x="180" y="78">RF (96%)</text>
+<text fill="#9CA3AF" font-family="JetBrains Mono" font-size="8" font-weight="600" text-anchor="middle" x="148" y="174">ARSON (91%)</text>
+<text fill="#9CA3AF" font-family="JetBrains Mono" font-size="8" font-weight="600" text-anchor="middle" x="52" y="174">LAUNDER (88%)</text>
+<text fill="#9CA3AF" font-family="JetBrains Mono" font-size="8" font-weight="600" text-anchor="end" x="20" y="78">SILENCE (94%)</text>
+</svg>
+<div class="flex items-center gap-4 mt-2 font-label-mono-sm text-[10px]">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-1 bg-white inline-block"></span>
+<span class="text-text-secondary">Metro 2024</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-1 bg-status-warning inline-block"></span>
+<span class="text-text-secondary">Dallas 2021</span>
+</div>
+</div>
+</div>
+<!-- Similarity Breakdown Bars & Suspect Nexus (7 cols) -->
+<div class="md:col-span-7 flex flex-col justify-between gap-space-sm">
+<div class="flex flex-col gap-2">
+<!-- Bar 1: Chemical Breach -->
+<div>
+<div class="flex justify-between items-center font-label-mono-sm text-caption mb-1">
+<span class="text-text-primary font-medium">Breaching Chemistry (Thermite Catalyst)</span>
+<span class="text-text-primary font-bold">98.4% Match</span>
+</div>
+<div class="w-full h-1.5 bg-[#282C34] rounded-full overflow-hidden">
+<div class="h-full bg-white" style="width: 98.4%;"></div>
+</div>
+<span class="font-label-mono-sm text-[10px] text-text-muted">Identical 72:28 barium-nitrate to atomized magnesium ribbon ratio.</span>
+</div>
+<!-- Bar 2: RF Profile -->
+<div>
+<div class="flex justify-between items-center font-label-mono-sm text-caption mb-1">
+<span class="text-text-primary font-medium">RF Jamming Frequency</span>
+<span class="text-text-primary font-bold">96.1% Match</span>
+</div>
+<div class="w-full h-1.5 bg-[#282C34] rounded-full overflow-hidden">
+<div class="h-full bg-white" style="width: 96.1%;"></div>
+</div>
+<span class="font-label-mono-sm text-[10px] text-text-muted">Synchronous 14.802 MHz pulse. Same customized oscillator firmware.</span>
+</div>
+<!-- Bar 3: Arson Signature -->
+<div>
+<div class="flex justify-between items-center font-label-mono-sm text-caption mb-1">
+<span class="text-text-primary font-medium">Vehicle Arson in Remote Marshland</span>
+<span class="text-text-secondary font-bold">91.0% Match</span>
+</div>
+<div class="w-full h-1.5 bg-[#282C34] rounded-full overflow-hidden">
+<div class="h-full bg-text-secondary" style="width: 91.0%;"></div>
+</div>
+<span class="font-label-mono-sm text-[10px] text-text-muted">Submerged engine block incendiary burn pattern matches Trinity River recovery.</span>
+</div>
+</div>
+<!-- Shared Suspect Identified Box -->
+<div class="p-space-sm rounded bg-surface-elevated border border-[#3B424D] flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-9 h-9 rounded bg-[#282C34] border border-[#3B424D] flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-status-critical text-[20px]">person_alert</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-headline-sm text-body-sm font-bold text-text-primary">Marcus "Ghost" Vance</span>
+<span class="font-label-mono-sm text-[9px] px-1 bg-error-container text-on-error-container rounded border border-status-critical/40">ACTIVE TARGET</span>
+</div>
+<span class="font-label-mono-sm text-caption text-text-muted">Surviving unconvicted associate present in Dallas &amp; Metro geofences</span>
+</div>
+</div>
+<button class="px-2.5 py-1 rounded bg-primary text-on-primary font-label-mono-sm text-label-mono-sm font-semibold hover:bg-neutral-200 transition-colors shrink-0">
+                  Inspect Nexus
+                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Candidate 2: Denver Depository Tunnel (83.7% Similarity) -->
+<div class="bg-surface-card p-space-md rounded border border-border-contrast shadow-sm relative">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between pb-space-sm border-b border-[#3B424D] gap-2">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-label-mono-sm text-label-mono-sm px-2 py-0.5 rounded bg-tertiary-container text-on-tertiary-container border border-status-warning/40 font-bold">
+                  83.7% TACTICAL SIMILARITY
+                </span>
+<span class="font-label-mono-sm text-label-mono-sm text-text-muted">FBI DENVER FIELD OFFICE</span>
+</div>
+<h3 class="font-headline-sm text-body-lg font-bold text-text-primary mt-1">Case #2019-CO-1099: Denver Depository Sub-Surface Infiltration</h3>
+<span class="font-label-mono-sm text-label-mono-sm text-text-muted">Incident Date: 19-NOV-2019 // Status: Cold Lead</span>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<button class="px-2.5 py-1.5 rounded bg-[#1D2024] border border-[#3B424D] text-text-primary hover:border-text-secondary font-label-mono-sm text-label-mono-sm flex items-center gap-1 transition-colors">
+<span class="material-symbols-outlined text-[14px]">push_pin</span>
+<span>Pin to Case</span>
+</button>
+<button class="px-3 py-1.5 rounded bg-[#1D2024] border border-[#3B424D] text-text-primary hover:bg-[#282C34] font-headline-sm text-body-sm font-semibold flex items-center gap-1 transition-colors">
+<span class="material-symbols-outlined text-[16px]">visibility</span>
+<span>Compare</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-sm mt-space-sm pt-space-sm">
+<div class="p-2.5 rounded bg-surface-elevated border border-[#3B424D]">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-mono-sm text-[10px] text-text-muted uppercase font-semibold">Comms Suppression</span>
+<span class="font-label-mono-sm text-label-mono-sm text-text-primary font-bold">95.0% MATCH</span>
+</div>
+<p class="font-body-sm text-caption text-text-secondary">Same zero-auditory hand signaling doctrine and Scott CBRN gas mask units.</p>
+</div>
+<div class="p-2.5 rounded bg-surface-elevated border border-[#3B424D]">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-mono-sm text-[10px] text-text-muted uppercase font-semibold">Breach Tool Divergence</span>
+<span class="font-label-mono-sm text-label-mono-sm text-status-warning font-bold">64.2% PARTIAL</span>
+</div>
+<p class="font-body-sm text-caption text-text-secondary">Utilized diamond-carbide core drills instead of thermite thermal lance.</p>
+</div>
+<div class="p-2.5 rounded bg-surface-elevated border border-[#3B424D]">
+<div class="flex items-center justify-between mb-1">
+<span class="font-label-mono-sm text-[10px] text-text-muted uppercase font-semibold">Laundering Channel</span>
+<span class="font-label-mono-sm text-label-mono-sm text-text-primary font-bold">91.8% MATCH</span>
+</div>
+<p class="font-body-sm text-caption text-text-secondary">Rapid transfer through high-volume Russian OTC desk into privacy coins.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- BOTTOM SECTION: High-Density Tabular Feature Matrix -->
+<div class="bg-surface-card rounded border border-border-contrast p-space-md shadow-sm">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm mb-space-md pb-space-sm border-b border-[#3B424D]">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded bg-surface-elevated border border-[#3B424D] flex items-center justify-center text-text-primary">
+<span class="material-symbols-outlined text-[18px]">table_chart</span>
+</div>
+<div class="flex flex-col">
+<h3 class="font-headline-sm text-headline-sm text-text-primary font-bold">Tactical Feature Correlation Matrix</h3>
+<span class="font-label-mono-sm text-label-mono-sm text-text-muted">Multi-Vector Cross-Verification // 6 Major Forensic Categories</span>
+</div>
+</div>
+<!-- Legend indicators -->
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-1.5">
+<span class="h-2.5 w-2.5 rounded-full bg-white"></span>
+<span class="font-label-mono-sm text-label-mono-sm text-text-primary">Direct Match (&gt;90%)</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="h-2.5 w-2.5 rounded-full bg-status-warning"></span>
+<span class="font-label-mono-sm text-label-mono-sm text-text-primary">Partial MO (60-89%)</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="h-2.5 w-2.5 rounded-full bg-[#3B424D]"></span>
+<span class="font-label-mono-sm text-label-mono-sm text-text-secondary">Divergent (&lt;60%)</span>
+</div>
+</div>
+</div>
+<!-- Matrix Table Container -->
+<div class="overflow-x-auto border border-[#3B424D] rounded">
+<table class="w-full text-left font-body-sm text-body-sm divide-y divide-[#3B424D]">
+<thead>
+<tr class="bg-[#1D2024] text-text-secondary font-label-mono-sm text-caption uppercase tracking-wider divide-x divide-[#3B424D]">
+<th class="p-space-sm">Forensic Dimension</th>
+<th class="p-space-sm">Active Case: Metro Armored (2024)</th>
+<th class="p-space-sm">Candidate 1: Dallas Reserve (2021)</th>
+<th class="p-space-sm">Candidate 2: Denver Depository (2019)</th>
+<th class="p-space-sm">Candidate 3: Zurich Terminal (2018)</th>
+<th class="p-space-sm text-right">Syndicate Link</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-[#3B424D]">
+<!-- Row 1: Breach Method -->
+<tr class="hover:bg-[#1D2024]/60 transition-colors divide-x divide-[#3B424D]">
+<td class="p-space-sm font-label-mono-md text-label-mono-md font-semibold text-text-primary">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-text-muted">local_fire_department</span>
+<span>Breach Technology</span>
+</div>
+</td>
+<td class="p-space-sm text-text-primary">
+                Thermite lance (Ba(NO3)2 / Mg)
+              </td>
+<td class="p-space-sm">
+<div class="flex items-center gap-1.5 text-text-primary font-label-mono-sm">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span>Thermite lance (Identical ratio)</span>
+</div>
+</td>
+<td class="p-space-sm">
+<div class="flex items-center gap-1.5 text-status-warning font-label-mono-sm">
+<span class="material-symbols-outlined text-[14px]">change_circle</span>
+<span>Diamond-carbide core drills</span>
+</div>
+</td>
+<td class="p-space-sm">
+<div class="flex items-center gap-1.5 text-text-muted font-label-mono-sm">
+<span class="material-symbols-outlined text-[14px]">cancel</span>
+<span>C-4 Linear shaped charges</span>
+</div>
+</td>
+<td class="p-space-sm text-right font-label-mono-sm text-text-primary font-bold">
+                98.4% CORRELATION
+              </td>
+</tr>
+<!-- Row 2: Electronic Countermeasures -->
+<tr class="bg-[#111316]/50 hover:bg-[#1D2024]/60 transition-colors divide-x divide-[#3B424D]">
+<td class="p-space-sm font-label-mono-md text-label-mono-md font-semibold text-text-primary">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-text-muted">wifi_tethering_off</span>
+<span>EW / Jamming Profile</span>
+</div>
+</td>
+<td class="p-space-sm text-text-primary">
+                14.802 MHz harmonic RF burst
+              </td>
+<td class="p-space-sm">
+<div class="flex items-center gap-1.5 text-text-primary font-label-mono-sm">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span>14.802 MHz harmonic RF burst</span>
+</div>
+</td>
+<td class="p-space-sm">
+<div class="flex items-center gap-1.5 text-text-primary font-label-mono-sm">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span>14.800 MHz continuous sweep</span>
+</div>
+</td>
+<td class="p-space-sm">
+<div class="flex items-center gap-1.5 text-status-warning font-label-mono-sm">
+<span class="material-symbols-outlined text-[14px]">change_circle</span>
+<span>Physical wire cut only</span>
+</div>
+</td>
+<td class="p-space-sm text-right font-label-mono-sm text-text-primary font-bold">
+                96.8% CORRELATION
+              </td>
+</tr>
+<!-- Row 3: Disguise & Tactics -->
+<tr class="hover:bg-[#1D2024]/60 transition-colors divide-x divide-[#3B424D]">
+<td class="p-space-sm font-label-mono-md text-label-mono-md font-semibold text-text-primary">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-text-muted">visibility_off</span>
+<span>Tactical Hygiene</span>
+</div>
+</td>
+<td class="p-space-sm text-text-primary">
+                Scott CBRN masks, zero verbal
+              </td>
+<td class="p-space-sm">
+<div class="flex items-center gap-1.5 text-text-primary font-label-mono-sm">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span>Scott CBRN masks, hand cues</span>
+</div>
+</td>
+<td class="p-space-sm">
+<div class="flex items-center gap-1.5 text-text-primary font-label-mono-sm">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span>Full respirators, no verbal</span>
+</div>
+</td>
+<td class="p-space-sm">
+<div class="flex items-center gap-1.5 text-text-primary font-label-mono-sm">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span>Balaclavas, closed intercoms</span>
+</div>
+</td>
+<td class="p-space-sm text-right font-label-mono-sm text-text-primary font-bold">
+                94.0% CORRELATION
+              </td>
+</tr>
+<!-- Row 4: Extraction & Arson -->
+<tr class="bg-[#111316]/50 hover:bg-[#1D2024]/60 transition-colors divide-x divide-[#3B424D]">
+<td class="p-space-sm font-label-mono-md text-label-mono-md font-semibold text-text-primary">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-text-muted">directions_boat</span>
+<span>Escape &amp; Arson Telemetry</span>
+</div>
+</td>
+<td class="p-space-sm text-text-primary">
+                Submerged diesel flatbed / tidal marsh
+              </td>
+<td class="p-space-sm">
+<div class="flex items-center gap-1.5 text-text-primary font-label-mono-sm">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span>Torched pickup in Trinity marsh</span>
+</div>
+</td>
+<td class="p-space-sm">
+<div class="flex items-center gap-1.5 text-text-muted font-label-mono-sm">
+<span class="material-symbols-outlined text-[14px]">cancel</span>
+<span>Abandoned in urban warehouse</span>
+</div>
+</td>
+<td class="p-space-sm">
+<div class="flex items-center gap-1.5 text-text-muted font-label-mono-sm">
+<span class="material-symbols-outlined text-[14px]">cancel</span>
+<span>Swapped to high-speed rail</span>
+</div>
+</td>
+<td class="p-space-sm text-right font-label-mono-sm text-text-primary font-bold">
+                91.2% CORRELATION
+              </td>
+</tr>
+<!-- Row 5: Laundering Pipeline -->
+<tr class="hover:bg-[#1D2024]/60 transition-colors divide-x divide-[#3B424D]">
+<td class="p-space-sm font-label-mono-md text-label-mono-md font-semibold text-text-primary">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-text-muted">account_balance_wallet</span>
+<span>Asset Liquidation Velocity</span>
+</div>
+</td>
+<td class="p-space-sm text-text-primary">
+                Bonds -&gt; OTC Desk -&gt; XMR (&lt;30m)
+              </td>
+<td class="p-space-sm">
+<div class="flex items-center gap-1.5 text-text-primary font-label-mono-sm">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span>Cash -&gt; OTC Desk -&gt; XMR (&lt;45m)</span>
+</div>
+</td>
+<td class="p-space-sm">
+<div class="flex items-center gap-1.5 text-text-primary font-label-mono-sm">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+<span>Gold -&gt; Smelting -&gt; XMR peel</span>
+</div>
+</td>
+<td class="p-space-sm">
+<div class="flex items-center gap-1.5 text-status-warning font-label-mono-sm">
+<span class="material-symbols-outlined text-[14px]">change_circle</span>
+<span>Numbered Swiss escrow</span>
+</div>
+</td>
+<td class="p-space-sm text-right font-label-mono-sm text-text-primary font-bold">
+                89.5% CORRELATION
+              </td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Quick Command Bar / Dispatch Footer -->
+<div class="mt-space-md pt-space-sm flex flex-col md:flex-row md:items-center justify-between gap-space-sm bg-surface-elevated border border-[#3B424D] p-space-sm rounded">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-text-primary text-[20px]">smart_toy</span>
+<div class="flex flex-col">
+<span class="font-label-mono-md text-label-mono-md text-text-primary font-bold">Neural Inference Assessment:</span>
+<span class="font-body-sm text-caption text-text-secondary">Probability of common perpetrator cell across Dallas 2021 and Metro 2024: <strong class="text-status-critical font-bold font-label-mono-sm">96.3% (CERTAINTY TIER I)</strong>. Recommend issuing federal indictment consolidation order.</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<button class="px-3 py-1.5 rounded bg-[#141619] border border-[#3B424D] text-text-primary hover:border-text-secondary font-label-mono-sm text-label-mono-sm transition-colors">
+            Export Court-Ready PDF
+          </button>
+<button class="px-3 py-1.5 rounded bg-primary text-on-primary font-headline-sm text-body-sm font-semibold hover:bg-neutral-200 transition-colors shadow-sm">
+            Execute Multi-Jurisdiction Alert
+          </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+  // Dynamic UI Micro-Interactions for MO Matcher
+  document.getElementById('recomputeBtn')?.addEventListener('click', function() {
+    const btn = this;
+    const originalText = btn.innerHTML;
+    btn.innerHTML = '<span class="material-symbols-outlined animate-spin text-[16px]">sync</span><span>Analyzing Embeddings...</span>';
+    btn.classList.add('opacity-75');
+    
+    setTimeout(() => {
+      btn.innerHTML = '<span class="material-symbols-outlined text-[16px]">done_all</span><span>Vector Model Up-to-Date</span>';
+      btn.classList.remove('opacity-75');
+      setTimeout(() => {
+        btn.innerHTML = originalText;
+      }, 2500);
+    }, 1400);
+  });
+</script></main></div></body></html>
